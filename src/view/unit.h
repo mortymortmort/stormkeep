@@ -164,7 +164,7 @@ int resize_placed(void);                               /* 1: an iPhone that conn
 int resize_quick(void);                                /* and wants to do it often */
 enum { SOUND_OFF, SOUND_WAITS, SOUND_ON, SOUND_OTHER_KIND, SOUND_FAILED = -1, SOUND_OTHER = -2 };      /* WAITS: for music to begin; OTHER_KIND: what plays is not of a kind that it can work on; OTHER: another unit */
 extern volatile int sound_state;
-void sound_choose(int what, int value);                /* sound.c: LOOK_TONE, LOOK_WIDE or LOOK_EVEN, on the page's thread; the others on that of carplay.c */
+void sound_choose(int what, int value);                /* sound.c: LOOK_TONE, LOOK_WIDE, LOOK_EVEN or LOOK_EQ and the next four, on the page's thread; the others on that of carplay.c */
 void sound_look(const resize_car *c);
 void sound_gone(void);
 void sound_end(const resize_car *c);
@@ -256,7 +256,7 @@ enum { MIX_ALL = 128 };
 enum { FADE_MS = 600, FADE_FROM = 40, FADE_STEP_MS = 50 };      /* from a light map to a dark one, and back, it goes softly: so long; how much lighter or darker, of 255, the whole picture has to be; and a step so often, also if the iPhone sends nothing new */
 void mix(u8 *to, const u8 *from, const u8 *with, int share, u32 n);
 /* ---- look.c: how the owner wants the iPhone's map to be ---- */
-enum { LOOK_VIEW, LOOK_ARRIVAL, LOOK_COMPASS, LOOK_LARGE, LOOK_DOCK, LOOK_FINGERS, LOOK_SMOOTH, LOOK_NIGHT, LOOK_MENU, LOOK_ACCENT, LOOK_PLAYER, LOOK_PLACE, LOOK_TONE, LOOK_WIDE, LOOK_EVEN, LOOK_CALLS, LOOK_POPS, LOOK_BAR, LOOK_NEXT, LOOK_RATE, LOOK_BREAK, LOOK_LINE, LOOK_BRIEF, LOOK_MIRROR, LOOK_FIRST, LOOK_TRIP, LOOK_TRIPS, LOOK_ROAD, LOOK_FORCE, LOOK_TIRES, LOOK_WARN, LOOK_FAST, LOOK_MIX, LOOK_TOP, LOOK_DIMS, LOOK_SONGS, LOOK_HELLO, LOOK_DESIGN, LOOK_CHOICES };
+enum { LOOK_VIEW, LOOK_ARRIVAL, LOOK_COMPASS, LOOK_LARGE, LOOK_DOCK, LOOK_FINGERS, LOOK_SMOOTH, LOOK_NIGHT, LOOK_MENU, LOOK_ACCENT, LOOK_PLAYER, LOOK_PLACE, LOOK_TONE, LOOK_WIDE, LOOK_EVEN, LOOK_CALLS, LOOK_POPS, LOOK_BAR, LOOK_NEXT, LOOK_RATE, LOOK_BREAK, LOOK_LINE, LOOK_BRIEF, LOOK_MIRROR, LOOK_FIRST, LOOK_TRIP, LOOK_TRIPS, LOOK_ROAD, LOOK_FORCE, LOOK_TIRES, LOOK_WARN, LOOK_FAST, LOOK_MIX, LOOK_TOP, LOOK_DIMS, LOOK_SONGS, LOOK_HELLO, LOOK_DESIGN, LOOK_EQ, LOOK_EQ_LAST = LOOK_EQ + 4, LOOK_LOUD, LOOK_CHOICES };      /* EQ: five bands of the owner's own sound, each 0, 1 to 6 up, 7 to 12 for 1 to 6 down */
 /* LARGE: SIZE_. TRIP: range and fuel use; TRIPS to TIRES: more of what car.c says; WARN: doors, tires, fuel; FAST: a speed of the owner's own, car_limit(); MIX: what the car says also while music plays; TOP: the line is above the map; DIMS: it is
  * darker at night; SONGS: each song has its own colour; HELLO: a word when the iPhone comes */
 enum { SIZE_NORMAL, SIZE_LARGE, SIZE_SMALL, SIZE_MEDIUM, SIZE_HUGE, SIZES_ALL };      /* how large the iPhone draws streets, letters and the next turn. The first two are as they were until 0.18.0 */      /* MIRROR: 0 the iPhone's map, 1 to 3 a part of CarPlay's own picture between the gauges, the upper, the middle, the lower one; FIRST: if the unit cannot do both, High resolution goes and not the map's speed */      /* FINGERS: a second finger is passed on, for a pinch: from the iPhone's next connection on, while one of the functions is on. The first three count at once, LARGE from the next map test on, DOCK from the next test with the size on: where CarPlay has its dock, DOCK_ in resize/inside30.h */

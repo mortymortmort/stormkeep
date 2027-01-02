@@ -8,7 +8,7 @@ outside resize_outside(const resize_car *c);
 
 #define TRY L"sound-try"
 #define WELL L"sound-well-" APP_VERSION
-enum { LOOK_EVERY_MS = 500, WELL_FRAMES = 20 * 44100, CLIENT_IS = 0x5A0D4, TABLE_IS = 0x38, OUT_IS = 0x18, SUM_IS = (int)0x811C9DC5, SUM_WITH = 0x01000193, EVEN_FROM = 11 * 256, EVEN_UP = 300 };
+enum { LOOK_EVERY_MS = 500, WELL_FRAMES = 20 * 44100, CLIENT_IS = 0x5A0D4, TABLE_IS = 0x38, OUT_IS = 0x18, SUM_IS = (int)0x811C9DC5, SUM_WITH = 0x01000193, EVEN_FROM = 12 * 256, EVEN_UP = 460 };      /* so that music that is loud stays as loud, and what is quiet comes up by 10 dB. Until 0.21.0 it was 7 dB softer with it */
 #define LDR_IP 0xE59FC000u
 #define LDR_PC 0xE59FF000u
 #define AT(there, what) ((there) + (u32)offsetof(insound, what))
@@ -21,7 +21,13 @@ static u32 sum_of(u32 sum, const u32 *w, u32 n) { for (u32 i = 0; i < n; i++) su
 static u32 code_at(void) { return (u32)insound_begin & ~1u; }
 static u32 code_bytes(void) { return ((u32)insound_end & ~1u) - code_at(); }
 static u32 build_is(void) { return sum_of((u32)SUM_IS ^ sizeof(insound), (const u32 *)code_at(), code_bytes() / 4); }
-static int chosen(void) { return look_is(LOOK_TONE) | look_is(LOOK_WIDE) << 4 | look_is(LOOK_EVEN) << 8; }
+enum { TONE_MINE = TONES - 1, EQ_AT = 9, LOUD_AT = 29 };
+static int chosen(void)
+{
+  int is = look_is(LOOK_TONE) | look_is(LOOK_WIDE) << 4 | look_is(LOOK_EVEN) << 8 | look_is(LOOK_LOUD) << LOUD_AT;
+  if (look_is(LOOK_TONE) == TONE_MINE) for (int b = 0; b < EQ_BANDS; b++) is |= look_is(LOOK_EQ + b) << (EQ_AT + 4 * b);      /* the owner's own bands count only then */
+  return is;
+}
 static int is_known(const resize_car *c)               /* 1, 0, -1: it cannot be read */
 {
   u32 sum = (u32)SUM_IS, w[64];
@@ -40,20 +46,34 @@ static int is_ours(const resize_car *c, u32 to, insound *head)      /* what the 
   if (!to || (to & 3) || !c->peek(to, t, sizeof t) || t[0] != LDR_IP || t[1] != LDR_PC || !c->peek(t[2], head, offsetof(insound, set)) || head->magic != SOUND_MAGIC || head->lib != c->library) return 0;
   return (int)t[2];
 }
+static s32 root(u32 v) { u32 r = 0; for (u32 b = 1u << 15; b; b >>= 1) if ((r | b) * (r | b) <= v) r |= b; return (s32)r; }
+static s32 mine_before(int what)                       /* the owner's own is as loud as the original, too: see tests/make_sound.py */
+{
+  s32 all = ONE;
+  for (int b = 0; b < EQ_BANDS; b++) { int step = what >> (EQ_AT + 4 * b) & 15; if (step < EQ_STEPS) all += EQ_POWER[b][step]; }
+  if (all == ONE) return ONE;
+  if (all < ONE / 4) all = ONE / 4;
+  return (s32)((s64)EQ_LEAN * 256 / root((u32)all * 2));      /* 256 is the root of 2 * ONE */
+}
 static void tell(const resize_car *c, int what, u32 rate)      /* into the set that is not in use, and then that one counts */
 {
   static sound_set s;
   u32 now[2] = { 0 }, wanted = 0;
-  int r = rate == (u32)SOUND_RATE[1], tone = what & 15, wide = what >> 4 & 15, even = what >> 8;
+  int r = rate == (u32)SOUND_RATE[1], tone = what & 15, wide = what >> 4 & 15, even = what >> 8 & 1;
   if (!c->peek(AT(there, now), now, 4) || !c->peek(AT(there, wanted), &wanted, 4) || now[0] != wanted) return;      /* the last change is not through yet */
   memset(&s, 0, sizeof s);
   s.on = what != 0; s.bands = TONE_BANDS[tone]; s.rate = SOUND_RATE[r]; s.before = BEFORE[tone]; memcpy(s.filter, FILTERS[r][tone], sizeof s.filter);
+  if (tone == TONE_MINE) {
+    for (int b = 0; b < EQ_BANDS; b++) { int step = what >> (EQ_AT + 4 * b) & 15; if (step >= EQ_STEPS) step = 0; memcpy(s.filter[b], EQ[r][b][step], sizeof s.filter[b]); }
+    s.bands = EQ_BANDS; s.before = mine_before(what);
+  }
+  s.before = (s32)((s64)s.before * LOUDER[what >> LOUD_AT] >> 15);
   s.wide = WIDTH[wide].wide; s.room = WIDTH[wide].room; s.room_by = (s32)(WIDTH[wide].ms10 * (SOUND_RATE[r] / 100) / 100); s.low = LOW[r]; s.high = HIGH[r];
   s.even = even; s.even_from = EVEN_FROM; s.even_up = EVEN_UP;
   wanted++;
   if (!c->poke(AT(there, set) + (wanted & 1) * sizeof s, &s, sizeof s) || !c->poke(AT(there, wanted), &wanted, 4)) return;
   told = what; told_rate = rate;
-  LOG("[sound] tone %d, wide %d, even %d, for %d a second", tone, wide, even, SOUND_RATE[r]);
+  LOG("[sound] tone %d, wide %d, even %d, loud %d, %d of 32768 before, for %d a second", tone, wide, even, what >> LOUD_AT, s.before, SOUND_RATE[r]);
 }
 /* the four places in this program: also for tests/sound_arm.py, which finds them by the words */
 __attribute__((used)) static const struct { char name[16]; void (*at[4])(void); } parts = { "insound's parts", { insound_begin, insound_end, insound_out, insound_fill } };
@@ -90,7 +110,7 @@ void sound_look(const resize_car *c)
   looked_at = t | 1;
   if (proven < 0) {
     proven = carplay_marked(WELL) != 0;
-    if (carplay_marked(TRY)) { LOGE("[sound] the last run ended soon after music had begun with it: all of it is off until something is chosen"); carplay_mark(TRY, 0); look_choose(LOOK_TONE, 0); look_choose(LOOK_WIDE, 0); look_choose(LOOK_EVEN, 0); choices_save(); sound_state = SOUND_FAILED; }
+    if (carplay_marked(TRY)) { LOGE("[sound] the last run ended soon after music had begun with it: all of it is off until something is chosen"); carplay_mark(TRY, 0); look_choose(LOOK_TONE, 0); look_choose(LOOK_WIDE, 0); look_choose(LOOK_EVEN, 0); look_choose(LOOK_LOUD, 0); choices_save(); sound_state = SOUND_FAILED; }
   }
   if (sound_state == SOUND_FAILED || sound_state == SOUND_OTHER || !c->library || (!there && !chosen())) return;
   if (!checked) { int is = is_known(c); if (is < 0) return; if (!is) { LOGE("[sound] the car's library is another one"); sound_state = SOUND_OTHER; return; } checked = 1; }
@@ -107,7 +127,7 @@ void sound_look(const resize_car *c)
 }
 void sound_gone(void)                                  /* DiPO.exe has ended */
 {
-  if (trying && was_streams) { LOGE("[sound] the car's CarPlay ended soon after music had begun with it: all of it is off"); look_choose(LOOK_TONE, 0); look_choose(LOOK_WIDE, 0); look_choose(LOOK_EVEN, 0); choices_save(); sound_state = SOUND_FAILED; }
+  if (trying && was_streams) { LOGE("[sound] the car's CarPlay ended soon after music had begun with it: all of it is off"); look_choose(LOOK_TONE, 0); look_choose(LOOK_WIDE, 0); look_choose(LOOK_EVEN, 0); look_choose(LOOK_LOUD, 0); choices_save(); sound_state = SOUND_FAILED; }
   if (trying) carplay_mark(TRY, 0);
   trying = 0; there = 0; told = -1; checked = 0;
 }

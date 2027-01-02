@@ -73,7 +73,33 @@ Item {
     property bool reporting: false
     property int saved: 0                        // 1: "Save settings" has written them and read them back; -1: it could not
     property int stable: 0                       // 1: the version with every feature, but without the two newest ways to draw: see STABLE in view/
-    property int tone: 0                         // the sound of CarPlay's music, view/sound.c: 0 flat, 1 bass, 2 warm, 3 clear voice, 4 bright
+    property int tone: 0                         // the sound of CarPlay's music, view/sound.c and tests/make_sound.py: 0 flat, 1 bass, 2 warm, 3 clear voice, 4 bright, 5 to 10 the profiles, 11 the owner's own
+    property int eq0: 0                          // its five bands: 0, 1 to 6 up, 7 to 12 for 1 to 6 down
+    property int eq1: 0
+    property int eq2: 0
+    property int eq3: 0
+    property int eq4: 0
+    property int loud: 0                         // 0 as loud as the original, 1 and 2 louder
+    property bool tuning: false                  // the page with them is open
+    property var sounds: [{ tone: 0, name: "Flat", wide: 0, even: 0, says: "As your iPhone sends it" }, { tone: 5, name: "Studio", wide: 0, even: 0, says: "Clean and balanced, with less boom from the doors" },
+        { tone: 8, name: "Signature", wide: 1, even: 0, says: "Deep bass, clear highs and a wider sound" }, { tone: 6, name: "Stage", wide: 1, even: 0, says: "Singers up front, the band wide around them" },
+        { tone: 7, name: "Concert", wide: 2, even: 0, says: "Wide and soft, like a seat further back" }, { tone: 9, name: "Deep bass", wide: 0, even: 0, says: "The lowest notes. Turn it down if the doors rattle" },
+        { tone: 1, name: "Bass", wide: 0, even: 0, says: "More bass" }, { tone: 2, name: "Warm", wide: 0, even: 0, says: "Fuller, with softer highs" }, { tone: 4, name: "Bright", wide: 0, even: 0, says: "More highs" },
+        { tone: 3, name: "Voice", wide: 0, even: 0, says: "For podcasts and audiobooks" }, { tone: 10, name: "Night", wide: 0, even: 1, says: "Less bass, and even volume" }, { tone: 11, name: "My EQ", wide: -1, even: -1, says: "Your own five bands. Tap My EQ again to change them" }]
+    function soundIs(one) {                      // width and even volume go with a profile, and can be changed after it; My EQ leaves them
+        if (one.tone === 11) tuning = true
+        if (tone !== one.tone) { tone = one.tone; command(37, tone) }
+        if (one.wide >= 0 && wide !== one.wide) { wide = one.wide; command(38, wide) }
+        if (one.even >= 0 && even !== one.even) { even = one.even; command(39, even) }
+    }
+    function eqIs(band) { var v = [eq0, eq1, eq2, eq3, eq4][band]; return v > 6 ? 6 - v : v }      // in dB
+    function eqTo(band, db) {
+        db = Math.max(-6, Math.min(6, db))
+        if (db === eqIs(band)) return
+        var v = db < 0 ? 6 - db : db
+        if (band === 0) eq0 = v; else if (band === 1) eq1 = v; else if (band === 2) eq2 = v; else if (band === 3) eq3 = v; else eq4 = v
+        command(68 + band, v)
+    }
     property int wide: 0                         // 0 off, 1 wide, 2 extra wide
     property int even: 0
     property int sound: 0                        // 0 off, 1 waits for music, 2 on, 3 what plays is of another kind, -1 it did not go well, -2 not on this unit
@@ -457,6 +483,40 @@ Item {
                     Words { objectName: "reportText"; width: parent.width; wrapMode: Text.WrapAnywhere; textFormat: Text.PlainText; maximumLineCount: Math.floor(parent.height / Math.max(1, lineHigh)); property real lineHigh: 24; text: plane.report; color: plane.c.text; font.pixelSize: 17 }
                 }
             }
+            Rectangle {                           // the owner's own sound
+                objectName: "eqPage"
+                anchors.fill: parent; visible: plane.inSettings && plane.tuning; color: plane.c.surface
+                MouseArea { anchors.fill: parent }
+                Key { objectName: "eqBack"; x: 36; y: 18; width: 130; height: 64; size: 28; label: "Back"; onTapped: plane.tuning = false }
+                Words { x: 184; y: 34; text: "My EQ"; color: plane.c.text; font.pixelSize: 26; strong: true }
+                Key { objectName: "eqFlat"; x: parent.width - 36 - width; y: 18; width: 170; height: 64; size: 24; label: "All to 0"; onTapped: { for (var b = 0; b < 5; b++) plane.eqTo(b, 0) } }
+                Column {
+                    x: 36; y: 116; width: parent.width - 72; spacing: 12
+                    Repeater {
+                        model: [["Bass", "80 Hz"], ["Low mids", "250 Hz"], ["Mids", "1 kHz"], ["Presence", "3.5 kHz"], ["Highs", "9 kHz"]]
+                        Item {
+                            id: band
+                            property int db: plane.eqIs(index)
+                            property string label: modelData[0] + ": " + (db > 0 ? "+" : "") + db + " dB"
+                            objectName: "eq" + index
+                            width: parent.width; height: 104
+                            Words { y: 18; text: modelData[0]; color: plane.c.text; font.pixelSize: 28 }
+                            Words { y: 56; text: modelData[1]; color: plane.c.text2; font.pixelSize: 20 }
+                            Key { objectName: "eqLess" + index; x: 150; anchors.verticalCenter: parent.verticalCenter; width: 84; height: 76; size: 40; label: "\u2013"; enabled: band.db > -6; onTapped: plane.eqTo(index, band.db - 1) }
+                            Item {                // from the middle: up to the right, down to the left
+                                id: scale
+                                x: 254; width: parent.width - 254 - 104; height: parent.height
+                                Words { anchors.horizontalCenter: parent.horizontalCenter; y: 12; text: (band.db > 0 ? "+" : band.db < 0 ? "\u2013" : "") + Math.abs(band.db) + " dB"; color: band.db ? plane.c.good : plane.c.text2; font.pixelSize: 26; strong: true }
+                                Rectangle { y: 62; width: parent.width; height: 10; radius: 5; color: plane.c.line }
+                                Rectangle { y: 62; height: 10; radius: 5; color: plane.c.primary; x: parent.width / 2 + Math.min(0, band.db) * parent.width / 12; width: Math.abs(band.db) * parent.width / 12 }
+                                Rectangle { y: 56; x: parent.width / 2 - 1; width: 3; height: 22; color: plane.c.text2 }
+                            }
+                            Key { objectName: "eqMore" + index; x: parent.width - width; anchors.verticalCenter: parent.verticalCenter; width: 84; height: 76; size: 40; label: "+"; enabled: band.db < 6; onTapped: plane.eqTo(index, band.db + 1) }
+                        }
+                    }
+                    Words { objectName: "eqSays"; width: parent.width; wrapMode: Text.WordWrap; color: plane.c.text2; font.pixelSize: 22; text: "You hear it about a second after a tap. Small steps sound best. It stays that way." }
+                }
+            }
             Rectangle {                           // the driver display's line and all that can be chosen for it
                 objectName: "linePage"
                 anchors.fill: parent; visible: plane.inSettings && plane.lining; color: plane.c.surface
@@ -525,7 +585,7 @@ Item {
             Item {
                 objectName: "settingsPage"
                 anchors.fill: parent
-                visible: plane.inSettings && !plane.reporting && !plane.lining
+                visible: plane.inSettings && !plane.reporting && !plane.lining && !plane.tuning
                 Rectangle { anchors.fill: parent; color: plane.c.surface }      // calm: the lights are for the main page
                 Key { objectName: "back"; x: 36; y: 18; width: 130; height: 64; size: 28; label: "Back"; onTapped: plane.settings = false }
                 Words { x: 190; y: 30; text: "Settings"; color: plane.c.text; font.pixelSize: 34; strong: true }
@@ -693,34 +753,56 @@ Item {
                 Column {                          // the sound of CarPlay's music
                     objectName: "tabPage4"
                     visible: plane.tab === 4
-                    x: 36; y: 190; width: parent.width - 72
-                    Words { objectName: "toneTitle"; text: "Tone"; color: plane.c.text; font.pixelSize: 28 }
+                    x: 36; y: 184; width: parent.width - 72
+                    Words { objectName: "toneTitle"; text: "Sound profile"; color: plane.c.text; font.pixelSize: 28 }
                     Item { width: 1; height: 10 }
-                    Choice {
+                    Grid {
+                        id: toneKeys
                         objectName: "tones"
-                        width: parent.width; height: 64; size: 24
-                        words: ["Flat", "Bass", "Warm", "Voice", "Bright"]; names: ["tone0", "tone1", "tone2", "tone3", "tone4"]; at: plane.tone
-                        onChosen: { plane.tone = which; plane.command(37, which) }
+                        columns: 4; spacing: 10; width: parent.width
+                        Repeater {
+                            model: plane.sounds
+                            Rectangle {
+                                property bool strong: plane.tone === modelData.tone
+                                property string label: modelData.name
+                                objectName: "tone" + modelData.tone
+                                width: (toneKeys.width - 30) / 4; height: 58; radius: 29
+                                color: strong ? plane.c.primary : plane.c.card; border.width: 1; border.color: plane.c.edge
+                                Words { anchors.centerIn: parent; text: parent.label; strong: parent.strong; color: parent.strong ? plane.c.onPrimary : plane.c.text; font.pixelSize: 24 }
+                                MouseArea { anchors.fill: parent; onClicked: plane.soundIs(modelData) }
+                            }
+                        }
                     }
-                    Item { width: 1; height: 26 }
-                    Words { objectName: "wideTitle"; text: "Width"; color: plane.c.text; font.pixelSize: 28 }
                     Item { width: 1; height: 10 }
+                    Words { objectName: "toneSays"; color: plane.c.text2; font.pixelSize: 20; text: { var is = ""; for (var i = 0; i < plane.sounds.length; i++) if (plane.sounds[i].tone === plane.tone) is = plane.sounds[i].says; return is } }
+                    Item { width: 1; height: 14 }
+                    Words { objectName: "loudTitle"; text: "Loudness"; color: plane.c.text; font.pixelSize: 28 }
+                    Item { width: 1; height: 8 }
+                    Choice {
+                        objectName: "louds"
+                        width: parent.width; height: 60; size: 24
+                        words: ["Normal", "Loud", "Louder"]; names: ["loud0", "loud1", "loud2"]; at: plane.loud
+                        onChosen: { plane.loud = which; plane.command(73, which) }
+                    }
+                    Item { width: 1; height: 14 }
+                    Words { objectName: "wideTitle"; text: "Width"; color: plane.c.text; font.pixelSize: 28 }
+                    Item { width: 1; height: 8 }
                     Choice {
                         objectName: "wides"
-                        width: parent.width; height: 64; size: 24
+                        width: parent.width; height: 60; size: 24
                         words: ["Off", "Wide", "Extra wide"]; names: ["wide0", "wide1", "wide2"]; at: plane.wide
                         onChosen: { plane.wide = which; plane.command(38, which) }
                     }
-                    Item { width: 1; height: 22 }
+                    Item { width: 1; height: 8 }
                     Option {
                         objectName: "even"
-                        width: parent.width; height: 80; title: "Even volume"; sub: "Brings loud and quiet parts closer"; on: plane.even === 1; lastOne: true
+                        width: parent.width; height: 72; title: "Even volume"; sub: "Brings loud and quiet parts closer"; on: plane.even === 1; lastOne: true
                         onTapped: { plane.even = plane.even ? 0 : 1; plane.command(39, plane.even) }
                     }
-                    Item { width: 1; height: 14 }
+                    Item { width: 1; height: 8 }
                     Words {
                         objectName: "soundSays"
-                        width: parent.width; wrapMode: Text.WordWrap; font.pixelSize: 24; color: plane.sound === 2 ? plane.c.text : plane.c.text2
+                        width: parent.width; wrapMode: Text.WordWrap; font.pixelSize: 22; color: plane.sound === 2 ? plane.c.text : plane.c.text2
                         text: plane.sound === -2 ? "This does not work with your head unit's software." : plane.sound === -1 ? "It did not go well, so it is off. Choose something to try again."
                             : plane.sound === 1 ? "Ready. Pause your music, and play it again after 10 seconds." : plane.sound === 2 ? "On. It changes CarPlay's music only, not calls, Siri or directions."
                             : plane.sound === 3 ? "It waits for music. What plays now is left as it is." : "Off. CarPlay's music plays exactly as your iPhone sends it."

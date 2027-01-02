@@ -46,7 +46,17 @@ Only one of these apps can run at a time: Nordlys, Stormbreaker, Mjolnir or Nemo
 
 ## What was changed
 
-**0.21.0, the beta** (on the branches `beta` and `more-fps`. No car has run it)
+**0.22.1, the beta** (on the branches `beta` and `more-fps`. No car has run it)
+- **The sound is as loud as the original now.** A driver heard that his music was better with a tone, but not as loud (2 January 2027). Until now all of the music was turned down to make room for what a tone raises: by 1 to 4 dB, and by 7 dB with Even volume. Each profile is matched to the music as it came, by the measure that broadcasters use (ITU-R BS.1770). Songs that are mastered as loud as can be may still come out 1 to 3 dB softer with much bass, as the limiter keeps them clean.
+- **Loudness:** Normal, Loud (3 dB more) and Louder (5 dB more). It works with every profile, also with Flat.
+- Bass and Deep bass raise a little less than before, so that the limiter has less to do.
+
+**0.22.0**
+- **Sound profiles** for CarPlay's music (Settings, Sound): Studio, Signature, Stage, Concert, Deep bass and Night, beside the five there were. Width and even volume go with a profile, and can be changed after it.
+- **My EQ:** five bands of your own, 80 Hz to 9 kHz, 6 dB up or down. The limiter keeps the loudest from being cut off.
+- They are made by taste and by what is known of sound in a car, and were not measured in one. They are not the sound of Bowers & Wilkins or of any other maker, and nothing in the car's amplifier or its configuration is changed. Radio and Bluetooth are not touched.
+
+**0.21.0**
 - **Three designs for the player on the driver display** (Settings, Look, Driver display, Song): **Line**, as before; **Pill**, narrower and round, with a ring that fills up as the song goes on; **Card**, with the song in one row, who it is by in the next, and a square with the song's first letter, as the car has no cover. All colours and styles, calls, warnings and the car's information work with each.
   - The map can be seen beside the round ends.
   - iOS shows an arrival time only if 327 rows of the map are free. So the card is 44 rows high and not more, and the iPhone may use 8 more rows at the top. It hears of that when it connects, so connect it again after choosing Card.
