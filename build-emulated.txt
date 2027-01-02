@@ -1,0 +1,27 @@
+/home/runner/work/Nordlys/Nordlys/src/view/door.c:87:43: warning: comparison of integers of different signs: 'u32' (aka 'unsigned int') and 'int' [-Wsign-compare]
+   87 | static const char *kind(u32 a) { return a == EXTRA ? "the extra one" : is_inner(a) ? "inside the car" : a >> 8 == 0xAC140A ? "of an iPhone that gives its internet" : a >> 8 == 0xC0A837 ? "of the hotspot" : is_private(a) ? "private" : "another"; }
+      |                                         ~ ^  ~~~~~
+/home/runner/work/Nordlys/Nordlys/src/view/door.c:105:15: warning: comparison of integers of different signs: 'u32' (aka 'unsigned int') and 'int' [-Wsign-compare]
+  105 |       if (own == EXTRA || is_inner(own) != inner || !(inner || is_private(own))) continue;
+      |           ~~~ ^  ~~~~~
+2 warnings generated.
+/home/runner/work/Nordlys/Nordlys/src/view/player.c:265:23: warning: comparison of integers of different signs: 'u32' (aka 'unsigned int') and 'int' [-Wsign-compare]
+  265 |   u32 lit = look.edge == DARK ? DARK : rate >= 45 ? CALLS : rate >= 25 ? look.edge : 0xFFF2B84B;
+      |             ~~~~~~~~~ ^  ~~~~
+1 warning generated.
+/home/runner/work/Nordlys/Nordlys/src/view/song.c:291:108: warning: for loop has empty body [-Wempty-body]
+  291 |       if (car_line(SAY_RANGE, range)) { for (; range[k] && !(range[k] == ' ' && range[k + 1] == ' '); k++) ; range[k] = 0; }
+      |                                                                                                            ^
+/home/runner/work/Nordlys/Nordlys/src/view/song.c:291:108: note: put the semicolon on a separate line to silence this warning
+1 warning generated.
+zig: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]
+zig: warning: argument unused during compilation: '-nostdinc++' [-Wunused-command-line-argument]
+  imports COREDLL.dll         41
+  imports Qt5Core.dll         26
+  imports Qt5Gui.dll          11
+  imports Qt5Quick.dll         7
+  ok Nordlys.exe (1048 kB)
+  imports COREDLL.dll         28
+  imports Qt5Core.dll          2
+  ok NordlysStart.exe (24 kB)
+package folder /home/runner/work/Nordlys/Nordlys/src/build/pkg (3269 kB)

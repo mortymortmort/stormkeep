@@ -1,0 +1,65 @@
+ok     (the videos are there) 
+ok     both are right: in turns 
+ok     both are right: in any order 
+ok     both are right: the main one goes on alone first 
+ok     both are right: the main one stands still 
+ok     both are right: each picture names what it needs 
+ok     both are right: one names, the other does not 
+ok     both are right: the needed ones in any order 
+ok     both are right: pictures in several slices 
+ok     both are right: whole pictures in between 
+ok     both are right: other second settings 
+ok     both are right: other second settings, and whole ones of both 
+ok     both are right: the second one keeps one picture 
+ok     both are right: the main one keeps two 
+ok     both are right: other ways of coding 
+ok     both are right: the second one ends, and comes back 
+ok     both are right: ends and comes back with other settings 
+ok     both are right: kept for long, in turns 
+ok     both are right: kept for long, in any order 
+ok     both are right: kept for long, and whole ones in between 
+ok     both are right: kept for long in the main one only 
+ok     both are right: kept for long in the second one only 
+ok     both are right: kept for long, the main one stands still 
+ok     both are right: kept for long, the main one goes on alone first 
+ok     both are right: kept for long, the second one ends, and comes back 
+ok     both are right: kept for long only later, and let go by its place 
+ok     turns.py gives the same bytes 
+ok     the second one cannot begin it 
+ok     nor come in with a picture that is not whole 
+ok     a missing picture is noticed, in both 
+ok     another size does not fit 
+ok     nor does a main one that keeps too many 
+ok     nor a second one that keeps too many 
+ok     other settings with a picture that is not whole 
+ok     settings behind a picture's first slice 
+ok     the same settings again do no harm 
+ok     a video that keeps more and more pictures than it said is not taken from then on 
+ok     no room, no picture, and it can be tried again 
+ok     zeros where the head ends: nothing is lost, and no start code comes out 
+ok     zeros where the head ends: nothing is lost, and no start code comes out 
+ok     the second one goes on for more than half an hour, and stops before the numbers come round 
+ok     then the main one needs a whole one, and takes it 
+ok     and the second one can come back 
+ok     the other way round the main one never stops, and the second one needs a whole one 
+ok     a main one that keeps all for long may stand still for longer than the numbers last 
+ok     (the first picture after a whole one is the iPhone's own) 
+ok     refused, and the right one goes on: all are forgotten at once 
+ok     refused, and the right one goes on: a place that is too high 
+ok     refused, and the right one goes on: too many places 
+ok     refused, and the right one goes on: one that is not there is to be kept for long 
+ok     refused, and the right one goes on: a place where nothing is is named 
+ok     refused, and the right one goes on: a place far away is named 
+ok     refused, and the right one goes on: a number that only one kept for long has 
+ok     refused, and the right one goes on: an order that does not exist 
+ok     (broken ones: 2360 of 4000 look right) 
+ok     (broken ones: 2066 of 4000 look right) 
+ok     (the finer videos are there) 
+ok     940 x 1080, both are right: in turns 
+ok     940 x 1080, both are right: in any order 
+ok     940 x 1080, both are right: whole pictures in between 
+ok     (the finer videos are there) 
+ok     880 x 1008, both are right: in turns 
+ok     880 x 1008, both are right: in any order 
+ok     880 x 1008, both are right: whole pictures in between 
+64 checks, 0 FAILED

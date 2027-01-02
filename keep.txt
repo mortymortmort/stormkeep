@@ -1,0 +1,819 @@
+ok    the pauses double up to a minute, also where the clock goes round, and each is over once
+ok    after five in a row it ends
+ok    the car hides its map: no failure, however often
+ok    a good minute forgets the row, but one every two minutes is the end after thirty
+ok    one every three and a half minutes, all day: it stays on
+ok    the switch is off: nothing begins by itself
+ok    the map test as it was: the map shows
+ok    the map test as it was: a failure ends it
+ok    the switch is on: it begins with the app
+ok    and has nothing over CarPlay
+ok    the map shows, and the mark is there meanwhile
+ok    after a minute the mark is gone
+ok    ten minutes: still there, and nothing more is written to the disk
+ok    the iPhone's map stands still for five minutes: nothing ends, nothing is written
+ok    the decoder fails: the test goes on, the map waits
+ok    nothing is given to the decoder in the pause
+ok    then the map is there again, by itself
+ok    what had piled up is not caught up with
+ok    the car always takes its display back: it gives up, and the pointers are put back
+ok    and stays off
+ok    the switch is still on for the next start
+ok    the car's map is not back: never tried again
+ok    the same, found out in the pause
+ok    unplugged: it waits for the iPhone, and the mark is gone
+ok    plugged in again: the map is back
+ok    unplugged in the pause, and plugged in after it: the map is back
+ok    another stream has begun in the pause: the map is back
+ok    the driver hides the map for five minutes: still tried
+ok    shown again: the map is back
+ok    Stop: it ends
+ok    and does not begin again
+ok    tapped again with the same iPhone: the map is back
+ok    Stop in a pause: it ends
+ok    CarPlay without a map for two minutes: it goes on waiting
+ok    Maps is opened: the map shows
+ok    the last run died with the map: nothing begins by itself, and the mark is used up
+ok    a tap begins it all the same
+ok    it was only once, as after a drive of less than a minute: the map begins, and that is noted
+ok    the first mark is there again meanwhile
+ok    a good minute: all is forgotten
+ok    and it has its speed still
+ok    not after two
+ok    the last start ended badly: nothing begins by itself
+ok    the car's library is not there yet: it waits
+ok    and begins when it is
+ok    it never comes: said after a minute
+ok    the iPhone that connects next hears of the map
+ok    DiPO.exe has ended: the map is kept on, and there is no mark
+ok    not at once
+ok    it begins with the new one
+ok    DiPO.exe has ended: the map is kept on, and there is no mark
+ok    not at once
+ok    it begins with the new one
+ok    a third time it is off, without a mark
+ok    with High resolution the map is as large as CarPlay's picture, and 30 are asked for, not 60
+ok    the iPhone draws in the middle of it, on whole blocks
+ok    the finer picture is given up: the map begins anew in the usual size
+ok    the chips were turned down, and the processor is slow with the large picture: the chosen 60 stays
+ok    (the map is on in the usual size)
+ok    High resolution is turned on while the map is on: the iPhone is not made to connect again before the map is ready for it
+ok    and then both are of one size
+ok    once, and not again and again
+ok    turned off again: the usual size
+ok    (the map is there beside High resolution)
+ok    it goes on for minutes, also if it stands still
+ok    nobody is connected: High resolution stays
+ok    CarPlay is there, and no map yet: it has its time
+ok    NO MAP COMES WITH BOTH IN THE DECODER: a size in between for both, and the iPhone is to connect again
+ok    the size in between: the map is a part of it, on whole blocks, and CarPlay is told the same
+ok    and there it is, beside High resolution
+ok    and stays
+ok    the decoder cannot keep up with both: the map by the processor
+ok    the next start knows the size
+ok    NO MAP COMES THAT WAY EITHER: High resolution stays, and the iPhone is to connect again
+ok    but not before the map is ready for it
+ok    the map is the small one now, by the processor
+ok    AND THERE IT IS, beside High resolution
+ok    and stays
+ok    25 are too many for the processor: 20 from the next time, and the chosen speed stays
+ok    High resolution is turned off: the large picture for both again
+ok    and on again: at once the way that is known to go
+ok    the next start knows it
+ok    no map that way either: it has its time
+ok    then High resolution goes off by itself, once
+ok    and the map is to come in the usual size
+ok    and there it is
+ok    a speed is chosen: all is tried anew
+ok    the chips refuse the two: the other way at once
+ok    what is free is high enough for iOS to place the turn and the arrival time by itself, also beside the song's line
+ok    the song's line is turned on while the map is on: the next connection knows of it
+ok    a pill is chosen while the map is on: it is one, in the same place
+ok    a card: it gets its rows, and the iPhone others for them
+ok    a line again
+ok    and off
+ok    letters of each size: the map is in the picture, at even places, and what is free in it
+ok    the song's line, below or above: the iPhone leaves it free, and has enough rows for the arrival time
+ok    the chips refuse a size: the usual one from the next connection on
+ok    the song's line has its place below what is to be read
+ok    the app is closed in the first minute: no mark is left
+ok    the switch begins it
+ok    switched off: this one goes on
+ok    but does not come back
+ok    the decoder cannot begin again: it ends
+ok    rate: a good minute changes nothing
+ok    rate: one bad line is forgiven
+ok    rate: three bad ones, of each kind, are too many
+ok    rate: a short line does not count
+ok    rate: only the five
+ok    rate: below them
+ok    rate: by the chips all is well
+ok    rate: they have a minute to begin
+ok    rate: and fewer than half are too few
+ok    rate: 15 at first
+ok    rate: a choice while the map is on waits
+ok    rate: and what is seen meanwhile is not about it
+ok    rate: it counts from the next time
+ok    rate: too many, so 20 the next time, and not two steps at once; this one goes on
+ok    rate: 20
+ok    rate: and 15 after that
+ok    rate: never less than 15
+ok    rate: it and large text are kept over a restart
+ok    rate: the last run died with the map, so 15 again
+ok    rate: and it stays
+ok    rate: one mark only
+ok    live: a new test begins at nothing, and knows what was asked for
+ok    live: 95 in 5 s are 19
+ok    live: what was not drawn does not count, and the best stays
+ok    live: a short time says nothing
+ok    live: a map that stands still
+ok    chips: 30 are asked for in a picture as large as CarPlay's, and the map is a part of it
+ok    chips: the map shows
+ok    chips: the page hears that they draw, and how many
+ok    chips: kept over a restart
+ok    chips: this unit's cannot: 15 by the processor, in the small picture, and the choice stays
+ok    chips: the last run died with the map: 15 again
+ok    chips: 60, a trial
+ok    chips: too many: only our own pictures stop, and the choice stays
+ok    chips: and after two minutes there are some again
+ok    chips: too many also without ours: 30 the next time
+ok    chips: no map in the large picture within a minute: once more
+ok    chips: and then in the small one
+ok    chips: which comes
+ok    adapter: two that break off are nothing
+ok    adapter: the third: CarPlay goes on without the map, and the page knows why
+ok    adapter: and stays without it
+ok    adapter: a tap tries it again
+ok    adapter: with a map that comes, short drives do no harm
+ok    adapter: nor connections that last, without a map
+ok    adapter: one connection right after the other
+ok    night: auto: nothing is said, the car does it
+ok    night: dark, at once
+ok    night: and again, as the car may have said something else
+ok    night: light, at once
+ok    night: nobody is there to hear it
+ok    night: the next connection hears it
+ok    night: auto again: the car's word counts from then on
+ok    view: the map is there
+ok    view: map only, at once
+ok    view: turn only, at once
+ok    view: back to both: the map alone first, and then both
+ok    view: and nothing more
+ok    view: from turn only to the map: no way round
+ok    view: tapped on meanwhile: the last one counts
+ok    view: and back again
+ok    view: many quick taps end at the last one
+ok    view: the map is still there
+ok    size: it begins, and waits for an iPhone
+ok    size: the iPhone knows both sizes, and CarPlay is large
+ok    size: forty taps on the iPhone's button: smaller and larger each time
+ok    size: a tap below the small one makes it large
+ok    size: five quick taps: the last one counts
+ok    size: the reversing camera while it is small: the button still works afterwards
+ok    size: and large again
+ok    size: the iPhone says no: CarPlay stays large, and it goes on
+ok    size: unplugged: it waits
+ok    size: the next connection: it works
+ok    size: turned off while small: CarPlay is large first, and then our code is let go
+ok    size: the map was never begun
+ok    fill: on at first
+ok    fill: off is kept over a restart
+ok    fill: and on
+ok    size button: CarPlay is large, and every finger is the iPhone's
+ok    size button: CarPlay is small, and what is below is the page's
+183 checks, 0 failed
+      30, a fast road: 25 a second, 0 of them ours, 0 with something wrong
+ok    made: not with the usual speeds
+      60, a fast road: 60 a second, 34 of them ours, 0 with something wrong
+ok    made: a fast road: 45 at least, and the card and the arrow stay
+ok    made: each order is one that the scaler may get, and never into the picture that is on show
+      60, in town: 51 a second, 25 of them ours, 0 with something wrong
+ok    made: in town
+      60, tilted, a fast road: 51 a second, 25 of them ours, 0 with something wrong
+ok    made: a tilted map
+      60, at a light: 25 a second, 0 of them ours, 0 with something wrong
+ok    made: standing still: nothing is made
+      60, a fast road, with the song's line: 60 a second, 34 of them ours, 0 with something wrong
+ok    made: with the song's line as well
+      the same, tilted: 51 a second, 25 of them ours, 0 with something wrong
+ok    made: and tilted
+ok    made: a scaler that does something else is still seen
+      the scaler takes no parts: 25 a second, 0 of them ours, 0 with something wrong
+ok    made: a scaler that takes no parts: the iPhone's pictures go on
+      the scaler puts parts somewhere else: 25 a second, 0 of them ours, 0 with something wrong
+ok    made: a scaler that does something else with them: seen before anybody else does, and nothing is made
+      the same, tilted: 26 a second, 0 of them ours, 0 with something wrong
+ok    made: also with a tilted map
+      the memory is slow to read: 25 a second, 0 of them ours, 0 with something wrong
+ok    made: looking takes too long: given up for this run
+      the fourth bytes by the processor, 5 ms: 52 a second, 26 ours (without: 52)
+ok    made: a see-through picture does not turn ours off
+ok    made: only if that takes too long
+ok    test: asked for on our own page, where the chips do not draw: it waits
+ok    test: not at once
+ok    test: CarPlay is there again: it runs by itself
+      the display's own test, parked: 60 a second
+ok    test: 55 and more a second in a parked car, and the map is back in its place
+ok    test: then it is quiet
+ok    test: its result is on the driver display
+ok    test: and goes
+ok    test: at 30 it says so at once
+ok    test: without Smoothest it says so
+ok    test: and without the chips, after a while
+ok    test: while they are tried it waits
+ok    report: they are being tried
+ok    test: they are turned down: it ends at once, and says what to do
+      CHIPS: OFF, refused | the map 720 x 432 | compared: 0 right, 0 wrong; 0 did not come | last time off: t: their pictures are not like ours, 720 x 432
+ok    report: and why
+ok    report: also after a restart
+ok    test: with the usual size it leads to the report
+      the mirror: 58 a second, 0 dots wrong
+ok    mirror: CarPlay's picture, 55 and more a second, dot for dot, and nothing stalls
+ok    mirror: CarPlay stands still: nothing is drawn
+ok    mirror: off: the iPhone's map again, at once
+ok    mirror: CarPlay's picture is smaller than it should be: the map again, and the chips go on
+ok    mirror: another part is tried again
+      20 runs with anything: 20 tests ended, 0 wrong, 0 orders that must not be
+ok    test: it ends, whatever happens meanwhile, and leaves nothing wrong behind
+ok    sizes: half a minute with two sizes gives nothing up
+ok    sizes: then both go on together
+ok    sizes: if it stays so the processor draws the map
+ok    sizes: what it said of the last one does not count
+ok    sizes: but what it says of this one
+ok    made: what an earlier run has found does not count for ever
+43 checks, 0 failed
+ok     as shipped the unit starts nothing
+ok     and the page says off
+ok     a tap: on, and the manifest names the program
+ok     the unit starts it
+ok     the first thing is that the line sleeps
+ok     not before the home screen is up
+ok     then the app is asked for, once, by its number
+ok     it has opened: the line is there again
+ok     and that was a good start
+ok     one that is closed by the driver stays closed
+ok     the next start
+ok     opens it again
+ok     not over the reversing camera
+ok     nor right after it
+ok     then it is opened
+ok     after ten minutes not any more
+ok     and that is no bad start
+ok     a run that begins because somebody opens the app does not ask for it
+ok     and counts as a good one
+ok     the unit has opened the app itself: it is not asked for
+ok     an app that does not come is asked for twice
+ok     and the next start goes without
+ok     opened by hand it is on again
+ok     nothing is asked while an earlier request has not come back
+ok     a program that dies at once: one start
+ok     and the unit starts without it
+ok     after one bad start it stays on
+ok     after two the page says that it has gone off
+ok     one that has worked: a short drive does no harm
+ok     one that has worked: a short drive does no harm
+ok     one that has worked: a short drive does no harm
+ok     one that has worked: a short drive does no harm
+ok     after four in a row it goes off
+ok     for good
+ok     a stick changes nothing
+ok     one with Nordlys-off turns it off
+ok     another tap: off, and the manifest is as shipped
+ok     after an update it is on still
+ok     a manifest that cannot be changed: said, and off
+ok     one without our line: the same
+ok     an old update that lies about is no reason to end
+ok     a new one is
+ok     also where there was none
+43 checks, 0 failed
+ok    without letters there is nothing
+ok    a file that is cut off is not taken
+ok    the letters are there
+ok    a song that was there already: its line
+ok    and no time, as nobody knows it
+ok    nothing is drawn while nothing changes
+ok    the next one has its time
+ok    a minute later, and a new line each second
+ok    paused: the time stands still
+ok    and goes on from there
+ok    who it is by comes later: the same song still
+ok    two long names take turns
+ok    nothing runs into the time
+ok    letters with signs
+ok    a script that is not there: who it is by
+ok    neither: Music
+ok    any text: it stays inside, and nothing can be seen through
+ok    no song: the line goes
+ok    once
+      skipped 560 times: 0 missed, 0 shown late, 0 went back
+ok    skipped: the new name is there within 0.6 s, also if the car empties its place 20 ms later
+ok    skipped: a name that nobody could read: it says Music, and not the song before
+ok    cover: on its way: none yet
+ok    cover: it is there
+ok    cover: the next song begins without the one before
+ok    cover: and has its own
+ok    cover: a song of the same album: not at once
+ok    cover: but then the same one
+ok    cover: it did not come over: none
+ok    cover: what is there is no picture: none, and the song goes on
+ok    cover: a broken one: none
+ok    cover: and a good one again
+ok    cover: turned off: none
+ok    cover: and on again
+ok    cover: on its way: none yet
+ok    cover: it is there
+ok    cover: the next song begins without the one before
+ok    cover: and has its own
+ok    cover: a song of the same album: not at once
+ok    cover: but then the same one
+ok    cover: it did not come over: none
+ok    cover: what is there is no picture: none, and the song goes on
+ok    cover: a broken one: none
+ok    cover: and a good one again
+ok    cover: turned off: none
+ok    cover: and on again
+ok    cover: on its way: none yet
+ok    cover: it is there
+ok    cover: the next song begins without the one before
+ok    cover: and has its own
+ok    cover: a song of the same album: not at once
+ok    cover: but then the same one
+ok    cover: it did not come over: none
+ok    cover: what is there is no picture: none, and the song goes on
+ok    cover: a broken one: none
+ok    cover: and a good one again
+ok    cover: turned off: none
+ok    cover: and on again
+ok    cover: on its way: none yet
+ok    cover: it is there
+ok    cover: the next song begins without the one before
+ok    cover: and has its own
+ok    cover: a song of the same album: not at once
+ok    cover: but then the same one
+ok    cover: it did not come over: none
+ok    cover: what is there is no picture: none, and the song goes on
+ok    cover: a broken one: none
+ok    cover: and a good one again
+ok    cover: turned off: none
+ok    cover: and on again
+ok    again: a song
+ok    again: fifty times out and in, and the car is told nothing: the line is there each time, without a time
+ok    again: and none without an iPhone
+ok    again: the next song, with its time
+ok    again: another name soon after: that one, and no wrong time
+ok    again: after a long time: only that there is music
+ok    again: and then the next song
+ok    again: the car has the sound: no line
+ok    again: nobody knows who has it: the one from before, paused
+ok    again: the iPhone has it, and the car was told nothing: it plays
+ok    again: then the radio
+ok    again: it plays later
+ok    again: a pause: it stays for a while
+ok    again: for long, and the sound is the car's: no line
+ok    again: a pause of five minutes, and the sound is the iPhone's: it is there
+ok    again: and after more than ten it is not
+ok    in the car: each way in which a name may begin is found out
+ok    and the next song is read by it
+ok    paused
+ok    the radio plays: no line
+ok    and back
+ok    the car empties the song's place while it plays: the line stays, and its time goes on
+ok    it is wound: still there, and no pause
+ok    the next song takes its place
+ok    it is stopped: a little longer
+ok    and then no line
+ok    until there is one again
+      700 songs: 0 times a wrong name, 0 times not the right one, 0 times a wrong time
+ok    700 songs one after the other: always the right name and time
+ok    the iPhone is gone: no line
+ok    turned off: no line
+ok    memory full of anything: it is read without harm, and nothing is shown of it
+      0 of 3000
+ok    the smaller letters are there
+ok    the smaller letters are there
+ok    design: a song
+ok    design: a call stands out
+ok    design: a warning, too
+ok    design: no song, what the car says
+ok    design: a song
+ok    design: a call stands out
+ok    design: a warning, too
+ok    design: no song, what the car says
+ok    design: a song
+ok    design: a call stands out
+ok    design: a warning, too
+ok    design: no song, what the car says
+ok    design: both sides are alike, and only the ends are round
+ok    design: any text, and nothing can be seen through
+ok    design: the ring only grows, and is full at the end
+ok    design: and empty without a length
+ok    a call rings: who it is, with each way a text may lie, and before any song
+ok    a number without a name: the number
+ok    it ends: the line goes at once
+ok    the first song does not stand out
+ok    a new song stands out
+ok    still after 3 seconds
+ok    and not after 5
+ok    a call comes while music plays: it has the place
+ok    it is answered: and its time
+ok    a second one rings: that one
+ok    the first one waits: the other
+ok    over: the song is there again, and does not stand out
+ok    we call somebody
+ok    a call without a number: a phone call, no name
+ok    one that has ended and is still in the list
+ok    read once only: not yet
+ok    turned off: nothing
+ok    a list full of anything: read without harm, and no name out of it
+ok    neither a name nor a number is in the log
+ok    bar: a song that is heard for the first time has none
+ok    bar: half of a song that is known
+ok    bar: it moves by two dots at most, and each time that it is looked at
+ok    next: 12 seconds before the end nothing yet
+ok    next: in the last 10 seconds it is said
+ok    next: the same one twice: its name
+ok    next: another one came: no name
+ok    bar: the song goes on for longer than it should: no bar that says it is over
+ok    bar: it was wound: where it is, is not known any more
+ok    gauge: beside the song
+ok    gauge: it follows
+ok    gauge: also without a song
+ok    gauge: off, and nothing is left
+ok    car: range and fuel use, and nothing that cannot be right
+ok    car: it is there without a song
+ok    car: a song comes first
+ok    car: off
+ok    road: nothing yet
+ok    force: nothing yet
+ok    trip: nothing yet
+ok    road: where to, how high, how steep
+ok    road: in meters
+ok    trip: ten minutes, 12 km
+ok    trip: in km
+ok    force: steady
+ok    force: braking by 3 m/s in a second
+ok    force: a bend to the right of 20 degrees a second
+ok    force: over north it is a small bend, too
+ok    force: what no car can do is not shown
+ok    road: a car that stands keeps its direction
+ok    road: no satellites, nothing is said
+ok    trip: a stop of less than half an hour belongs to it
+ok    trip: a longer one ends it
+ok    road: the receiver is silent
+ok    whatever the receiver says: short words, and nothing breaks
+ok    tires: in psi
+ok    tires: in bar
+ok    tires: all well
+ok    tires: one has a quarter less
+ok    tires: rear ones may have a little less
+ok    tires: too low by itself
+ok    tires: no sensors, no words
+ok    doors: nothing said yet
+ok    doors: all closed
+ok    doors: the tailgate
+ok    doors: the driver's
+ok    doors: a message that says nothing
+ok    limit: 67 mph of 75
+ok    limit: too fast
+ok    limit: said for ten seconds, and not again within a minute
+ok    limit: then again
+ok    limit: slower: gone at once
+ok    doors: it is said, after five seconds
+ok    doors: once
+ok    tires: it is said, after a minute
+ok    tires: once in half an hour
+ok    fuel: 50 miles
+ok    fuel: at 50 and at 25 miles, and no more
+      in turns: 96 96 96 looks
+ok    lines: in turns, each as long as the others, and only what is wanted
+ok    mix: off: the song alone
+      with music: 504 of 1880 looks
+ok    mix: seven seconds of each 27
+ok    a warning takes the place of the song, and stands out
+ok    and the song is there again
+ok    hello: with the range
+      hello: 32 looks
+ok    hello: for eight seconds
+ok    hello: not again when the cable was out for a moment
+ok    night: darker
+ok    day: as ever
+ok    colours: by song, and a song has the same one each time
+      the word after two hours: 80 looks
+ok    break: once after two hours, for 20 seconds
+ok    brief: a new song is there
+ok    brief: and goes after ten seconds
+ok    brief: and is back for what comes next
+ok    colours: eight themes in three styles, and each is another one
+      a fade has 10 pictures, 0 of them with a jump
+ok    fade: from one song to the next in some steps, none of them hard, and it ends right
+ok    kept: a file, once the iPhone is gone
+ok    kept: and it is read again
+ok    kept: a file that is cut off counts for nothing
+ok    kept: the disk is full: no harm
+ok    kept: all is forgotten after a tap, also the file
+      2500 songs: 17500 of 362534 seconds with a wrong length; 1806 ends, 186 with a name, 8 of those another one came
+ok    a month of songs: the length is right in 95 of 100 seconds, and a name in 95 of 100
+ok    nothing of songs is in the log
+219 checks, 0 failed
+ok    choices: the first start: as they are
+ok    choices: they are saved, and it says so
+ok    choices: and there at the next start
+ok    choices: the car goes off at any moment: the old ones or the new ones, never half
+ok    choices: and it says saved only if they are
+ok    choices: the disk is full: it says that they are not saved
+ok    choices: and the old ones are there
+ok    choices: another's file: as at the first start
+ok    choices: a file of an earlier version is shorter: what it has
+9 checks, 0 failed
+ok    size: there is memory
+ok    size: it is taken
+      400 x 240: 1.0 of 255 beside it at most
+ok    size: 5 eighths: each dot is where it belongs
+ok    size: it is taken
+      480 x 288: 1.0 of 255 beside it at most
+ok    size: 6 eighths: each dot is where it belongs
+ok    size: it is taken
+      560 x 336: 1.0 of 255 beside it at most
+ok    size: 7 eighths: each dot is where it belongs
+ok    size: it is taken
+      640 x 384: 0.5 of 255 beside it at most
+ok    size: 8 eighths: each dot is where it belongs
+ok    size: it is taken
+      720 x 432: 1.0 of 255 beside it at most
+ok    size: 9 eighths: each dot is where it belongs
+ok    size: other sizes are not taken
+12 checks, 0 failed
+      98 connections
+ok    the next iPhone is told what belongs to the combination, after each other one
+ok    while its picture is there the settings are the place's, for the touches
+ok    High resolution with the map: both are of the largest size
+ok    the size in between: the next connection is told it
+ok    that alone does not say that the iPhone has to connect
+ok    but it is said that it has to
+ok    it has connected: 880, and all is well
+ok    the map by the processor: CarPlay's largest size with 60 again
+ok    and after the cable it is right as well
+ok    High resolution off: it has to connect, by its size alone
+ok    and that is the usual one
+ok    a size that is not one of ours is left alone, and said
+12 checks, 0 failed
+ok    the newest of each kind, the newest first
+ok    no more than there is room for
+ok    a small room
+ok    anything at all
+4 checks, 0 failed
+      flat, 170 dots and 0 degrees a second: 59 shown, off by 32 of 1000; the iPhone's alone 31 and 60
+ok    a curve: enough of them, none wrong, and nearer to where the map is than without ours
+      flat, 170 dots and 8 degrees a second: 60 shown, off by 34 of 1000; the iPhone's alone 31 and 63
+ok    a curve: enough of them, none wrong, and nearer to where the map is than without ours
+      flat, 115 dots and 12 degrees a second: 59 shown, off by 27 of 1000; the iPhone's alone 31 and 44
+ok    a curve: enough of them, none wrong, and nearer to where the map is than without ours
+      flat, 115 dots and 20 degrees a second: 60 shown, off by 37 of 1000; the iPhone's alone 31 and 51
+ok    a curve: enough of them, none wrong, and nearer to where the map is than without ours
+      tilted, 115 dots and 5 degrees a second: 60 shown, off by 34 of 1000; the iPhone's alone 31 and 45
+ok    a curve: enough of them, none wrong, and nearer to where the map is than without ours
+      tilted, 115 dots and 20 degrees a second: 54 shown, off by 46 of 1000; the iPhone's alone 31 and 61
+ok    a curve: enough of them, none wrong, and nearer to where the map is than without ours
+6 checks, 0 failed
+ok    the display is had
+ok    the processor draws at first
+ok    the processor draws at first
+ok    the processor draws at first
+ok    the processor draws at first
+      two pictures: up to 40 a second
+ok    two pictures: never into the one on show
+      three pictures: up to 60 a second, on a display with 60
+ok    three pictures: 55 at least, and never into the one on show
+ok    what is on show is known
+ok    the song's line is in each of the three pictures
+ok    another one is there at once, while the map stands still
+ok    and in the next ones
+ok    it goes with the next picture
+ok    the same when the processor draws
+ok    and the map is there again under it
+ok    a rounded one: the map is beside it in each picture of the chips, and its ends are soft, once
+ok    the same when the processor draws
+ok    and the map is there again under it
+ok    a rounded one: the map is beside it in each picture of the chips, and its ends are soft, once
+ok    the same when the processor draws
+ok    and the map is there again under it
+ok    the car takes its layer back once: ours is there again
+ok    back to two pictures, in the middle of it
+ok    and to three
+ok    and to the processor
+ok    the note for the next start knows each of the three
+ok    it ends: the car's map is there again
+ok    and all of the borrowed memory is as it was, to the last dot
+ok    the display is had
+ok    the processor draws at first
+ok    the processor draws at first
+ok    the processor draws at first
+ok    the processor draws at first
+      two pictures: up to 35 a second
+ok    two pictures: never into the one on show
+      three pictures: up to 60 a second, on a display with 60
+ok    three pictures: 55 at least, and never into the one on show
+ok    what is on show is known
+ok    the song's line is in each of the three pictures
+ok    another one is there at once, while the map stands still
+ok    and in the next ones
+ok    it goes with the next picture
+ok    the same when the processor draws
+ok    and the map is there again under it
+ok    a rounded one: the map is beside it in each picture of the chips, and its ends are soft, once
+ok    the same when the processor draws
+ok    and the map is there again under it
+ok    a rounded one: the map is beside it in each picture of the chips, and its ends are soft, once
+ok    the same when the processor draws
+ok    and the map is there again under it
+ok    the car takes its layer back once: ours is there again
+ok    back to two pictures, in the middle of it
+ok    and to three
+ok    and to the processor
+ok    the note for the next start knows each of the three
+ok    it ends: the car's map is there again
+ok    and all of the borrowed memory is as it was, to the last dot
+ok    bytes: they are set for the first five seconds
+      it stays: 60 a second, 0 pictures needed the processor
+ok    bytes: then not any more, and 55 a second and more are there
+ok    bytes: at the end the layer is as the car had it
+ok    bytes: and the memory
+ok    bytes: nothing was seen through
+ok    the car sets the bit with its own picture, soon
+      the car sets the bit with its own picture, soon: 58 a second, 589 pictures needed the processor
+ok    bytes: set for each picture, as before
+ok    bytes: noted, so that it is not tried again
+ok    bytes: at the end the layer is as the car had it
+ok    bytes: and the memory
+ok    bytes: nothing was seen through
+ok    the car sets it a minute later
+      the car sets it a minute later: 60 a second, 0 pictures needed the processor
+ok    bytes: they are back at once, seen for a refresh or two
+ok    bytes: at the end the layer is as the car had it
+ok    bytes: and the memory
+ok    the driver refuses it
+      the driver refuses it: 58 a second, 589 pictures needed the processor
+ok    bytes: set for each picture, as before
+ok    bytes: at the end the layer is as the car had it
+ok    bytes: and the memory
+ok    bytes: nothing was seen through
+ok    the car has the layer in another way
+      the car has the layer in another way: 58 a second, 589 pictures needed the processor
+ok    bytes: set for each picture, as before
+ok    bytes: nothing is touched
+ok    bytes: at the end the layer is as the car had it
+ok    bytes: and the memory
+ok    bytes: nothing was seen through
+ok    the app breaks
+      the app breaks: 60 a second, 0 pictures needed the processor
+ok    bytes: it breaks: the bit and the layer are the car's, at once
+ok    bytes: at the end the layer is as the car had it
+ok    bytes: and the memory
+ok    bytes: nothing was seen through
+ok    bytes: the app was ended by force: the next start gives the bit back
+ok    bytes: a good end: it may go on
+ok    bytes: the unit went down with it, or had to be switched off: not again in this version
+ok    bytes: a bad end without it says nothing about it
+89 checks, 0 failed
+ok    a tap opens it, and a second one is nothing
+ok    one rule in the firewall, for a session that ends with the app
+ok    the extra address is the first to try, then the one inside the car
+ok    Safari gets the page
+ok    the car knows
+ok    and by which way, without an address in the log
+ok    as long as it says
+ok    the speed: four million bytes
+ok    23.4 million bits a second are noted
+ok    nonsense is not
+ok    Safari's other questions are no visits
+ok    something else gets nothing
+ok    an iPhone gives its internet: one more address, before the one inside the car
+ok    Stop: closed, and all is as before
+ok    nobody is let in any more
+ok    no network, no firewall: said, and nothing else
+ok    after ten minutes it closes by itself
+ok    the app ends: nothing is left
+ok    the port is taken: said
+19 checks, 0 failed
+ok    nothing is chosen: nothing is put there
+ok    another library: it is left alone
+ok    something is chosen: it is there, and waits for music
+ok    silence before the first
+ok    music begins: ours is in its stream, and the car's own function was asked both times
+ok    all of it off: each sample is as it came, 64 later
+ok    Bass: 60 Hz is raised over 3000 Hz
+ok    and the rest is hardly lowered: it is as loud as the original
+ok    Warm: 12000 Hz is lowered
+ok    Voice: 2300 Hz over 100 Hz
+ok    Bright: 14000 Hz over 500 Hz
+ok    Flat again: as it came
+      profile  5:   2.1  -1.3   0.6   2.1 dB at 45, 250, 1000, 14000 Hz
+      profile  6:   0.4  -1.0   1.1   2.4 dB at 45, 250, 1000, 14000 Hz
+      profile  7:   2.5   0.2  -0.0  -0.8 dB at 45, 250, 1000, 14000 Hz
+      profile  8:   4.3  -2.7   0.1   3.6 dB at 45, 250, 1000, 14000 Hz
+      profile  9:   5.5  -1.7   0.3   0.5 dB at 45, 250, 1000, 14000 Hz
+      profile 10:  -2.0   0.8   1.0   0.9 dB at 45, 250, 1000, 14000 Hz
+ok    Studio: a little more at both ends, less boom
+ok    Signature: deep, clear, no boom
+ok    Concert: soft highs
+ok    Deep bass: the most at the lowest
+ok    Stage: the middle is in front
+ok    Night: less bass
+ok    My EQ: 6 up over the rest
+ok    6 down
+ok    and the others stay, but for the loudness
+ok    all at 0: nothing is changed
+ok    with another profile they do not count
+ok    all at 6 up, as loud as can be: the limiter holds it
+      tone  1: +0.49 dB beside the original
+      tone  2: +0.49 dB beside the original
+      tone  3: +0.49 dB beside the original
+      tone  4: +0.49 dB beside the original
+      tone  5: +0.49 dB beside the original
+      tone  6: +0.49 dB beside the original
+      tone  7: +0.49 dB beside the original
+      tone  8: +0.49 dB beside the original
+      tone  9: +0.49 dB beside the original
+      tone 10: +0.49 dB beside the original
+      tone 11: +0.41 dB beside the original
+ok    each tone is as loud as the original, and Loud and Louder 3 and 5 dB over that
+      a tone at 0.500: noise and distortion at -92.3 dB, the third overtone -116.8 dB; 16 bits themselves have -98.1
+ok    noise and distortion are at the limit of 16 bits
+ok    and none of it is an overtone
+      a tone at 0.100: noise and distortion at -92.2 dB, the third overtone -118.4 dB; 16 bits themselves have -98.1
+ok    noise and distortion are at the limit of 16 bits
+ok    and none of it is an overtone
+      a tone at 0.001: noise and distortion at -92.3 dB, the third overtone -117.9 dB; 16 bits themselves have -98.1
+ok    noise and distortion are at the limit of 16 bits
+ok    and none of it is an overtone
+      30 Hz with Bass: -92.3 dB
+ok    the lowest bass is as clean
+      loudest 32700, largest step 286, held 1878
+ok    as loud as can be, and more bass: nothing is cut off, and there is no click
+ok    Extra wide: what is the same on both sides is not touched
+      the difference: 2.01 times, the sum changes by 0.00022
+ok    what differs is larger
+ok    and both together are as before: in mono nothing is lost
+      even: 10.8, 10.8, 0.1 dB
+ok    Even: quiet is raised, loud is lowered
+ok    so far it went well: that is noted
+      largest step 4588
+ok    many taps while it plays: no click
+ok    48000 a second: the filters for that
+ok    a call: not touched
+ok    and the page can say so
+ok    Siri: not touched
+ok    24 bits: not touched
+ok    the voice of the directions: not touched
+ok    a stream that leads somewhere else: left alone
+ok    the app ends: the car's own function is back, and what plays goes on as it came
+ok    bit by bit
+ok    one of another version is there: it is taken out, and not built upon
+ok    one of this version, from before: it goes on
+ok    the last run ended badly: all of it is off
+ok    and a tap tries it anew
+52 checks, 0 failed
+      300 hours, 48000 taps and mishaps, the map began 8082 times; after 1200 of 1200 quarters it was there, 537 of them with High resolution
+ok    never in a state that does not exist
+ok    the map is there again each time
+ok    with High resolution, too
+3 checks, 0 failed
+      a scaler that takes     3      6     10     14     20     28 ms
+      the iPhone's only       31     31     31     31     31     31   
+      with ours               58     60     60     52     37     27   
+      and the song line       60     60     59     50     21     27   
+      and Sound, 10 of 100    60     60     59     42     33     31   
+      and a tilted map        60     60     55     44     36     31   
+      all of it, in town      60     60     55     44     36     31   
+ok    no combination shows a wrong picture, and none is drawn into the one on show
+ok    up to 10 ms: 40 a second at least, with all of it on (in town the map moves by less than a dot for each refresh: more there is not to show)
+ok    and never more than the display has
+      the iPhone sends 62 a second: 60 are shown, 0 of them ours, 0 wrong
+ok    nothing wrong
+      the iPhone sends 41 a second: 60 are shown, 18 of them ours, 0 wrong
+ok    nothing wrong
+      the iPhone sends 31 a second: 58 are shown, 26 of them ours, 0 wrong
+ok    nothing wrong
+      the iPhone sends 25 a second: 60 are shown, 34 of them ours, 0 wrong
+ok    nothing wrong
+      the iPhone sends 18 a second: 59 are shown, 40 of them ours, 0 wrong
+ok    nothing wrong
+      the iPhone sends 15 a second: 15 are shown, 0 of them ours, 0 wrong
+ok    nothing wrong
+      16 other speeds of the car and the iPhone: 11 of them with pictures of ours, 0 wrong ones
+ok    never a smeared one, however fast the road and however slow the iPhone
+10 checks, 0 failed
+      1250 of 4000 broken ones still gave a picture
+      2271 of 4000 broken ones still gave a picture
+      1343 of 4000 broken ones still gave a picture
+cover_test: 72 checks, 0 failed
+ok    the car's own function is called first, as the library does, and no register or stack is lost 
+ok    30000 samples are those of the PC, bit by bit 
+ok    and so is all that it remembers 
+ok    a sound gets ready: passed on, with the answer 
+ok    it starts: ours is in its stream 
+      558 steps for each sample, 26.8 million a second
+ok    that is less than 40 million a second 
+0 failed
+ok    a whole map: each fourth byte is 255, the colours and all around it stay
+0 failed

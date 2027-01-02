@@ -1,0 +1,5 @@
+Nordlys beta (1 apps)
+Discover in Homebrew: not shown ("discoverable" is not true)
+ok    Nordlys 0.23.0  (IHU 3.0 only)
+all good
+once pushed, users add it in the Store as:  mortymortmort/Nordlys@more-fps

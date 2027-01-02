@@ -1,0 +1,3505 @@
+ok     home: inside: Nordlys
+ok     home: inside: Nordlys looks for CarPlay in your car.
+ok     home: inside: Open full view
+ok     opened, and nothing is known yet: it stays on the home screen
+ok     the camera is on: not over it
+ok     not at once
+ok     then full view comes by itself, also without an iPhone: the tests are there
+ok     only once
+ok     and not after the key for the home screen
+ok     opened again: again
+ok     also after a start that ended badly, as CarPlay does not open by itself
+ok     the car's program is found much later: the screen is not taken
+ok     full view was opened by hand meanwhile: nothing more is asked for
+ok     Open full view asks the unit
+ok     in full view CarPlay does not open by itself
+ok     nothing found yet: inside: Nordlys
+ok     nothing found yet: inside: Nordlys looks for CarPlay in your car.
+ok     nothing found yet: inside: Nordlys shows Maps from your iPhone on the driver display (DIM). Use it only when you are parked.
+ok     nothing can be done before the car's program is found
+ok     which it says
+ok     no iPhone: inside: Nordlys
+ok     no iPhone: inside: Settings
+ok     no iPhone: inside: Connect your iPhone.
+ok     no iPhone: inside: Nordlys shows Maps from your iPhone on the driver display (DIM). Use it only when you are parked.
+ok     no iPhone: inside: Waiting for iPhone
+ok     no iPhone: inside: Driver map: off
+ok     no iPhone: inside: Size button: off
+ok     no iPhone: inside: Song line: off
+ok     no iPhone: inside: Light or dark: Auto
+ok     nothing is wanted without an iPhone either
+ok     the page says to connect it
+ok     there is no button for CarPlay
+ok     ready: inside: Nordlys
+ok     ready: inside: Settings
+ok     ready: inside: Your iPhone is connected.
+ok     ready: inside: Nordlys shows Maps from your iPhone on the driver display (DIM). Use it only when you are parked.
+ok     ready: inside: Open CarPlay
+ok     ready: inside: Driver map: off
+ok     ready: inside: Size button: off
+ok     ready: inside: Song line: off
+ok     ready: inside: Light or dark: Auto
+ok     an iPhone comes: CarPlay does not cover the tests
+ok     ready
+ok     a tap sets the size where it was left alone, and opens it
+ok     one tap opens it
+ok     the iPhone is unplugged before its picture came: the next one opens by itself
+ok     once
+ok     asking: inside: Nordlys
+ok     asking: inside: Settings
+ok     asking: inside: Nordlys waits for the picture from your iPhone.
+ok     asking: inside: Nordlys shows Maps from your iPhone on the driver display (DIM). Use it only when you are parked.
+ok     asking: inside: Stop
+ok     asking: inside: Song line: off
+ok     asking: inside: Light or dark: Auto
+ok     while it asks, that is said
+ok     and a tap stops it
+ok     once more: inside: Nordlys
+ok     once more: inside: Settings
+ok     once more: inside: Your iPhone connects again to get full view. This can take 30 seconds.
+ok     once more: inside: Nordlys shows Maps from your iPhone on the driver display (DIM). Use it only when you are parked.
+ok     once more: inside: Song line: off
+ok     once more: inside: Light or dark: Auto
+ok     while the iPhone connects once more, that is said
+ok     not back: inside: Nordlys
+ok     not back: inside: Settings
+ok     not back: inside: Your iPhone did not send a picture. Disconnect your iPhone. Then connect it again.
+ok     not back: inside: Nordlys shows Maps from your iPhone on the driver display (DIM). Use it only when you are parked.
+ok     not back: inside: Waiting for iPhone
+ok     not back: inside: Driver map: off
+ok     not back: inside: Size button: off
+ok     not back: inside: Song line: off
+ok     not back: inside: Light or dark: Auto
+ok     nothing was asked for
+ok     what to do if it does not come back
+ok     and it can be asked once more
+ok     the page makes room
+ok     a finger on the picture is told at once
+ok     on the video plane nothing covers the picture
+ok     else there is a ground under it
+ok     the reversing camera comes: no word, and nothing to tap
+ok     the last picture is to stay
+ok     however long it takes
+ok     a tap there does nothing
+ok     the picture is back
+ok     the last one goes
+ok     a minute is not yet long
+ok     after a long wait the last picture goes, and CarPlay stays asked for
+ok     and the page says how things stand
+ok     CarPlay comes back from there, too
+ok     the next time it is as the first time
+ok     and an iPhone that is asked for the first time is said
+ok     no picture after all: the page says why
+ok     the iPhone connects once more: the page says so
+ok     full view is left meanwhile: the home screen is as ever
+ok     and back in full view the page is there
+ok     live, small: inside: To get full view, disconnect your iPhone. Then connect it again.
+ok     a small picture says how it gets large
+ok     leaving full view ends it
+ok     small: inside: Nordlys
+ok     small: inside: Settings
+ok     small: inside: Your iPhone is connected.
+ok     small: inside: Back to CarPlay
+ok     small: inside: Driver map: off
+ok     small: inside: Size button: off
+ok     small: inside: Song line: off
+ok     small: inside: Light or dark: Auto
+ok     back in full view it waits for a tap
+ok     and the page is there until then
+ok     the iPhone was unplugged after its picture: the next one does not cover the tests
+ok     ended -1: inside: Nordlys
+ok     ended -1: inside: Settings
+ok     ended -1: inside: Nordlys cannot find CarPlay in your car. Tap Try again.
+ok     ended -1: inside: Try again
+ok     ended -1: inside: Driver map: off
+ok     ended -1: inside: Size button: off
+ok     ended -1: inside: Song line: off
+ok     ended -1: inside: Light or dark: Auto
+ok     why it ended: cannot find CarPlay
+ok     ended -2: inside: Nordlys
+ok     ended -2: inside: Settings
+ok     ended -2: inside: CarPlay in your car did not answer. Tap Try again.
+ok     ended -2: inside: Try again
+ok     ended -2: inside: Driver map: off
+ok     ended -2: inside: Size button: off
+ok     ended -2: inside: Song line: off
+ok     ended -2: inside: Light or dark: Auto
+ok     why it ended: did not answer
+ok     ended -3: inside: Nordlys
+ok     ended -3: inside: Settings
+ok     ended -3: inside: Your iPhone did not send a picture. Tap Try again.
+ok     ended -3: inside: Try again
+ok     ended -3: inside: Driver map: off
+ok     ended -3: inside: Size button: off
+ok     ended -3: inside: Song line: off
+ok     ended -3: inside: Light or dark: Auto
+ok     why it ended: did not send a picture
+ok     ended -4: inside: Nordlys
+ok     ended -4: inside: Settings
+ok     ended -4: inside: Your car cannot show the picture now. Tap Try again. If this does not help, restart your head unit.
+ok     ended -4: inside: Try again
+ok     ended -4: inside: Driver map: off
+ok     ended -4: inside: Size button: off
+ok     ended -4: inside: Song line: off
+ok     ended -4: inside: Light or dark: Auto
+ok     why it ended: restart your head unit
+ok     it can be tried again
+ok     without an iPhone that is no longer of interest
+ok     car -1: inside: Nordlys
+ok     car -1: inside: Nordlys cannot connect to CarPlay in your car. It made no changes.
+ok     cannot connect to CarPlay
+ok     home, car -1: inside: Nordlys
+ok     home, car -1: inside: Nordlys cannot connect to CarPlay in your car. It made no changes.
+ok     home, car -1: inside: Open full view
+ok     on the home screen, too
+ok     car -2: inside: Nordlys
+ok     car -2: inside: Nordlys does not operate with the CarPlay version in your car. It made no changes.
+ok     does not operate with the CarPlay version
+ok     home, car -2: inside: Nordlys
+ok     home, car -2: inside: Nordlys does not operate with the CarPlay version in your car. It made no changes.
+ok     home, car -2: inside: Open full view
+ok     on the home screen, too
+ok     car -3: inside: Nordlys
+ok     car -3: inside: Nordlys is taking over CarPlay. This can take a few seconds.
+ok     is taking over CarPlay
+ok     home, car -3: inside: Nordlys
+ok     home, car -3: inside: Nordlys is taking over CarPlay. This can take a few seconds.
+ok     home, car -3: inside: Open full view
+ok     on the home screen, too
+ok     home, nothing yet: inside: Nordlys
+ok     home, nothing yet: inside: Nordlys looks for CarPlay in your car.
+ok     home, nothing yet: inside: Open full view
+ok     home, no iPhone: inside: Nordlys
+ok     home, no iPhone: inside: Connect your iPhone.
+ok     home, no iPhone: inside: Open full view
+ok     the home screen promises nothing
+ok     home, iPhone: inside: Nordlys
+ok     home, iPhone: inside: Your iPhone is connected.
+ok     home, iPhone: inside: Open full view
+ok     an iPhone is there
+ok     no iPhone: the page promises nothing
+ok     nor after a bad start
+ok     size left alone: inside: Nordlys
+ok     size left alone: inside: Settings
+ok     size left alone: inside: Your head unit stopped soon after the last start. To try full view again, tap Open CarPlay.
+ok     size left alone: inside: Open CarPlay
+ok     size left alone: inside: Driver map: off
+ok     size left alone: inside: Size button: off
+ok     size left alone: inside: Song line: off
+ok     size left alone: inside: Light or dark: Auto
+ok     the size was left alone after a bad start: that is said, and a tap changes it, also without an iPhone
+ok     that tap
+ok     then it is as ever
+ok     why it ended is only for full view
+ok     home, not back: inside: Nordlys
+ok     home, not back: inside: Your iPhone did not send a picture. Disconnect your iPhone. Then connect it again.
+ok     home, not back: inside: Open full view
+ok     but not what to do
+ok     home, once more: inside: Nordlys
+ok     home, once more: inside: Your iPhone connects again to get full view. This can take 30 seconds.
+ok     home, once more: inside: Open full view
+ok     the picture is only for full view
+ok     home, no banner: inside: Nordlys
+ok     home, no banner: inside: Your iPhone is connected.
+ok     home, no banner: inside: Open full view
+ok     on the home screen there is nothing of it
+ok     menu: inside: Nordlys
+ok     menu: inside: Settings
+ok     menu: inside: Connect your iPhone.
+ok     menu: inside: Waiting for iPhone
+ok     menu: inside: Driver map: off
+ok     menu: inside: Size button: off
+ok     menu: inside: Song line: off
+ok     menu: inside: Light or dark: Auto
+ok     the menu without an iPhone: the driver display and its two settings
+ok     the page says what it is for, and when
+ok     nothing is left of the old tests
+ok     menu, iPhone: inside: Nordlys
+ok     menu, iPhone: inside: Settings
+ok     menu, iPhone: inside: Your iPhone is connected.
+ok     menu, iPhone: inside: Back to CarPlay
+ok     menu, iPhone: inside: Driver map: off
+ok     menu, iPhone: inside: Size button: off
+ok     menu, iPhone: inside: Song line: off
+ok     menu, iPhone: inside: Light or dark: Auto
+ok     with an iPhone: CarPlay above it
+ok     and nothing covers them by itself
+ok     nothing lies over anything else
+ok     nothing to tap while the car's program is not there: 0
+ok     nothing to tap while the car's program is not there: -1
+ok     nothing to tap while the car's program is not there: -2
+ok     nothing to tap while the car's program is not there: -3
+ok     settings: inside: Back
+ok     settings: inside: Settings
+ok     settings: inside: Save settings
+ok     settings: inside: Map
+ok     settings: inside: CarPlay
+ok     settings: inside: Sound
+ok     settings: inside: Look
+ok     settings: inside: Car
+ok     settings: inside: Pinch to zoom: off
+ok     settings: inside: CarPlay on home screen: off
+ok     settings: inside: CarPlay icon bar: Auto
+ok     settings: inside: After a change, connect your iPhone again.
+ok     largeMap: Directions and text: Medium
+ok     and the key says so
+ok     largeMap: Directions and text: Large
+ok     and the key says so
+ok     largeMap: Directions and text: Extra large
+ok     and the key says so
+ok     largeMap: Directions and text: Small
+ok     and the key says so
+ok     largeMap: Directions and text: Normal
+ok     and the key says so
+ok     dock: CarPlay icon bar: Bottom
+ok     and the key says so
+ok     dock: CarPlay icon bar: Side
+ok     and the key says so
+ok     dock: CarPlay icon bar: Auto
+ok     and the key says so
+ok     the way back changes nothing
+ok     the memory of the car's CarPlay program was damaged: what to do is said first
+ok     that the car's map is not back is said, also if nobody has tapped anything
+ok     nor that 0.1.9 was cut off in its video test, which leaves CarPlay without a decoder
+ok     other things of that kind are not
+ok     mapping 0: it ends before CarPlay's picture came: it is not closed halfway
+ok     and CarPlay is not wanted any more
+ok     mapping -5: it ends before CarPlay's picture came: it is not closed halfway
+ok     and CarPlay is not wanted any more
+ok     it ends with the picture there: CarPlay goes, and the page is there
+ok     while the reversing camera has the screen nothing is asked for
+ok     a tap turns the driver display on
+ok     CarPlay opens with the next iPhone
+ok     map, connect: inside: Nordlys
+ok     map, connect: inside: Settings
+ok     map, connect: inside: Your iPhone is not connected.
+ok     map, connect: inside: Connect your iPhone now. CarPlay opens automatically. Then look at the driver display. To change it, tap the Nordlys icon in CarPlay. If there is no icon, push the home button.
+ok     map, connect: inside: Driver map: on
+ok     map, connect: inside: Size button: off
+ok     map, connect: inside: Song line: off
+ok     map, connect: inside: Light or dark: Auto
+ok     the page says what to do
+ok     only its own button is there
+ok     ended before an iPhone came: CarPlay is not wanted any more
+ok     with an iPhone connected
+ok     CarPlay does not open yet: this iPhone was not told
+ok     map, connect again: inside: Nordlys
+ok     map, connect again: inside: Settings
+ok     map, connect again: inside: Your iPhone is connected.
+ok     map, connect again: inside: Disconnect your iPhone. Then connect it again. CarPlay opens automatically. Then look at the driver display. To change it, tap the Nordlys icon in CarPlay. If there is no icon, push the home button.
+ok     map, connect again: inside: Driver map: on
+ok     map, connect again: inside: Size button: off
+ok     map, connect again: inside: Song line: off
+ok     map, connect again: inside: Light or dark: Auto
+ok     the page says so
+ok     unplugged: CarPlay opens with the next one
+ok     once
+ok     map, waits: inside: Nordlys
+ok     map, waits: inside: Settings
+ok     map, waits: inside: Nordlys waits for the picture from your iPhone.
+ok     map, waits: inside: The driver display waits for your iPhone.
+ok     map, waits: inside: Stop
+ok     map, waits: inside: Driver map: on
+ok     map, waits: inside: Song line: off
+ok     map, waits: inside: Light or dark: Auto
+ok     it waits for the map
+ok     CarPlay is there: a label over it for a moment, and the program knows
+ok     map, over the picture: inside: Display: wait
+ok     it says that none has come yet, and there is no key over CarPlay
+ok     a finger on the label is for the iPhone
+ok     the small picture's note is not there
+ok     it comes, and is not to be seen yet
+ok     the label begins anew, as something new is to be seen
+ok     it is between the gauges
+ok     map, on: inside: Display: on
+ok     the label goes by itself
+ok     and CarPlay is free
+ok     map, options: inside: Nordlys
+ok     map, options: inside: Settings
+ok     map, options: inside: Your iPhone is connected.
+ok     map, options: inside: Your iPhone is on the driver display.
+ok     map, options: inside: Back to CarPlay
+ok     map, options: inside: Driver map: on
+ok     map, options: inside: Size button: off
+ok     map, options: inside: Song line: off
+ok     map, options: inside: Light or dark: Auto
+ok     map, options: inside: Zoom in
+ok     map, options: inside: Zoom out
+ok     the page: what one sees, the keys for it, its end, and CarPlay
+ok     nothing lies over anything else
+ok     nor with the longest thing that can be said there
+ok     larger
+ok     smaller
+ok     settings, map on: inside: Back
+ok     settings, map on: inside: Settings
+ok     settings, map on: inside: Save settings
+ok     settings, map on: inside: Map
+ok     settings, map on: inside: CarPlay
+ok     settings, map on: inside: Sound
+ok     settings, map on: inside: Look
+ok     settings, map on: inside: Car
+ok     settings, map on: inside: Pinch to zoom: off
+ok     settings, map on: inside: CarPlay on home screen: off
+ok     settings, map on: inside: CarPlay icon bar: Auto
+ok     settings, map on: inside: To change the pale ones, turn Driver map off first.
+ok     what the iPhone only hears when it connects cannot be changed now
+ok     and a tap there does nothing
+ok     view: Driver map shows: Map only
+ok     and the key says so
+ok     view: Driver map shows: Turn only
+ok     and the key says so
+ok     view: Driver map shows: Map and turn
+ok     and the key says so
+ok     cardAt: Turn and arrival: Top
+ok     and the key says so
+ok     cardAt: Turn and arrival: Left
+ok     and the key says so
+ok     cardAt: Turn and arrival: Right
+ok     and the key says so
+ok     cardAt: Turn and arrival: Automatic
+ok     and the key says so
+ok     arrival: Arrival time: off
+ok     and the key says so
+ok     arrival: Arrival time: on
+ok     and the key says so
+ok     compass: Compass: on
+ok     and the key says so
+ok     compass: Compass: off
+ok     and the key says so
+ok     a tap ends it
+ok     over: the label goes, and CarPlay goes by itself
+ok     nothing is over the picture any more
+ok     OVER WHILE CARPLAY IS ON ITS WAY: IT IS NOT CLOSED HALFWAY (a black part of the screen, in the car)
+ok     nor a moment later
+ok     the page says why it is over
+ok     its picture has come: now it is closed
+ok     and nobody waits any more
+ok     once
+ok     nor while the iPhone connects once more
+ok     but when its picture is there
+ok     no picture comes, and the app has given up: closed, too
+ok     neither for long: closed all the same
+ok     the home screen comes meanwhile: closed at once
+ok     and nobody waits
+ok     display, over: inside: Nordlys
+ok     display, over: inside: Settings
+ok     display, over: inside: Your iPhone is connected.
+ok     display, over: inside: The map of your car is on the driver display again.
+ok     display, over: inside: Back to CarPlay
+ok     display, over: inside: Driver map: off
+ok     display, over: inside: Size button: off
+ok     display, over: inside: Song line: off
+ok     display, over: inside: Light or dark: Auto
+ok     it is over: no question, and it can be turned on again
+ok     or that nothing came
+ok     with the larger view on, that may be the reason
+ok     map, ended -12: inside: Nordlys
+ok     map, ended -12: inside: Settings
+ok     map, ended -12: inside: Your iPhone is connected.
+ok     map, ended -12: inside: The app cannot show the map of your car again. Restart your head unit.
+ok     map, ended -12: inside: Back to CarPlay
+ok     map, ended -12: inside: Driver map: off
+ok     map, ended -12: inside: Size button: off
+ok     map, ended -12: inside: Song line: off
+ok     map, ended -12: inside: Light or dark: Auto
+ok     it can be tried again
+ok     map, ended -11: inside: Nordlys
+ok     map, ended -11: inside: Settings
+ok     map, ended -11: inside: Your iPhone is connected.
+ok     map, ended -11: inside: The app cannot use the driver display now. The map of your car is there again. Turn on the function again. If you see this text again, restart your head unit.
+ok     map, ended -11: inside: Back to CarPlay
+ok     map, ended -11: inside: Driver map: off
+ok     map, ended -11: inside: Size button: off
+ok     map, ended -11: inside: Song line: off
+ok     map, ended -11: inside: Light or dark: Auto
+ok     it can be tried again
+ok     map, ended -10: inside: Nordlys
+ok     map, ended -10: inside: Settings
+ok     map, ended -10: inside: Your iPhone is connected.
+ok     map, ended -10: inside: The app did not find the map of your car on the driver display. Make it visible. Then try again.
+ok     map, ended -10: inside: Back to CarPlay
+ok     map, ended -10: inside: Driver map: off
+ok     map, ended -10: inside: Size button: off
+ok     map, ended -10: inside: Song line: off
+ok     map, ended -10: inside: Light or dark: Auto
+ok     it can be tried again
+ok     map, ended -9: inside: Nordlys
+ok     map, ended -9: inside: Settings
+ok     map, ended -9: inside: Your iPhone is connected.
+ok     map, ended -9: inside: The app could not show your iPhone on the driver display. The map of your car is there again. Turn on the function again.
+ok     map, ended -9: inside: Back to CarPlay
+ok     map, ended -9: inside: Driver map: off
+ok     map, ended -9: inside: Size button: off
+ok     map, ended -9: inside: Song line: off
+ok     map, ended -9: inside: Light or dark: Auto
+ok     it can be tried again
+ok     map, ended -7: inside: Nordlys
+ok     map, ended -7: inside: Settings
+ok     map, ended -7: inside: Your iPhone is connected.
+ok     map, ended -7: inside: CarPlay in your car stopped. Restart your head unit.
+ok     map, ended -7: inside: Back to CarPlay
+ok     map, ended -7: inside: Driver map: off
+ok     map, ended -7: inside: Size button: off
+ok     map, ended -7: inside: Song line: off
+ok     map, ended -7: inside: Light or dark: Auto
+ok     it can be tried again
+ok     map, ended -6: inside: Nordlys
+ok     map, ended -6: inside: Settings
+ok     map, ended -6: inside: Your iPhone is connected.
+ok     map, ended -6: inside: An older version of the app is in the memory. Restart your head unit.
+ok     map, ended -6: inside: Back to CarPlay
+ok     map, ended -6: inside: Driver map: off
+ok     map, ended -6: inside: Size button: off
+ok     map, ended -6: inside: Song line: off
+ok     map, ended -6: inside: Light or dark: Auto
+ok     it can be tried again
+ok     map, ended -5: inside: Nordlys
+ok     map, ended -5: inside: Settings
+ok     map, ended -5: inside: Your iPhone is connected.
+ok     map, ended -5: inside: The driver display function stopped, because your iPhone did not send a picture. Turn it on again.
+ok     map, ended -5: inside: Back to CarPlay
+ok     map, ended -5: inside: Driver map: off
+ok     map, ended -5: inside: Size button: off
+ok     map, ended -5: inside: Song line: off
+ok     map, ended -5: inside: Light or dark: Auto
+ok     it can be tried again
+ok     map, ended -4: inside: Nordlys
+ok     map, ended -4: inside: Settings
+ok     map, ended -4: inside: Your iPhone is connected.
+ok     map, ended -4: inside: The app cannot change CarPlay now. Restart your head unit.
+ok     map, ended -4: inside: Back to CarPlay
+ok     map, ended -4: inside: Driver map: off
+ok     map, ended -4: inside: Size button: off
+ok     map, ended -4: inside: Song line: off
+ok     map, ended -4: inside: Light or dark: Auto
+ok     it can be tried again
+ok     map, ended -3: inside: Nordlys
+ok     map, ended -3: inside: Settings
+ok     map, ended -3: inside: Your iPhone is connected.
+ok     map, ended -3: inside: The driver display function did not start. The app made no changes. To try again, restart your head unit.
+ok     map, ended -3: inside: Back to CarPlay
+ok     map, ended -3: inside: Driver map: off
+ok     map, ended -3: inside: Size button: off
+ok     map, ended -3: inside: Song line: off
+ok     map, ended -3: inside: Light or dark: Auto
+ok     it can be tried again
+ok     map, ended -2: inside: Nordlys
+ok     map, ended -2: inside: Settings
+ok     map, ended -2: inside: Your iPhone is connected.
+ok     map, ended -2: inside: A different app changed CarPlay in your car. Restart your head unit.
+ok     map, ended -2: inside: Back to CarPlay
+ok     map, ended -2: inside: Driver map: off
+ok     map, ended -2: inside: Size button: off
+ok     map, ended -2: inside: Song line: off
+ok     map, ended -2: inside: Light or dark: Auto
+ok     it can be tried again
+ok     map, ended -1: inside: Nordlys
+ok     map, ended -1: inside: Settings
+ok     map, ended -1: inside: Your iPhone is connected.
+ok     map, ended -1: inside: The driver display function cannot operate in your car. The app made no changes.
+ok     map, ended -1: inside: Back to CarPlay
+ok     map, ended -1: inside: Driver map: off
+ok     map, ended -1: inside: Size button: off
+ok     map, ended -1: inside: Song line: off
+ok     map, ended -1: inside: Light or dark: Auto
+ok     it can be tried again
+ok     each reason has its own words
+ok     back in full view in the test, with the same iPhone: nothing opens
+ok     map, once more: inside: Nordlys
+ok     map, once more: inside: Settings
+ok     map, once more: inside: Your iPhone connects again to get full view. This can take 30 seconds.
+ok     map, once more: inside: Song line: off
+ok     map, once more: inside: Light or dark: Auto
+ok     while the iPhone connects once more the page says so, and only the tests that do not disturb it could begin
+ok     view/dim.c looks for the label where it is, beside its words
+ok     our icon in CarPlay was tapped: CarPlay goes
+ok     icon, tapped: inside: Nordlys
+ok     icon, tapped: inside: Settings
+ok     icon, tapped: inside: Your iPhone is connected.
+ok     icon, tapped: inside: Your iPhone is on the driver display.
+ok     icon, tapped: inside: Back to CarPlay
+ok     icon, tapped: inside: Driver map: on
+ok     icon, tapped: inside: Size button: off
+ok     icon, tapped: inside: Song line: off
+ok     icon, tapped: inside: Light or dark: Auto
+ok     icon, tapped: inside: Zoom in
+ok     icon, tapped: inside: Zoom out
+ok     and the page has the keys for the display, its end and the way back
+ok     the way back
+ok     the next tap
+ok     a tap that is heard late, when the page is there already: nothing
+ok     nor on the home screen
+ok     the settings are there, and not the main page
+ok     CarPlay came and went: the main page
+ok     the home screen: the main page
+ok     and back
+ok     the car's program is gone: the main page says so
+ok     the settings: nothing is asked for
+ok     tabs: the map comes first
+ok     tab map: nothing lies over anything else
+ok     tabs: a tap leads to another one
+ok     tabs: it is there again the next time
+ok     keep: off at first
+ok     keep: a tap asks for it
+ok     keep: and it says so
+ok     keep: another tap ends it
+ok     speed: 25
+ok     speed: only that one is marked
+ok     tab map, 25: inside: Back
+ok     tab map, 25: inside: Settings
+ok     tab map, 25: inside: Save settings
+ok     tab map, 25: inside: Map
+ok     tab map, 25: inside: CarPlay
+ok     tab map, 25: inside: Sound
+ok     tab map, 25: inside: Look
+ok     tab map, 25: inside: Car
+ok     tab map, 25: inside: 8:15 PM
+ok     tab map, 25: inside: 500 ft   Main St
+ok     tab map, 25: inside: Keep driver map on: off
+ok     tab map, 25: inside: Map speed
+ok     tab map, 25: inside: Up to 25 a second
+ok     tab map, 25: inside: Smooth
+ok     tab map, 25: inside: Smoother
+ok     tab map, 25: inside: Smoothest
+ok     tab map, 25: inside: Driver map shows: Map and turn
+ok     tab map, 25: inside: Turn and arrival: Automatic
+ok     tab map, 25: inside: Arrival time: on
+ok     tab map, 25: inside: Compass: off
+ok     tab map, 25: inside: Song line: off
+ok     tab map, 25: inside: Directions and text: Normal
+ok     tab map, 25: inside: After a change, connect your iPhone again.
+ok     speed: 30
+ok     speed: only that one is marked
+ok     tab map, 30: inside: Back
+ok     tab map, 30: inside: Settings
+ok     tab map, 30: inside: Save settings
+ok     tab map, 30: inside: Map
+ok     tab map, 30: inside: CarPlay
+ok     tab map, 30: inside: Sound
+ok     tab map, 30: inside: Look
+ok     tab map, 30: inside: Car
+ok     tab map, 30: inside: 8:15 PM
+ok     tab map, 30: inside: 500 ft   Main St
+ok     tab map, 30: inside: Keep driver map on: off
+ok     tab map, 30: inside: Map speed
+ok     tab map, 30: inside: Up to 30 a second
+ok     tab map, 30: inside: Smooth
+ok     tab map, 30: inside: Smoother
+ok     tab map, 30: inside: Smoothest
+ok     tab map, 30: inside: Driver map shows: Map and turn
+ok     tab map, 30: inside: Turn and arrival: Automatic
+ok     tab map, 30: inside: Arrival time: on
+ok     tab map, 30: inside: Compass: off
+ok     tab map, 30: inside: Song line: off
+ok     tab map, 30: inside: Directions and text: Normal
+ok     tab map, 30: inside: After a change, connect your iPhone again.
+ok     speed: 60
+ok     speed: only that one is marked
+ok     tab map, 60: inside: Back
+ok     tab map, 60: inside: Settings
+ok     tab map, 60: inside: Save settings
+ok     tab map, 60: inside: Map
+ok     tab map, 60: inside: CarPlay
+ok     tab map, 60: inside: Sound
+ok     tab map, 60: inside: Look
+ok     tab map, 60: inside: Car
+ok     tab map, 60: inside: 8:15 PM
+ok     tab map, 60: inside: 500 ft   Main St
+ok     tab map, 60: inside: Keep driver map on: off
+ok     tab map, 60: inside: Map speed
+ok     tab map, 60: inside: 30 and extra ones
+ok     tab map, 60: inside: Smooth
+ok     tab map, 60: inside: Smoother
+ok     tab map, 60: inside: Smoothest
+ok     tab map, 60: inside: Driver map shows: Map and turn
+ok     tab map, 60: inside: Turn and arrival: Automatic
+ok     tab map, 60: inside: Arrival time: on
+ok     tab map, 60: inside: Compass: off
+ok     tab map, 60: inside: Song line: off
+ok     tab map, 60: inside: Directions and text: Normal
+ok     tab map, 60: inside: After a change, connect your iPhone again.
+ok     speed: 15, to which it went down by itself, is the first one, and said
+ok     speed: 20, to which it went down by itself, is the first one, and said
+ok     speed: the words end before the keys
+ok     tab map, view 0: inside: Back
+ok     tab map, view 0: inside: Settings
+ok     tab map, view 0: inside: Save settings
+ok     tab map, view 0: inside: Map
+ok     tab map, view 0: inside: CarPlay
+ok     tab map, view 0: inside: Sound
+ok     tab map, view 0: inside: Look
+ok     tab map, view 0: inside: Car
+ok     tab map, view 0: inside: 8:15 PM
+ok     tab map, view 0: inside: 500 ft   Main St
+ok     tab map, view 0: inside: Keep driver map on: off
+ok     tab map, view 0: inside: Map speed
+ok     tab map, view 0: inside: Up to 20 a second
+ok     tab map, view 0: inside: Smooth
+ok     tab map, view 0: inside: Smoother
+ok     tab map, view 0: inside: Smoothest
+ok     tab map, view 0: inside: Driver map shows: Map and turn
+ok     tab map, view 0: inside: Turn and arrival: Automatic
+ok     tab map, view 0: inside: Arrival time: on
+ok     tab map, view 0: inside: Compass: off
+ok     tab map, view 0: inside: Song line: off
+ok     tab map, view 0: inside: Directions and text: Normal
+ok     tab map, view 0: inside: After a change, connect your iPhone again.
+ok     map: the words end before the state, 0
+ok     tab map, view 1: inside: Back
+ok     tab map, view 1: inside: Settings
+ok     tab map, view 1: inside: Save settings
+ok     tab map, view 1: inside: Map
+ok     tab map, view 1: inside: CarPlay
+ok     tab map, view 1: inside: Sound
+ok     tab map, view 1: inside: Look
+ok     tab map, view 1: inside: Car
+ok     tab map, view 1: inside: 8:15 PM
+ok     tab map, view 1: inside: Keep driver map on: off
+ok     tab map, view 1: inside: Map speed
+ok     tab map, view 1: inside: Up to 20 a second
+ok     tab map, view 1: inside: Smooth
+ok     tab map, view 1: inside: Smoother
+ok     tab map, view 1: inside: Smoothest
+ok     tab map, view 1: inside: Driver map shows: Map only
+ok     tab map, view 1: inside: Turn and arrival: Automatic
+ok     tab map, view 1: inside: Arrival time: on
+ok     tab map, view 1: inside: Compass: off
+ok     tab map, view 1: inside: Song line: off
+ok     tab map, view 1: inside: Directions and text: Normal
+ok     tab map, view 1: inside: After a change, connect your iPhone again.
+ok     map: the words end before the state, 1
+ok     tab map, view 2: inside: Back
+ok     tab map, view 2: inside: Settings
+ok     tab map, view 2: inside: Save settings
+ok     tab map, view 2: inside: Map
+ok     tab map, view 2: inside: CarPlay
+ok     tab map, view 2: inside: Sound
+ok     tab map, view 2: inside: Look
+ok     tab map, view 2: inside: Car
+ok     tab map, view 2: inside: 500 ft   Main St
+ok     tab map, view 2: inside: Keep driver map on: off
+ok     tab map, view 2: inside: Map speed
+ok     tab map, view 2: inside: Up to 20 a second
+ok     tab map, view 2: inside: Smooth
+ok     tab map, view 2: inside: Smoother
+ok     tab map, view 2: inside: Smoothest
+ok     tab map, view 2: inside: Driver map shows: Turn only
+ok     tab map, view 2: inside: Turn and arrival: Automatic
+ok     tab map, view 2: inside: Arrival time: on
+ok     tab map, view 2: inside: Compass: off
+ok     tab map, view 2: inside: Song line: off
+ok     tab map, view 2: inside: Directions and text: Normal
+ok     tab map, view 2: inside: After a change, connect your iPhone again.
+ok     map: the words end before the state, 2
+ok     tab map, all of it: inside: Back
+ok     tab map, all of it: inside: Settings
+ok     tab map, all of it: inside: Save settings
+ok     tab map, all of it: inside: Map
+ok     tab map, all of it: inside: CarPlay
+ok     tab map, all of it: inside: Sound
+ok     tab map, all of it: inside: Look
+ok     tab map, all of it: inside: Car
+ok     tab map, all of it: inside: N
+ok     tab map, all of it: inside: 8:15 PM
+ok     tab map, all of it: inside: 500 ft   Main St
+ok     tab map, all of it: inside: Song – Artist
+ok     tab map, all of it: inside: 1:24
+ok     tab map, all of it: inside: Keep driver map on: off
+ok     tab map, all of it: inside: Map speed
+ok     tab map, all of it: inside: Up to 20 a second
+ok     tab map, all of it: inside: Smooth
+ok     tab map, all of it: inside: Smoother
+ok     tab map, all of it: inside: Smoothest
+ok     tab map, all of it: inside: Driver map shows: Map and turn
+ok     tab map, all of it: inside: Turn and arrival: Automatic
+ok     tab map, all of it: inside: Arrival time: on
+ok     tab map, all of it: inside: Compass: on
+ok     tab map, all of it: inside: Song line: on
+ok     tab map, all of it: inside: Directions and text: Normal
+ok     tab map, all of it: inside: After a change, connect your iPhone again.
+ok     tab map, large and light: inside: Back
+ok     tab map, large and light: inside: Settings
+ok     tab map, large and light: inside: Save settings
+ok     tab map, large and light: inside: Map
+ok     tab map, large and light: inside: CarPlay
+ok     tab map, large and light: inside: Sound
+ok     tab map, large and light: inside: Look
+ok     tab map, large and light: inside: Car
+ok     tab map, large and light: inside: N
+ok     tab map, large and light: inside: 8:15 PM
+ok     tab map, large and light: inside: 500 ft   Main St
+ok     tab map, large and light: inside: Song – Artist
+ok     tab map, large and light: inside: 1:24
+ok     tab map, large and light: inside: Keep driver map on: off
+ok     tab map, large and light: inside: Map speed
+ok     tab map, large and light: inside: Up to 20 a second
+ok     tab map, large and light: inside: Smooth
+ok     tab map, large and light: inside: Smoother
+ok     tab map, large and light: inside: Smoothest
+ok     tab map, large and light: inside: Driver map shows: Map and turn
+ok     tab map, large and light: inside: Turn and arrival: Automatic
+ok     tab map, large and light: inside: Arrival time: on
+ok     tab map, large and light: inside: Compass: on
+ok     tab map, large and light: inside: Song line: on
+ok     tab map, large and light: inside: Directions and text: Large
+ok     tab map, large and light: inside: After a change, connect your iPhone again.
+ok     song: a tap
+ok     song: on, on both pages
+ok     song: off
+ok     fingers: each is at least 50 high
+ok     no word of what the unit has not
+ok     tab carplay, little: inside: Back
+ok     tab carplay, little: inside: Settings
+ok     tab carplay, little: inside: Save settings
+ok     tab carplay, little: inside: Map
+ok     tab carplay, little: inside: CarPlay
+ok     tab carplay, little: inside: Sound
+ok     tab carplay, little: inside: Look
+ok     tab carplay, little: inside: Car
+ok     tab carplay, little: inside: Pinch to zoom: off
+ok     tab carplay, little: inside: CarPlay on home screen: off
+ok     tab carplay, little: inside: CarPlay icon bar: Auto
+ok     tab carplay, little: inside: After a change, connect your iPhone again.
+ok     tab carplay: inside: Back
+ok     tab carplay: inside: Settings
+ok     tab carplay: inside: Save settings
+ok     tab carplay: inside: Map
+ok     tab carplay: inside: CarPlay
+ok     tab carplay: inside: Sound
+ok     tab carplay: inside: Look
+ok     tab carplay: inside: Car
+ok     tab carplay: inside: High resolution: off
+ok     tab carplay: inside: Driver map first: off
+ok     tab carplay: inside: Smoother CarPlay: off
+ok     tab carplay: inside: Pinch to zoom: off
+ok     tab carplay: inside: CarPlay on home screen: off
+ok     tab carplay: inside: CarPlay icon bar: Auto
+ok     tab carplay: inside: Last time: up to 52 pictures a second
+ok     tab carplay: inside: Smoother CarPlay is off
+ok     tab carplay: inside: After a change, connect your iPhone again.
+ok     tab carplay: nothing lies over anything else
+ok     solvind: off
+ok     solvind: a tap asks for it
+ok     solvind: on
+ok     solvind: another tap ends it
+ok     tab carplay, solvind failed: inside: Back
+ok     tab carplay, solvind failed: inside: Settings
+ok     tab carplay, solvind failed: inside: Save settings
+ok     tab carplay, solvind failed: inside: Map
+ok     tab carplay, solvind failed: inside: CarPlay
+ok     tab carplay, solvind failed: inside: Sound
+ok     tab carplay, solvind failed: inside: Look
+ok     tab carplay, solvind failed: inside: Car
+ok     tab carplay, solvind failed: inside: High resolution: off
+ok     tab carplay, solvind failed: inside: Driver map first: off
+ok     tab carplay, solvind failed: inside: Smoother CarPlay: Failed
+ok     tab carplay, solvind failed: inside: Pinch to zoom: off
+ok     tab carplay, solvind failed: inside: CarPlay on home screen: off
+ok     tab carplay, solvind failed: inside: CarPlay icon bar: Auto
+ok     tab carplay, solvind failed: inside: After a change, connect your iPhone again.
+ok     solvind: it did not go well
+ok     solvind: a tap tries it again
+ok     solvind: with the map as well
+ok     solvind: rests in the stable version
+ok     high: off
+ok     high: a tap
+ok     high: on, and the home tile waits for it
+ok     high: off
+ok     high: off for the map
+ok     high: on, and the map is less smooth
+ok     high: on, in between
+ok     high: it has failed
+ok     high and the home tile: not while the map is on
+ok     pinch: a tap
+ok     pinch: on
+ok     pinch: off
+ok     tile: a tap
+ok     tile: on, and that is not the size button
+ok     tab carplay, tile: inside: Back
+ok     tab carplay, tile: inside: Settings
+ok     tab carplay, tile: inside: Save settings
+ok     tab carplay, tile: inside: Map
+ok     tab carplay, tile: inside: CarPlay
+ok     tab carplay, tile: inside: Sound
+ok     tab carplay, tile: inside: Look
+ok     tab carplay, tile: inside: Car
+ok     tab carplay, tile: inside: High resolution: off
+ok     tab carplay, tile: inside: Driver map first: off
+ok     tab carplay, tile: inside: Smoother CarPlay: on
+ok     tab carplay, tile: inside: Pinch to zoom: off
+ok     tab carplay, tile: inside: CarPlay on home screen: on
+ok     tab carplay, tile: inside: CarPlay icon bar: Auto
+ok     tab carplay, tile: inside: After a change, connect your iPhone again.
+ok     tile: off
+ok     carplay: the words end before the state, 0
+ok     carplay: the words end before the state, 1
+ok     carplay: the words end before the state, 2
+ok     light or dark: Light
+ok     light or dark: it says Light
+ok     light or dark: Dark
+ok     light or dark: it says Dark
+ok     light or dark: Auto
+ok     light or dark: it says Auto
+ok     tab look: inside: Back
+ok     tab look: inside: Settings
+ok     tab look: inside: Save settings
+ok     tab look: inside: Map
+ok     tab look: inside: CarPlay
+ok     tab look: inside: Sound
+ok     tab look: inside: Look
+ok     tab look: inside: Car
+ok     tab look: inside: Map and CarPlay: Auto
+ok     tab look: inside: This menu: Dark
+ok     tab look: inside: Theme: Aurora
+ok     tab look: inside: Driver display
+ok     tab look: nothing lies over anything else
+ok     accent: Green
+ok     accent: it says Green
+ok     tab look, Green: inside: Back
+ok     tab look, Green: inside: Settings
+ok     tab look, Green: inside: Save settings
+ok     tab look, Green: inside: Map
+ok     tab look, Green: inside: CarPlay
+ok     tab look, Green: inside: Sound
+ok     tab look, Green: inside: Look
+ok     tab look, Green: inside: Car
+ok     tab look, Green: inside: Map and CarPlay: Auto
+ok     tab look, Green: inside: This menu: Dark
+ok     tab look, Green: inside: Theme: Green
+ok     tab look, Green: inside: Driver display
+ok     accent: Violet
+ok     accent: it says Violet
+ok     tab look, Violet: inside: Back
+ok     tab look, Violet: inside: Settings
+ok     tab look, Violet: inside: Save settings
+ok     tab look, Violet: inside: Map
+ok     tab look, Violet: inside: CarPlay
+ok     tab look, Violet: inside: Sound
+ok     tab look, Violet: inside: Look
+ok     tab look, Violet: inside: Car
+ok     tab look, Violet: inside: Map and CarPlay: Auto
+ok     tab look, Violet: inside: This menu: Dark
+ok     tab look, Violet: inside: Theme: Violet
+ok     tab look, Violet: inside: Driver display
+ok     accent: Ice
+ok     accent: it says Ice
+ok     tab look, Ice: inside: Back
+ok     tab look, Ice: inside: Settings
+ok     tab look, Ice: inside: Save settings
+ok     tab look, Ice: inside: Map
+ok     tab look, Ice: inside: CarPlay
+ok     tab look, Ice: inside: Sound
+ok     tab look, Ice: inside: Look
+ok     tab look, Ice: inside: Car
+ok     tab look, Ice: inside: Map and CarPlay: Auto
+ok     tab look, Ice: inside: This menu: Dark
+ok     tab look, Ice: inside: Theme: Ice
+ok     tab look, Ice: inside: Driver display
+ok     accent: Sunset
+ok     accent: it says Sunset
+ok     tab look, Sunset: inside: Back
+ok     tab look, Sunset: inside: Settings
+ok     tab look, Sunset: inside: Save settings
+ok     tab look, Sunset: inside: Map
+ok     tab look, Sunset: inside: CarPlay
+ok     tab look, Sunset: inside: Sound
+ok     tab look, Sunset: inside: Look
+ok     tab look, Sunset: inside: Car
+ok     tab look, Sunset: inside: Map and CarPlay: Auto
+ok     tab look, Sunset: inside: This menu: Dark
+ok     tab look, Sunset: inside: Theme: Sunset
+ok     tab look, Sunset: inside: Driver display
+ok     accent: Rose
+ok     accent: it says Rose
+ok     tab look, Rose: inside: Back
+ok     tab look, Rose: inside: Settings
+ok     tab look, Rose: inside: Save settings
+ok     tab look, Rose: inside: Map
+ok     tab look, Rose: inside: CarPlay
+ok     tab look, Rose: inside: Sound
+ok     tab look, Rose: inside: Look
+ok     tab look, Rose: inside: Car
+ok     tab look, Rose: inside: Map and CarPlay: Auto
+ok     tab look, Rose: inside: This menu: Dark
+ok     tab look, Rose: inside: Theme: Rose
+ok     tab look, Rose: inside: Driver display
+ok     accent: Gold
+ok     accent: it says Gold
+ok     tab look, Gold: inside: Back
+ok     tab look, Gold: inside: Settings
+ok     tab look, Gold: inside: Save settings
+ok     tab look, Gold: inside: Map
+ok     tab look, Gold: inside: CarPlay
+ok     tab look, Gold: inside: Sound
+ok     tab look, Gold: inside: Look
+ok     tab look, Gold: inside: Car
+ok     tab look, Gold: inside: Map and CarPlay: Auto
+ok     tab look, Gold: inside: This menu: Dark
+ok     tab look, Gold: inside: Theme: Gold
+ok     tab look, Gold: inside: Driver display
+ok     accent: Silver
+ok     accent: it says Silver
+ok     tab look, Silver: inside: Back
+ok     tab look, Silver: inside: Settings
+ok     tab look, Silver: inside: Save settings
+ok     tab look, Silver: inside: Map
+ok     tab look, Silver: inside: CarPlay
+ok     tab look, Silver: inside: Sound
+ok     tab look, Silver: inside: Look
+ok     tab look, Silver: inside: Car
+ok     tab look, Silver: inside: Map and CarPlay: Auto
+ok     tab look, Silver: inside: This menu: Dark
+ok     tab look, Silver: inside: Theme: Silver
+ok     tab look, Silver: inside: Driver display
+ok     accent: Aurora
+ok     accent: it says Aurora
+ok     tab look, Aurora: inside: Back
+ok     tab look, Aurora: inside: Settings
+ok     tab look, Aurora: inside: Save settings
+ok     tab look, Aurora: inside: Map
+ok     tab look, Aurora: inside: CarPlay
+ok     tab look, Aurora: inside: Sound
+ok     tab look, Aurora: inside: Look
+ok     tab look, Aurora: inside: Car
+ok     tab look, Aurora: inside: Map and CarPlay: Auto
+ok     tab look, Aurora: inside: This menu: Dark
+ok     tab look, Aurora: inside: Theme: Aurora
+ok     tab look, Aurora: inside: Driver display
+ok     color: a tap on the one itself
+ok     color: and it is so
+ok     menu: light
+ok     menu: light, all of it
+ok     tab look, light: inside: Back
+ok     tab look, light: inside: Settings
+ok     tab look, light: inside: Save settings
+ok     tab look, light: inside: Map
+ok     tab look, light: inside: CarPlay
+ok     tab look, light: inside: Sound
+ok     tab look, light: inside: Look
+ok     tab look, light: inside: Car
+ok     tab look, light: inside: Map and CarPlay: Auto
+ok     tab look, light: inside: This menu: Light
+ok     tab look, light: inside: Theme: Aurora
+ok     tab look, light: inside: Driver display
+ok     tab map, light: inside: Back
+ok     tab map, light: inside: Settings
+ok     tab map, light: inside: Save settings
+ok     tab map, light: inside: Map
+ok     tab map, light: inside: CarPlay
+ok     tab map, light: inside: Sound
+ok     tab map, light: inside: Look
+ok     tab map, light: inside: Car
+ok     tab map, light: inside: 8:15 PM
+ok     tab map, light: inside: 500 ft   Main St
+ok     tab map, light: inside: Keep driver map on: off
+ok     tab map, light: inside: Map speed
+ok     tab map, light: inside: Up to 15 a second
+ok     tab map, light: inside: Smooth
+ok     tab map, light: inside: Smoother
+ok     tab map, light: inside: Smoothest
+ok     tab map, light: inside: Driver map shows: Map and turn
+ok     tab map, light: inside: Turn and arrival: Automatic
+ok     tab map, light: inside: Arrival time: on
+ok     tab map, light: inside: Compass: off
+ok     tab map, light: inside: Song line: off
+ok     tab map, light: inside: Directions and text: Normal
+ok     tab map, light: inside: After a change, connect your iPhone again.
+ok     tab sound: inside: Back
+ok     tab sound: inside: Settings
+ok     tab sound: inside: Save settings
+ok     tab sound: inside: Map
+ok     tab sound: inside: CarPlay
+ok     tab sound: inside: Sound
+ok     tab sound: inside: Look
+ok     tab sound: inside: Car
+ok     tab sound: inside: Sound profile
+ok     tab sound: inside: Flat
+ok     tab sound: inside: Studio
+ok     tab sound: inside: Signature
+ok     tab sound: inside: Stage
+ok     tab sound: inside: Concert
+ok     tab sound: inside: Deep bass
+ok     tab sound: inside: Bass
+ok     tab sound: inside: Warm
+ok     tab sound: inside: Bright
+ok     tab sound: inside: Voice
+ok     tab sound: inside: Night
+ok     tab sound: inside: My EQ
+ok     tab sound: inside: As your iPhone sends it
+ok     tab sound: inside: Loudness
+ok     tab sound: inside: Normal
+ok     tab sound: inside: Loud
+ok     tab sound: inside: Louder
+ok     tab sound: inside: Width
+ok     tab sound: inside: Off
+ok     tab sound: inside: Wide
+ok     tab sound: inside: Extra wide
+ok     tab sound: inside: Even volume: off
+ok     tab sound: inside: Off. CarPlay's music plays exactly as your iPhone sends it.
+ok     tab sound: nothing lies over anything else
+ok     sound: off
+ok     sound: tone1
+ok     sound: tone4
+ok     sound: tone0
+ok     sound: loud2
+ok     sound: loud1
+ok     sound: loud0
+ok     sound: wide2
+ok     sound: wide0
+ok     sound: wide1
+ok     sound: even
+ok     sound: wide0
+ok     sound: even
+ok     sound: profile 5, and what goes with it
+ok     sound: and a word about it
+ok     tab sound, profile 5: inside: Back
+ok     tab sound, profile 5: inside: Settings
+ok     tab sound, profile 5: inside: Save settings
+ok     tab sound, profile 5: inside: Map
+ok     tab sound, profile 5: inside: CarPlay
+ok     tab sound, profile 5: inside: Sound
+ok     tab sound, profile 5: inside: Look
+ok     tab sound, profile 5: inside: Car
+ok     tab sound, profile 5: inside: Sound profile
+ok     tab sound, profile 5: inside: Flat
+ok     tab sound, profile 5: inside: Studio
+ok     tab sound, profile 5: inside: Signature
+ok     tab sound, profile 5: inside: Stage
+ok     tab sound, profile 5: inside: Concert
+ok     tab sound, profile 5: inside: Deep bass
+ok     tab sound, profile 5: inside: Bass
+ok     tab sound, profile 5: inside: Warm
+ok     tab sound, profile 5: inside: Bright
+ok     tab sound, profile 5: inside: Voice
+ok     tab sound, profile 5: inside: Night
+ok     tab sound, profile 5: inside: My EQ
+ok     tab sound, profile 5: inside: Clean and balanced, with less boom from the doors
+ok     tab sound, profile 5: inside: Loudness
+ok     tab sound, profile 5: inside: Normal
+ok     tab sound, profile 5: inside: Loud
+ok     tab sound, profile 5: inside: Louder
+ok     tab sound, profile 5: inside: Width
+ok     tab sound, profile 5: inside: Off
+ok     tab sound, profile 5: inside: Wide
+ok     tab sound, profile 5: inside: Extra wide
+ok     tab sound, profile 5: inside: Even volume: off
+ok     tab sound, profile 5: inside: Off. CarPlay's music plays exactly as your iPhone sends it.
+ok     sound: profile 8, and what goes with it
+ok     sound: and a word about it
+ok     tab sound, profile 8: inside: Back
+ok     tab sound, profile 8: inside: Settings
+ok     tab sound, profile 8: inside: Save settings
+ok     tab sound, profile 8: inside: Map
+ok     tab sound, profile 8: inside: CarPlay
+ok     tab sound, profile 8: inside: Sound
+ok     tab sound, profile 8: inside: Look
+ok     tab sound, profile 8: inside: Car
+ok     tab sound, profile 8: inside: Sound profile
+ok     tab sound, profile 8: inside: Flat
+ok     tab sound, profile 8: inside: Studio
+ok     tab sound, profile 8: inside: Signature
+ok     tab sound, profile 8: inside: Stage
+ok     tab sound, profile 8: inside: Concert
+ok     tab sound, profile 8: inside: Deep bass
+ok     tab sound, profile 8: inside: Bass
+ok     tab sound, profile 8: inside: Warm
+ok     tab sound, profile 8: inside: Bright
+ok     tab sound, profile 8: inside: Voice
+ok     tab sound, profile 8: inside: Night
+ok     tab sound, profile 8: inside: My EQ
+ok     tab sound, profile 8: inside: Deep bass, clear highs and a wider sound
+ok     tab sound, profile 8: inside: Loudness
+ok     tab sound, profile 8: inside: Normal
+ok     tab sound, profile 8: inside: Loud
+ok     tab sound, profile 8: inside: Louder
+ok     tab sound, profile 8: inside: Width
+ok     tab sound, profile 8: inside: Off
+ok     tab sound, profile 8: inside: Wide
+ok     tab sound, profile 8: inside: Extra wide
+ok     tab sound, profile 8: inside: Even volume: off
+ok     tab sound, profile 8: inside: Off. CarPlay's music plays exactly as your iPhone sends it.
+ok     sound: profile 6, and what goes with it
+ok     sound: and a word about it
+ok     tab sound, profile 6: inside: Back
+ok     tab sound, profile 6: inside: Settings
+ok     tab sound, profile 6: inside: Save settings
+ok     tab sound, profile 6: inside: Map
+ok     tab sound, profile 6: inside: CarPlay
+ok     tab sound, profile 6: inside: Sound
+ok     tab sound, profile 6: inside: Look
+ok     tab sound, profile 6: inside: Car
+ok     tab sound, profile 6: inside: Sound profile
+ok     tab sound, profile 6: inside: Flat
+ok     tab sound, profile 6: inside: Studio
+ok     tab sound, profile 6: inside: Signature
+ok     tab sound, profile 6: inside: Stage
+ok     tab sound, profile 6: inside: Concert
+ok     tab sound, profile 6: inside: Deep bass
+ok     tab sound, profile 6: inside: Bass
+ok     tab sound, profile 6: inside: Warm
+ok     tab sound, profile 6: inside: Bright
+ok     tab sound, profile 6: inside: Voice
+ok     tab sound, profile 6: inside: Night
+ok     tab sound, profile 6: inside: My EQ
+ok     tab sound, profile 6: inside: Singers up front, the band wide around them
+ok     tab sound, profile 6: inside: Loudness
+ok     tab sound, profile 6: inside: Normal
+ok     tab sound, profile 6: inside: Loud
+ok     tab sound, profile 6: inside: Louder
+ok     tab sound, profile 6: inside: Width
+ok     tab sound, profile 6: inside: Off
+ok     tab sound, profile 6: inside: Wide
+ok     tab sound, profile 6: inside: Extra wide
+ok     tab sound, profile 6: inside: Even volume: off
+ok     tab sound, profile 6: inside: Off. CarPlay's music plays exactly as your iPhone sends it.
+ok     sound: profile 7, and what goes with it
+ok     sound: and a word about it
+ok     tab sound, profile 7: inside: Back
+ok     tab sound, profile 7: inside: Settings
+ok     tab sound, profile 7: inside: Save settings
+ok     tab sound, profile 7: inside: Map
+ok     tab sound, profile 7: inside: CarPlay
+ok     tab sound, profile 7: inside: Sound
+ok     tab sound, profile 7: inside: Look
+ok     tab sound, profile 7: inside: Car
+ok     tab sound, profile 7: inside: Sound profile
+ok     tab sound, profile 7: inside: Flat
+ok     tab sound, profile 7: inside: Studio
+ok     tab sound, profile 7: inside: Signature
+ok     tab sound, profile 7: inside: Stage
+ok     tab sound, profile 7: inside: Concert
+ok     tab sound, profile 7: inside: Deep bass
+ok     tab sound, profile 7: inside: Bass
+ok     tab sound, profile 7: inside: Warm
+ok     tab sound, profile 7: inside: Bright
+ok     tab sound, profile 7: inside: Voice
+ok     tab sound, profile 7: inside: Night
+ok     tab sound, profile 7: inside: My EQ
+ok     tab sound, profile 7: inside: Wide and soft, like a seat further back
+ok     tab sound, profile 7: inside: Loudness
+ok     tab sound, profile 7: inside: Normal
+ok     tab sound, profile 7: inside: Loud
+ok     tab sound, profile 7: inside: Louder
+ok     tab sound, profile 7: inside: Width
+ok     tab sound, profile 7: inside: Off
+ok     tab sound, profile 7: inside: Wide
+ok     tab sound, profile 7: inside: Extra wide
+ok     tab sound, profile 7: inside: Even volume: off
+ok     tab sound, profile 7: inside: Off. CarPlay's music plays exactly as your iPhone sends it.
+ok     sound: profile 9, and what goes with it
+ok     sound: and a word about it
+ok     tab sound, profile 9: inside: Back
+ok     tab sound, profile 9: inside: Settings
+ok     tab sound, profile 9: inside: Save settings
+ok     tab sound, profile 9: inside: Map
+ok     tab sound, profile 9: inside: CarPlay
+ok     tab sound, profile 9: inside: Sound
+ok     tab sound, profile 9: inside: Look
+ok     tab sound, profile 9: inside: Car
+ok     tab sound, profile 9: inside: Sound profile
+ok     tab sound, profile 9: inside: Flat
+ok     tab sound, profile 9: inside: Studio
+ok     tab sound, profile 9: inside: Signature
+ok     tab sound, profile 9: inside: Stage
+ok     tab sound, profile 9: inside: Concert
+ok     tab sound, profile 9: inside: Deep bass
+ok     tab sound, profile 9: inside: Bass
+ok     tab sound, profile 9: inside: Warm
+ok     tab sound, profile 9: inside: Bright
+ok     tab sound, profile 9: inside: Voice
+ok     tab sound, profile 9: inside: Night
+ok     tab sound, profile 9: inside: My EQ
+ok     tab sound, profile 9: inside: The lowest notes. Turn it down if the doors rattle
+ok     tab sound, profile 9: inside: Loudness
+ok     tab sound, profile 9: inside: Normal
+ok     tab sound, profile 9: inside: Loud
+ok     tab sound, profile 9: inside: Louder
+ok     tab sound, profile 9: inside: Width
+ok     tab sound, profile 9: inside: Off
+ok     tab sound, profile 9: inside: Wide
+ok     tab sound, profile 9: inside: Extra wide
+ok     tab sound, profile 9: inside: Even volume: off
+ok     tab sound, profile 9: inside: Off. CarPlay's music plays exactly as your iPhone sends it.
+ok     sound: profile 10, and what goes with it
+ok     sound: and a word about it
+ok     tab sound, profile 10: inside: Back
+ok     tab sound, profile 10: inside: Settings
+ok     tab sound, profile 10: inside: Save settings
+ok     tab sound, profile 10: inside: Map
+ok     tab sound, profile 10: inside: CarPlay
+ok     tab sound, profile 10: inside: Sound
+ok     tab sound, profile 10: inside: Look
+ok     tab sound, profile 10: inside: Car
+ok     tab sound, profile 10: inside: Sound profile
+ok     tab sound, profile 10: inside: Flat
+ok     tab sound, profile 10: inside: Studio
+ok     tab sound, profile 10: inside: Signature
+ok     tab sound, profile 10: inside: Stage
+ok     tab sound, profile 10: inside: Concert
+ok     tab sound, profile 10: inside: Deep bass
+ok     tab sound, profile 10: inside: Bass
+ok     tab sound, profile 10: inside: Warm
+ok     tab sound, profile 10: inside: Bright
+ok     tab sound, profile 10: inside: Voice
+ok     tab sound, profile 10: inside: Night
+ok     tab sound, profile 10: inside: My EQ
+ok     tab sound, profile 10: inside: Less bass, and even volume
+ok     tab sound, profile 10: inside: Loudness
+ok     tab sound, profile 10: inside: Normal
+ok     tab sound, profile 10: inside: Loud
+ok     tab sound, profile 10: inside: Louder
+ok     tab sound, profile 10: inside: Width
+ok     tab sound, profile 10: inside: Off
+ok     tab sound, profile 10: inside: Wide
+ok     tab sound, profile 10: inside: Extra wide
+ok     tab sound, profile 10: inside: Even volume: on
+ok     tab sound, profile 10: inside: Off. CarPlay's music plays exactly as your iPhone sends it.
+ok     sound: profile 2, and what goes with it
+ok     sound: and a word about it
+ok     tab sound, profile 2: inside: Back
+ok     tab sound, profile 2: inside: Settings
+ok     tab sound, profile 2: inside: Save settings
+ok     tab sound, profile 2: inside: Map
+ok     tab sound, profile 2: inside: CarPlay
+ok     tab sound, profile 2: inside: Sound
+ok     tab sound, profile 2: inside: Look
+ok     tab sound, profile 2: inside: Car
+ok     tab sound, profile 2: inside: Sound profile
+ok     tab sound, profile 2: inside: Flat
+ok     tab sound, profile 2: inside: Studio
+ok     tab sound, profile 2: inside: Signature
+ok     tab sound, profile 2: inside: Stage
+ok     tab sound, profile 2: inside: Concert
+ok     tab sound, profile 2: inside: Deep bass
+ok     tab sound, profile 2: inside: Bass
+ok     tab sound, profile 2: inside: Warm
+ok     tab sound, profile 2: inside: Bright
+ok     tab sound, profile 2: inside: Voice
+ok     tab sound, profile 2: inside: Night
+ok     tab sound, profile 2: inside: My EQ
+ok     tab sound, profile 2: inside: Fuller, with softer highs
+ok     tab sound, profile 2: inside: Loudness
+ok     tab sound, profile 2: inside: Normal
+ok     tab sound, profile 2: inside: Loud
+ok     tab sound, profile 2: inside: Louder
+ok     tab sound, profile 2: inside: Width
+ok     tab sound, profile 2: inside: Off
+ok     tab sound, profile 2: inside: Wide
+ok     tab sound, profile 2: inside: Extra wide
+ok     tab sound, profile 2: inside: Even volume: off
+ok     tab sound, profile 2: inside: Off. CarPlay's music plays exactly as your iPhone sends it.
+ok     my eq: it is chosen, and opens
+ok     my eq: nothing lies over anything else
+ok     my eq: each key is large enough
+ok     my eq: band 0 up
+ok     my eq: band 0 back
+ok     my eq: band 0 down
+ok     my eq: it says so
+ok     my eq: band 1 up
+ok     my eq: band 1 back
+ok     my eq: band 1 down
+ok     my eq: it says so
+ok     my eq: band 2 up
+ok     my eq: band 2 back
+ok     my eq: band 2 down
+ok     my eq: it says so
+ok     my eq: band 3 up
+ok     my eq: band 3 back
+ok     my eq: band 3 down
+ok     my eq: it says so
+ok     my eq: band 4 up
+ok     my eq: band 4 back
+ok     my eq: band 4 down
+ok     my eq: it says so
+ok     my eq: 6 is the most
+ok     my eq: inside: Back
+ok     my eq: inside: My EQ
+ok     my eq: inside: All to 0
+ok     my eq: inside: Bass: +4 dB
+ok     my eq: inside: Low mids: -2 dB
+ok     my eq: inside: Mids: 0 dB
+ok     my eq: inside: Presence: +1 dB
+ok     my eq: inside: Highs: +3 dB
+ok     my eq: inside: You hear it about a second after a tap. Small steps sound best. It stays that way.
+ok     my eq: and 6 down the least
+ok     my eq, least: inside: Back
+ok     my eq, least: inside: My EQ
+ok     my eq, least: inside: All to 0
+ok     my eq, least: inside: Bass: -6 dB
+ok     my eq, least: inside: Low mids: -2 dB
+ok     my eq, least: inside: Mids: 0 dB
+ok     my eq, least: inside: Presence: +1 dB
+ok     my eq, least: inside: Highs: +3 dB
+ok     my eq, least: inside: You hear it about a second after a tap. Small steps sound best. It stays that way.
+ok     my eq: all to 0
+ok     my eq: back
+ok     my eq: a tap opens it again
+ok     tab sound, 1: inside: Back
+ok     tab sound, 1: inside: Settings
+ok     tab sound, 1: inside: Save settings
+ok     tab sound, 1: inside: Map
+ok     tab sound, 1: inside: CarPlay
+ok     tab sound, 1: inside: Sound
+ok     tab sound, 1: inside: Look
+ok     tab sound, 1: inside: Car
+ok     tab sound, 1: inside: Sound profile
+ok     tab sound, 1: inside: Flat
+ok     tab sound, 1: inside: Studio
+ok     tab sound, 1: inside: Signature
+ok     tab sound, 1: inside: Stage
+ok     tab sound, 1: inside: Concert
+ok     tab sound, 1: inside: Deep bass
+ok     tab sound, 1: inside: Bass
+ok     tab sound, 1: inside: Warm
+ok     tab sound, 1: inside: Bright
+ok     tab sound, 1: inside: Voice
+ok     tab sound, 1: inside: Night
+ok     tab sound, 1: inside: My EQ
+ok     tab sound, 1: inside: As your iPhone sends it
+ok     tab sound, 1: inside: Loudness
+ok     tab sound, 1: inside: Normal
+ok     tab sound, 1: inside: Loud
+ok     tab sound, 1: inside: Louder
+ok     tab sound, 1: inside: Width
+ok     tab sound, 1: inside: Off
+ok     tab sound, 1: inside: Wide
+ok     tab sound, 1: inside: Extra wide
+ok     tab sound, 1: inside: Even volume: off
+ok     tab sound, 1: inside: Ready. Pause your music, and play it again after 10 seconds.
+ok     sound: the page says so, 1
+ok     tab sound, 2: inside: Back
+ok     tab sound, 2: inside: Settings
+ok     tab sound, 2: inside: Save settings
+ok     tab sound, 2: inside: Map
+ok     tab sound, 2: inside: CarPlay
+ok     tab sound, 2: inside: Sound
+ok     tab sound, 2: inside: Look
+ok     tab sound, 2: inside: Car
+ok     tab sound, 2: inside: Sound profile
+ok     tab sound, 2: inside: Flat
+ok     tab sound, 2: inside: Studio
+ok     tab sound, 2: inside: Signature
+ok     tab sound, 2: inside: Stage
+ok     tab sound, 2: inside: Concert
+ok     tab sound, 2: inside: Deep bass
+ok     tab sound, 2: inside: Bass
+ok     tab sound, 2: inside: Warm
+ok     tab sound, 2: inside: Bright
+ok     tab sound, 2: inside: Voice
+ok     tab sound, 2: inside: Night
+ok     tab sound, 2: inside: My EQ
+ok     tab sound, 2: inside: As your iPhone sends it
+ok     tab sound, 2: inside: Loudness
+ok     tab sound, 2: inside: Normal
+ok     tab sound, 2: inside: Loud
+ok     tab sound, 2: inside: Louder
+ok     tab sound, 2: inside: Width
+ok     tab sound, 2: inside: Off
+ok     tab sound, 2: inside: Wide
+ok     tab sound, 2: inside: Extra wide
+ok     tab sound, 2: inside: Even volume: off
+ok     tab sound, 2: inside: On. It changes CarPlay's music only, not calls, Siri or directions.
+ok     sound: the page says so, 2
+ok     tab sound, 3: inside: Back
+ok     tab sound, 3: inside: Settings
+ok     tab sound, 3: inside: Save settings
+ok     tab sound, 3: inside: Map
+ok     tab sound, 3: inside: CarPlay
+ok     tab sound, 3: inside: Sound
+ok     tab sound, 3: inside: Look
+ok     tab sound, 3: inside: Car
+ok     tab sound, 3: inside: Sound profile
+ok     tab sound, 3: inside: Flat
+ok     tab sound, 3: inside: Studio
+ok     tab sound, 3: inside: Signature
+ok     tab sound, 3: inside: Stage
+ok     tab sound, 3: inside: Concert
+ok     tab sound, 3: inside: Deep bass
+ok     tab sound, 3: inside: Bass
+ok     tab sound, 3: inside: Warm
+ok     tab sound, 3: inside: Bright
+ok     tab sound, 3: inside: Voice
+ok     tab sound, 3: inside: Night
+ok     tab sound, 3: inside: My EQ
+ok     tab sound, 3: inside: As your iPhone sends it
+ok     tab sound, 3: inside: Loudness
+ok     tab sound, 3: inside: Normal
+ok     tab sound, 3: inside: Loud
+ok     tab sound, 3: inside: Louder
+ok     tab sound, 3: inside: Width
+ok     tab sound, 3: inside: Off
+ok     tab sound, 3: inside: Wide
+ok     tab sound, 3: inside: Extra wide
+ok     tab sound, 3: inside: Even volume: off
+ok     tab sound, 3: inside: It waits for music. What plays now is left as it is.
+ok     sound: the page says so, 3
+ok     tab sound, -1: inside: Back
+ok     tab sound, -1: inside: Settings
+ok     tab sound, -1: inside: Save settings
+ok     tab sound, -1: inside: Map
+ok     tab sound, -1: inside: CarPlay
+ok     tab sound, -1: inside: Sound
+ok     tab sound, -1: inside: Look
+ok     tab sound, -1: inside: Car
+ok     tab sound, -1: inside: Sound profile
+ok     tab sound, -1: inside: Flat
+ok     tab sound, -1: inside: Studio
+ok     tab sound, -1: inside: Signature
+ok     tab sound, -1: inside: Stage
+ok     tab sound, -1: inside: Concert
+ok     tab sound, -1: inside: Deep bass
+ok     tab sound, -1: inside: Bass
+ok     tab sound, -1: inside: Warm
+ok     tab sound, -1: inside: Bright
+ok     tab sound, -1: inside: Voice
+ok     tab sound, -1: inside: Night
+ok     tab sound, -1: inside: My EQ
+ok     tab sound, -1: inside: As your iPhone sends it
+ok     tab sound, -1: inside: Loudness
+ok     tab sound, -1: inside: Normal
+ok     tab sound, -1: inside: Loud
+ok     tab sound, -1: inside: Louder
+ok     tab sound, -1: inside: Width
+ok     tab sound, -1: inside: Off
+ok     tab sound, -1: inside: Wide
+ok     tab sound, -1: inside: Extra wide
+ok     tab sound, -1: inside: Even volume: off
+ok     tab sound, -1: inside: It did not go well, so it is off. Choose something to try again.
+ok     sound: the page says so, -1
+ok     tab sound, -2: inside: Back
+ok     tab sound, -2: inside: Settings
+ok     tab sound, -2: inside: Save settings
+ok     tab sound, -2: inside: Map
+ok     tab sound, -2: inside: CarPlay
+ok     tab sound, -2: inside: Sound
+ok     tab sound, -2: inside: Look
+ok     tab sound, -2: inside: Car
+ok     tab sound, -2: inside: Sound profile
+ok     tab sound, -2: inside: Flat
+ok     tab sound, -2: inside: Studio
+ok     tab sound, -2: inside: Signature
+ok     tab sound, -2: inside: Stage
+ok     tab sound, -2: inside: Concert
+ok     tab sound, -2: inside: Deep bass
+ok     tab sound, -2: inside: Bass
+ok     tab sound, -2: inside: Warm
+ok     tab sound, -2: inside: Bright
+ok     tab sound, -2: inside: Voice
+ok     tab sound, -2: inside: Night
+ok     tab sound, -2: inside: My EQ
+ok     tab sound, -2: inside: As your iPhone sends it
+ok     tab sound, -2: inside: Loudness
+ok     tab sound, -2: inside: Normal
+ok     tab sound, -2: inside: Loud
+ok     tab sound, -2: inside: Louder
+ok     tab sound, -2: inside: Width
+ok     tab sound, -2: inside: Off
+ok     tab sound, -2: inside: Wide
+ok     tab sound, -2: inside: Extra wide
+ok     tab sound, -2: inside: Even volume: off
+ok     tab sound, -2: inside: This does not work with your head unit's software.
+ok     sound: the page says so, -2
+ok     tab car: inside: Back
+ok     tab car: inside: Settings
+ok     tab car: inside: Save settings
+ok     tab car: inside: Map
+ok     tab car: inside: CarPlay
+ok     tab car: inside: Sound
+ok     tab car: inside: Look
+ok     tab car: inside: Car
+ok     tab car: inside: Open with the car: off
+ok     tab car: inside: Reconnect iPhone
+ok     tab car: inside: Show report
+ok     tab car: inside: Save logs to USB
+ok     tab car: inside: Clear old logs
+ok     tab car: inside: The logs contain times and technical data, no pictures and no places.
+ok     tab car: inside: Wireless check
+ok     tab car: inside: Can your iPhone reach the head unit without a cable? Only while parked.
+ok     tab car: nothing lies over anything else
+ok     reconnect: a tap
+ok     reconnect: it says what is next
+ok     start: a tap
+ok     start: on
+ok     start: off
+ok     start: -1 is said, and it fits
+ok     start: 2 is said, and it fits
+ok     start: 0 is said, and it fits
+ok     tab car, stick 1: inside: Back
+ok     tab car, stick 1: inside: Settings
+ok     tab car, stick 1: inside: Save settings
+ok     tab car, stick 1: inside: Map
+ok     tab car, stick 1: inside: CarPlay
+ok     tab car, stick 1: inside: Sound
+ok     tab car, stick 1: inside: Look
+ok     tab car, stick 1: inside: Car
+ok     tab car, stick 1: inside: Open with the car: off
+ok     tab car, stick 1: inside: Now open CarPlay
+ok     tab car, stick 1: inside: Show report
+ok     tab car, stick 1: inside: Saving
+ok     tab car, stick 1: inside: Clear old logs
+ok     tab car, stick 1: inside: The logs contain times and technical data, no pictures and no places.
+ok     tab car, stick 1: inside: Wireless check
+ok     tab car, stick 1: inside: Can your iPhone reach the head unit without a cable? Only while parked.
+ok     logs: 1 is said
+ok     tab car, stick 2: inside: Back
+ok     tab car, stick 2: inside: Settings
+ok     tab car, stick 2: inside: Save settings
+ok     tab car, stick 2: inside: Map
+ok     tab car, stick 2: inside: CarPlay
+ok     tab car, stick 2: inside: Sound
+ok     tab car, stick 2: inside: Look
+ok     tab car, stick 2: inside: Car
+ok     tab car, stick 2: inside: Open with the car: off
+ok     tab car, stick 2: inside: Now open CarPlay
+ok     tab car, stick 2: inside: Show report
+ok     tab car, stick 2: inside: Save logs to USB
+ok     tab car, stick 2: inside: Clear old logs
+ok     tab car, stick 2: inside: Your logs are in the folder Nordlys-logs. You can remove the USB stick now.
+ok     tab car, stick 2: inside: Wireless check
+ok     tab car, stick 2: inside: Can your iPhone reach the head unit without a cable? Only while parked.
+ok     logs: 2 is said
+ok     tab car, stick -1: inside: Back
+ok     tab car, stick -1: inside: Settings
+ok     tab car, stick -1: inside: Save settings
+ok     tab car, stick -1: inside: Map
+ok     tab car, stick -1: inside: CarPlay
+ok     tab car, stick -1: inside: Sound
+ok     tab car, stick -1: inside: Look
+ok     tab car, stick -1: inside: Car
+ok     tab car, stick -1: inside: Open with the car: off
+ok     tab car, stick -1: inside: Now open CarPlay
+ok     tab car, stick -1: inside: Show report
+ok     tab car, stick -1: inside: Save logs to USB
+ok     tab car, stick -1: inside: Clear old logs
+ok     tab car, stick -1: inside: There is no USB stick. Connect one, wait 5 seconds, and try again.
+ok     tab car, stick -1: inside: Wireless check
+ok     tab car, stick -1: inside: Can your iPhone reach the head unit without a cable? Only while parked.
+ok     logs: -1 is said
+ok     tab car, stick -2: inside: Back
+ok     tab car, stick -2: inside: Settings
+ok     tab car, stick -2: inside: Save settings
+ok     tab car, stick -2: inside: Map
+ok     tab car, stick -2: inside: CarPlay
+ok     tab car, stick -2: inside: Sound
+ok     tab car, stick -2: inside: Look
+ok     tab car, stick -2: inside: Car
+ok     tab car, stick -2: inside: Open with the car: off
+ok     tab car, stick -2: inside: Now open CarPlay
+ok     tab car, stick -2: inside: Show report
+ok     tab car, stick -2: inside: Save logs to USB
+ok     tab car, stick -2: inside: Clear old logs
+ok     tab car, stick -2: inside: The logs could not be saved. Make sure that the stick is not full or write-protected.
+ok     tab car, stick -2: inside: Wireless check
+ok     tab car, stick -2: inside: Can your iPhone reach the head unit without a cable? Only while parked.
+ok     logs: -2 is said
+ok     tab car, logs: inside: Back
+ok     tab car, logs: inside: Settings
+ok     tab car, logs: inside: Save settings
+ok     tab car, logs: inside: Map
+ok     tab car, logs: inside: CarPlay
+ok     tab car, logs: inside: Sound
+ok     tab car, logs: inside: Look
+ok     tab car, logs: inside: Car
+ok     tab car, logs: inside: Open with the car: off
+ok     tab car, logs: inside: Now open CarPlay
+ok     tab car, logs: inside: Show report
+ok     tab car, logs: inside: Save logs to USB
+ok     tab car, logs: inside: Clear old logs
+ok     tab car, logs: inside: They take 3.2 MB in your car.
+ok     tab car, logs: inside: The logs contain times and technical data, no pictures and no places.
+ok     tab car, logs: inside: Wireless check
+ok     tab car, logs: inside: Can your iPhone reach the head unit without a cable? Only while parked.
+ok     logs: how much they take
+ok     tab car, logs: nothing lies over anything else
+ok     logs: cleared by a tap
+ok     wireless: the check begins
+ok     tab car, wireless: inside: Back
+ok     tab car, wireless: inside: Settings
+ok     tab car, wireless: inside: Save settings
+ok     tab car, wireless: inside: Map
+ok     tab car, wireless: inside: CarPlay
+ok     tab car, wireless: inside: Sound
+ok     tab car, wireless: inside: Look
+ok     tab car, wireless: inside: Car
+ok     tab car, wireless: inside: Open with the car: off
+ok     tab car, wireless: inside: Now open CarPlay
+ok     tab car, wireless: inside: Show report
+ok     tab car, wireless: inside: Save logs to USB
+ok     tab car, wireless: inside: Clear old logs
+ok     tab car, wireless: inside: They take 3.2 MB in your car.
+ok     tab car, wireless: inside: The logs contain times and technical data, no pictures and no places.
+ok     tab car, wireless: inside: Stop wireless check
+ok     tab car, wireless: inside: Connect your iPhone to the car's Wi-Fi hotspot. Then open each of these in Safari:
+ok     tab car, wireless: inside: 198.51.100.7:52299
+172.18.0.5:52299
+ok     tab car, wireless: nothing lies over anything else
+ok     wireless: the addresses to try
+ok     wireless: and ends
+ok     wireless: it was reached
+ok     tab car, reached: inside: Back
+ok     tab car, reached: inside: Settings
+ok     tab car, reached: inside: Save settings
+ok     tab car, reached: inside: Map
+ok     tab car, reached: inside: CarPlay
+ok     tab car, reached: inside: Sound
+ok     tab car, reached: inside: Look
+ok     tab car, reached: inside: Car
+ok     tab car, reached: inside: Open with the car: off
+ok     tab car, reached: inside: Now open CarPlay
+ok     tab car, reached: inside: Show report
+ok     tab car, reached: inside: Save logs to USB
+ok     tab car, reached: inside: Clear old logs
+ok     tab car, reached: inside: They take 3.2 MB in your car.
+ok     tab car, reached: inside: The logs contain times and technical data, no pictures and no places.
+ok     tab car, reached: inside: Stop wireless check
+ok     tab car, reached: inside: Your iPhone reached the head unit at 23.4 Mbit/s. Now save your logs.
+ok     wireless: or not
+ok     logs: nothing to clear
+ok     logs: a tap
+ok     back on the main page
+ok     main, iPhone: inside: Nordlys
+ok     main, iPhone: inside: Settings
+ok     main, iPhone: inside: Your iPhone is connected.
+ok     main, iPhone: inside: Back to CarPlay
+ok     main, iPhone: inside: Driver map: off
+ok     main, iPhone: inside: Size button: off
+ok     main, iPhone: inside: Song line: off
+ok     main, iPhone: inside: Light or dark: Auto
+ok     four tiles, two and two
+ok     CarPlay is the widest, and the one to tap
+ok     tiles: the words fit
+ok     mapTest: held, nothing changes
+ok     mapTest: and its settings are there
+ok     songTile: held, nothing changes
+ok     songTile: and its settings are there
+ok     sizeButton: held, nothing changes
+ok     sizeButton: and its settings are there
+ok     nightTile: held, nothing changes
+ok     nightTile: and its settings are there
+ok     song: a tap on its tile
+ok     song: on
+ok     song: and off
+ok     light or dark: a tap on its tile
+ok     line: green
+ok     line: a tap says more
+ok     line: and another one takes it away
+ok     line: no iPhone: yellow
+ok     line: it is asked: yellow
+ok     line: the map waits: yellow
+ok     line: the map is there: green
+ok     line: the map has ended by itself: red
+ok     line: no picture: red
+ok     line: damaged: red
+ok     line: out of reach: red
+ok     line: another program: red
+ok     line: not found yet: yellow
+ok     key: nothing to tap without an iPhone, and that is said
+ok     main, no iPhone: inside: Nordlys
+ok     main, no iPhone: inside: Settings
+ok     main, no iPhone: inside: Connect your iPhone.
+ok     main, no iPhone: inside: Waiting for iPhone
+ok     main, no iPhone: inside: Driver map: off
+ok     main, no iPhone: inside: Size button: off
+ok     main, no iPhone: inside: Song line: off
+ok     main, no iPhone: inside: Light or dark: Auto
+ok     key: back to CarPlay, as it was there before
+ok     key: open it, the first time
+ok     main, map: inside: Nordlys
+ok     main, map: inside: Settings
+ok     main, map: inside: Your iPhone is connected.
+ok     main, map: inside: Your iPhone is on the driver display.
+ok     main, map: inside: Back to CarPlay
+ok     main, map: inside: Driver map: on
+ok     main, map: inside: Size button: off
+ok     main, map: inside: Song line: off
+ok     main, map: inside: Light or dark: Auto
+ok     main, map: inside: Zoom in
+ok     main, map: inside: Zoom out
+ok     main: the same with the map
+ok     main: nothing over the keys for the map
+ok     map: why there are no extra ones, 2
+ok     map: why there are no extra ones, 3
+ok     map: why there are no extra ones, 4
+ok     map: why there are no extra ones, 5
+ok     map: why there are no extra ones, 6
+ok     map: why there are no extra ones, 7
+ok     map: why there are no extra ones, 8
+ok     map: how many are extra ones
+ok     main, light, map: inside: Nordlys
+ok     main, light, map: inside: Settings
+ok     main, light, map: inside: Your iPhone is connected.
+ok     main, light, map: inside: Your iPhone is on the driver display. 31 of 56 pictures a second are extra ones.
+ok     main, light, map: inside: Back to CarPlay
+ok     main, light, map: inside: Driver map: on
+ok     main, light, map: inside: Size button: off
+ok     main, light, map: inside: Song line: off
+ok     main, light, map: inside: Light or dark: Auto
+ok     main, light, map: inside: Zoom in
+ok     main, light, map: inside: Zoom out
+ok     map: extra ones are paused
+ok     main, adapter refuses: inside: Nordlys
+ok     main, adapter refuses: inside: Settings
+ok     main, adapter refuses: inside: Connect your iPhone.
+ok     main, adapter refuses: inside: The connection stopped each time that the app asked for the map. Some wireless adapters cannot send it. CarPlay works without it. For the driver map, use a cable.
+ok     main, adapter refuses: inside: Waiting for iPhone
+ok     main, adapter refuses: inside: Driver map: off
+ok     main, adapter refuses: inside: Size button: off
+ok     main, adapter refuses: inside: Song line: off
+ok     main, adapter refuses: inside: Light or dark: Auto
+ok     adapter: said
+ok     tile: the app goes into the tile, and CarPlay goes on
+ok     tile: nothing of ours over it
+ok     tile: until its picture is there our sign is
+ok     tile: our icon leads to full view
+ok     tile: and so does CarPlay's own button
+ok     tile: another app is opened: CarPlay ends
+ok     the words end before the state: Between the gauges, Smaller or larger
+ok     main, off: inside: Nordlys
+ok     main, off: inside: Settings
+ok     main, off: inside: Your iPhone is connected.
+ok     main, off: inside: Back to CarPlay
+ok     main, off: inside: Driver map: off
+ok     main, off: inside: Size button: off
+ok     main, off: inside: Song line: off
+ok     main, off: inside: Light or dark: Auto
+ok     the words end before the state: Waits for your iPhone, Turn map off first
+ok     the words end before the state: Between the gauges, Turn map off first
+ok     size: its key is on the main page, off
+ok     size: a tap asks for the iPhone's button
+ok     size: CarPlay opens with the next iPhone
+ok     size, connect: inside: Nordlys
+ok     size, connect: inside: Settings
+ok     size, connect: inside: Connect your iPhone.
+ok     size, connect: inside: Connect your iPhone now. CarPlay opens automatically. Then tap the button with two arrows in CarPlay. It makes CarPlay smaller or larger.
+ok     size, connect: inside: Space below: on
+ok     size, connect: inside: Size button: on
+ok     size, connect: inside: Song line: off
+ok     size, connect: inside: Light or dark: Auto
+ok     the words end before the state: Smaller or larger
+ok     size: what to do is said
+ok     size: in its place is what the space below is for
+ok     size: a tap leaves it black
+ok     size: and says so
+ok     size: another tap
+ok     size: another tap ends it
+ok     size: ended before an iPhone came, so CarPlay is not wanted
+ok     map: not together with the size button
+ok     map: a tap there does nothing
+ok     size, map on: inside: Nordlys
+ok     size, map on: inside: Settings
+ok     size, map on: inside: Your iPhone is not connected.
+ok     size, map on: inside: The driver display waits for your iPhone.
+ok     size, map on: inside: Waiting for iPhone
+ok     size, map on: inside: Driver map: on
+ok     size, map on: inside: Size button: off
+ok     size, map on: inside: Song line: off
+ok     size, map on: inside: Light or dark: Auto
+ok     size, connect again: inside: Nordlys
+ok     size, connect again: inside: Settings
+ok     size, connect again: inside: Your iPhone is connected.
+ok     size, connect again: inside: Disconnect your iPhone. Then connect it again. CarPlay opens automatically. Then tap the button with two arrows in CarPlay. It makes CarPlay smaller or larger.
+ok     size, connect again: inside: Space below: on
+ok     size, connect again: inside: Size button: on
+ok     size, connect again: inside: Song line: off
+ok     size, connect again: inside: Light or dark: Auto
+ok     size: this iPhone was not told, so CarPlay cannot be opened yet
+ok     size, ready: inside: Nordlys
+ok     size, ready: inside: Settings
+ok     size, ready: inside: Your iPhone is connected.
+ok     size, ready: inside: Your iPhone is ready. Open CarPlay. Then tap the button with two arrows.
+ok     size, ready: inside: Back to CarPlay
+ok     size, ready: inside: Space below: on
+ok     size, ready: inside: Size button: on
+ok     size, ready: inside: Song line: off
+ok     size, ready: inside: Light or dark: Auto
+ok     size: ready
+ok     size: large: nothing of ours over CarPlay
+ok     size: fingers are the iPhone's
+ok     size, small: inside: Tap here to make CarPlay large again.
+ok     size, small: inside: Large CarPlay
+ok     size, small: inside: Nordlys menu
+ok     size: small: what is below is ours
+ok     size: a tap below makes it large again
+ok     size: the two keys there
+ok     size: the large one
+ok     size: back to the page
+ok     size: where nobody can see them there are no keys
+ok     size: a tap still makes it large
+ok     size: on its way
+ok     size, 5: inside: Nordlys
+ok     size, 5: inside: Settings
+ok     size, 5: inside: Your iPhone is connected.
+ok     size, 5: inside: Your iPhone did not accept the other size.
+ok     size, 5: inside: Back to CarPlay
+ok     size, 5: inside: Space below: on
+ok     size, 5: inside: Size button: on
+ok     size, 5: inside: Song line: off
+ok     size, 5: inside: Light or dark: Auto
+ok     size: 5 is said
+ok     size, 6: inside: Nordlys
+ok     size, 6: inside: Settings
+ok     size, 6: inside: Your iPhone is connected.
+ok     size, 6: inside: Your iPhone did not answer. Disconnect your iPhone. Then connect it again.
+ok     size, 6: inside: Back to CarPlay
+ok     size, 6: inside: Space below: on
+ok     size, 6: inside: Size button: on
+ok     size, 6: inside: Song line: off
+ok     size, 6: inside: Light or dark: Auto
+ok     size: 6 is said
+ok     size, 7: inside: Nordlys
+ok     size, 7: inside: Settings
+ok     size, 7: inside: Your iPhone is connected.
+ok     size, 7: inside: The size button is off.
+ok     size, 7: inside: Back to CarPlay
+ok     size, 7: inside: Driver map: off
+ok     size, 7: inside: Size button: off
+ok     size, 7: inside: Song line: off
+ok     size, 7: inside: Light or dark: Auto
+ok     size: 7 is said
+ok     size, -7: inside: Nordlys
+ok     size, -7: inside: Settings
+ok     size, -7: inside: Your iPhone is connected.
+ok     size, -7: inside: CarPlay in your car stopped. Restart your head unit.
+ok     size, -7: inside: Back to CarPlay
+ok     size, -7: inside: Driver map: off
+ok     size, -7: inside: Size button: off
+ok     size, -7: inside: Song line: off
+ok     size, -7: inside: Light or dark: Auto
+ok     size: -7 is said
+ok     size, -6: inside: Nordlys
+ok     size, -6: inside: Settings
+ok     size, -6: inside: Your iPhone is connected.
+ok     size, -6: inside: An older version of the app is in the memory. Restart your head unit.
+ok     size, -6: inside: Back to CarPlay
+ok     size, -6: inside: Driver map: off
+ok     size, -6: inside: Size button: off
+ok     size, -6: inside: Song line: off
+ok     size, -6: inside: Light or dark: Auto
+ok     size: -6 is said
+ok     size, -5: inside: Nordlys
+ok     size, -5: inside: Settings
+ok     size, -5: inside: Your iPhone is connected.
+ok     size, -5: inside: The size button function stopped, because your iPhone did not send a picture. Turn it on again.
+ok     size, -5: inside: Back to CarPlay
+ok     size, -5: inside: Driver map: off
+ok     size, -5: inside: Size button: off
+ok     size, -5: inside: Song line: off
+ok     size, -5: inside: Light or dark: Auto
+ok     size: -5 is said
+ok     size, -4: inside: Nordlys
+ok     size, -4: inside: Settings
+ok     size, -4: inside: Your iPhone is connected.
+ok     size, -4: inside: The app cannot change CarPlay now. Restart your head unit.
+ok     size, -4: inside: Back to CarPlay
+ok     size, -4: inside: Driver map: off
+ok     size, -4: inside: Size button: off
+ok     size, -4: inside: Song line: off
+ok     size, -4: inside: Light or dark: Auto
+ok     size: -4 is said
+ok     size, -3: inside: Nordlys
+ok     size, -3: inside: Settings
+ok     size, -3: inside: Your iPhone is connected.
+ok     size, -3: inside: The size button function did not start. The app made no changes. To try again, restart your head unit.
+ok     size, -3: inside: Back to CarPlay
+ok     size, -3: inside: Driver map: off
+ok     size, -3: inside: Size button: off
+ok     size, -3: inside: Song line: off
+ok     size, -3: inside: Light or dark: Auto
+ok     size: -3 is said
+ok     size, -2: inside: Nordlys
+ok     size, -2: inside: Settings
+ok     size, -2: inside: Your iPhone is connected.
+ok     size, -2: inside: A different app changed CarPlay in your car. Restart your head unit.
+ok     size, -2: inside: Back to CarPlay
+ok     size, -2: inside: Driver map: off
+ok     size, -2: inside: Size button: off
+ok     size, -2: inside: Song line: off
+ok     size, -2: inside: Light or dark: Auto
+ok     size: -2 is said
+ok     size, -1: inside: Nordlys
+ok     size, -1: inside: Settings
+ok     size, -1: inside: Your iPhone is connected.
+ok     size, -1: inside: The size button function cannot operate in your car. The app made no changes.
+ok     size, -1: inside: Back to CarPlay
+ok     size, -1: inside: Driver map: off
+ok     size, -1: inside: Size button: off
+ok     size, -1: inside: Song line: off
+ok     size, -1: inside: Light or dark: Auto
+ok     size: -1 is said
+ok     size, -13: inside: Nordlys
+ok     size, -13: inside: Settings
+ok     size, -13: inside: Your iPhone is connected.
+ok     size, -13: inside: The picture from your iPhone stopped after a change of the size. The app opened CarPlay again. Turn on the size button again.
+ok     size, -13: inside: Back to CarPlay
+ok     size, -13: inside: Driver map: off
+ok     size, -13: inside: Size button: off
+ok     size, -13: inside: Song line: off
+ok     size, -13: inside: Light or dark: Auto
+ok     size: -13 is said
+ok     readout: nothing before CarPlay was open
+ok     readout, 0 0: inside: Back
+ok     readout, 0 0: inside: Settings
+ok     readout, 0 0: inside: Save settings
+ok     readout, 0 0: inside: Map
+ok     readout, 0 0: inside: CarPlay
+ok     readout, 0 0: inside: Sound
+ok     readout, 0 0: inside: Look
+ok     readout, 0 0: inside: Car
+ok     readout, 0 0: inside: High resolution: off
+ok     readout, 0 0: inside: Driver map first: off
+ok     readout, 0 0: inside: Smoother CarPlay: off
+ok     readout, 0 0: inside: Pinch to zoom: off
+ok     readout, 0 0: inside: CarPlay on home screen: off
+ok     readout, 0 0: inside: CarPlay icon bar: Auto
+ok     readout, 0 0: inside: Last time: up to 52 pictures a second
+ok     readout, 0 0: inside: Smoother CarPlay is off
+ok     readout, 0 0: inside: After a change, connect your iPhone again.
+ok     readout: is off
+ok     readout, 0 1: inside: Back
+ok     readout, 0 1: inside: Settings
+ok     readout, 0 1: inside: Save settings
+ok     readout, 0 1: inside: Map
+ok     readout, 0 1: inside: CarPlay
+ok     readout, 0 1: inside: Sound
+ok     readout, 0 1: inside: Look
+ok     readout, 0 1: inside: Car
+ok     readout, 0 1: inside: High resolution: off
+ok     readout, 0 1: inside: Driver map first: off
+ok     readout, 0 1: inside: Smoother CarPlay: on
+ok     readout, 0 1: inside: Pinch to zoom: off
+ok     readout, 0 1: inside: CarPlay on home screen: off
+ok     readout, 0 1: inside: CarPlay icon bar: Auto
+ok     readout, 0 1: inside: Last time: up to 52 pictures a second
+ok     readout, 0 1: inside: Smoother CarPlay starts when you open it
+ok     readout, 0 1: inside: After a change, connect your iPhone again.
+ok     readout: starts when you open it
+ok     readout, 1 1: inside: Back
+ok     readout, 1 1: inside: Settings
+ok     readout, 1 1: inside: Save settings
+ok     readout, 1 1: inside: Map
+ok     readout, 1 1: inside: CarPlay
+ok     readout, 1 1: inside: Sound
+ok     readout, 1 1: inside: Look
+ok     readout, 1 1: inside: Car
+ok     readout, 1 1: inside: High resolution: off
+ok     readout, 1 1: inside: Driver map first: off
+ok     readout, 1 1: inside: Smoother CarPlay: on
+ok     readout, 1 1: inside: Pinch to zoom: off
+ok     readout, 1 1: inside: CarPlay on home screen: off
+ok     readout, 1 1: inside: CarPlay icon bar: Auto
+ok     readout, 1 1: inside: Last time: up to 52 pictures a second
+ok     readout, 1 1: inside: Smoother CarPlay starts the next time you open it
+ok     readout, 1 1: inside: After a change, connect your iPhone again.
+ok     readout: the next time
+ok     readout, 2 1: inside: Back
+ok     readout, 2 1: inside: Settings
+ok     readout, 2 1: inside: Save settings
+ok     readout, 2 1: inside: Map
+ok     readout, 2 1: inside: CarPlay
+ok     readout, 2 1: inside: Sound
+ok     readout, 2 1: inside: Look
+ok     readout, 2 1: inside: Car
+ok     readout, 2 1: inside: High resolution: off
+ok     readout, 2 1: inside: Driver map first: off
+ok     readout, 2 1: inside: Smoother CarPlay: on
+ok     readout, 2 1: inside: Pinch to zoom: off
+ok     readout, 2 1: inside: CarPlay on home screen: off
+ok     readout, 2 1: inside: CarPlay icon bar: Auto
+ok     readout, 2 1: inside: Last time: up to 52 pictures a second
+ok     readout, 2 1: inside: Smoother CarPlay did not start
+ok     readout, 2 1: inside: After a change, connect your iPhone again.
+ok     readout: did not start
+ok     readout, 3 1: inside: Back
+ok     readout, 3 1: inside: Settings
+ok     readout, 3 1: inside: Save settings
+ok     readout, 3 1: inside: Map
+ok     readout, 3 1: inside: CarPlay
+ok     readout, 3 1: inside: Sound
+ok     readout, 3 1: inside: Look
+ok     readout, 3 1: inside: Car
+ok     readout, 3 1: inside: High resolution: off
+ok     readout, 3 1: inside: Driver map first: off
+ok     readout, 3 1: inside: Smoother CarPlay: on
+ok     readout, 3 1: inside: Pinch to zoom: off
+ok     readout, 3 1: inside: CarPlay on home screen: off
+ok     readout, 3 1: inside: CarPlay icon bar: Auto
+ok     readout, 3 1: inside: Last time: up to 52 pictures a second
+ok     readout, 3 1: inside: Smoother CarPlay was active
+ok     readout, 3 1: inside: After a change, connect your iPhone again.
+ok     readout: was active
+ok     readout, 4 1: inside: Back
+ok     readout, 4 1: inside: Settings
+ok     readout, 4 1: inside: Save settings
+ok     readout, 4 1: inside: Map
+ok     readout, 4 1: inside: CarPlay
+ok     readout, 4 1: inside: Sound
+ok     readout, 4 1: inside: Look
+ok     readout, 4 1: inside: Car
+ok     readout, 4 1: inside: High resolution: off
+ok     readout, 4 1: inside: Driver map first: off
+ok     readout, 4 1: inside: Smoother CarPlay: on
+ok     readout, 4 1: inside: Pinch to zoom: off
+ok     readout, 4 1: inside: CarPlay on home screen: off
+ok     readout, 4 1: inside: CarPlay icon bar: Auto
+ok     readout, 4 1: inside: Last time: up to 52 pictures a second
+ok     readout, 4 1: inside: Smoother CarPlay was active, at half speed
+ok     readout, 4 1: inside: After a change, connect your iPhone again.
+ok     readout: half speed
+ok     readout, 3 2: inside: Back
+ok     readout, 3 2: inside: Settings
+ok     readout, 3 2: inside: Save settings
+ok     readout, 3 2: inside: Map
+ok     readout, 3 2: inside: CarPlay
+ok     readout, 3 2: inside: Sound
+ok     readout, 3 2: inside: Look
+ok     readout, 3 2: inside: Car
+ok     readout, 3 2: inside: High resolution: off
+ok     readout, 3 2: inside: Driver map first: off
+ok     readout, 3 2: inside: Smoother CarPlay: Failed
+ok     readout, 3 2: inside: Pinch to zoom: off
+ok     readout, 3 2: inside: CarPlay on home screen: off
+ok     readout, 3 2: inside: CarPlay icon bar: Auto
+ok     readout, 3 2: inside: Last time: up to 52 pictures a second
+ok     readout, 3 2: inside: Smoother CarPlay failed. Your car uses the usual way
+ok     readout, 3 2: inside: After a change, connect your iPhone again.
+ok     readout: failed
+ok     map: before the first seconds are over
+ok     the words end before the state: Now 19 a second, Turn map off first
+ok     map: its speed
+ok     map -13, 1, 0: inside: Nordlys
+ok     map -13, 1, 0: inside: Settings
+ok     map -13, 1, 0: inside: Connect your iPhone.
+ok     map -13, 1, 0: inside: The picture from your iPhone stopped after a change of the size. The app opened CarPlay again. Turn on the size button again.
+ok     map -13, 1, 0: inside: Waiting for iPhone
+ok     map -13, 1, 0: inside: Driver map: off
+ok     map -13, 1, 0: inside: Size button: off
+ok     map -13, 1, 0: inside: Song line: off
+ok     map -13, 1, 0: inside: Light or dark: Auto
+ok     map -13: the words end above the keys
+ok     map -12, 1, 0: inside: Nordlys
+ok     map -12, 1, 0: inside: Settings
+ok     map -12, 1, 0: inside: Connect your iPhone.
+ok     map -12, 1, 0: inside: The app cannot show the map of your car again. Restart your head unit.
+ok     map -12, 1, 0: inside: Waiting for iPhone
+ok     map -12, 1, 0: inside: Driver map: off
+ok     map -12, 1, 0: inside: Size button: off
+ok     map -12, 1, 0: inside: Song line: off
+ok     map -12, 1, 0: inside: Light or dark: Auto
+ok     map -12: the words end above the keys
+ok     map -11, 1, 0: inside: Nordlys
+ok     map -11, 1, 0: inside: Settings
+ok     map -11, 1, 0: inside: Connect your iPhone.
+ok     map -11, 1, 0: inside: The app cannot use the driver display now. The map of your car is there again. Turn on the function again. If you see this text again, restart your head unit.
+ok     map -11, 1, 0: inside: Waiting for iPhone
+ok     map -11, 1, 0: inside: Driver map: off
+ok     map -11, 1, 0: inside: Size button: off
+ok     map -11, 1, 0: inside: Song line: off
+ok     map -11, 1, 0: inside: Light or dark: Auto
+ok     map -11: the words end above the keys
+ok     map -10, 1, 0: inside: Nordlys
+ok     map -10, 1, 0: inside: Settings
+ok     map -10, 1, 0: inside: Connect your iPhone.
+ok     map -10, 1, 0: inside: The app did not find the map of your car on the driver display. Make it visible. Then try again.
+ok     map -10, 1, 0: inside: Waiting for iPhone
+ok     map -10, 1, 0: inside: Driver map: off
+ok     map -10, 1, 0: inside: Size button: off
+ok     map -10, 1, 0: inside: Song line: off
+ok     map -10, 1, 0: inside: Light or dark: Auto
+ok     map -10: the words end above the keys
+ok     map -9, 1, 0: inside: Nordlys
+ok     map -9, 1, 0: inside: Settings
+ok     map -9, 1, 0: inside: Connect your iPhone.
+ok     map -9, 1, 0: inside: The app could not show your iPhone on the driver display. The map of your car is there again. Turn on the function again.
+ok     map -9, 1, 0: inside: Waiting for iPhone
+ok     map -9, 1, 0: inside: Driver map: off
+ok     map -9, 1, 0: inside: Size button: off
+ok     map -9, 1, 0: inside: Song line: off
+ok     map -9, 1, 0: inside: Light or dark: Auto
+ok     map -9: the words end above the keys
+ok     map -8, 1, 0: inside: Nordlys
+ok     map -8, 1, 0: inside: Settings
+ok     map -8, 1, 0: inside: Connect your iPhone.
+ok     map -8, 1, 0: inside: Waiting for iPhone
+ok     map -8, 1, 0: inside: Driver map: off
+ok     map -8, 1, 0: inside: Size button: off
+ok     map -8, 1, 0: inside: Song line: off
+ok     map -8, 1, 0: inside: Light or dark: Auto
+ok     map -8: the words end above the keys
+ok     map -7, 1, 0: inside: Nordlys
+ok     map -7, 1, 0: inside: Settings
+ok     map -7, 1, 0: inside: Connect your iPhone.
+ok     map -7, 1, 0: inside: CarPlay in your car stopped. Restart your head unit.
+ok     map -7, 1, 0: inside: Waiting for iPhone
+ok     map -7, 1, 0: inside: Driver map: off
+ok     map -7, 1, 0: inside: Size button: off
+ok     map -7, 1, 0: inside: Song line: off
+ok     map -7, 1, 0: inside: Light or dark: Auto
+ok     map -7: the words end above the keys
+ok     map -6, 1, 0: inside: Nordlys
+ok     map -6, 1, 0: inside: Settings
+ok     map -6, 1, 0: inside: Connect your iPhone.
+ok     map -6, 1, 0: inside: An older version of the app is in the memory. Restart your head unit.
+ok     map -6, 1, 0: inside: Waiting for iPhone
+ok     map -6, 1, 0: inside: Driver map: off
+ok     map -6, 1, 0: inside: Size button: off
+ok     map -6, 1, 0: inside: Song line: off
+ok     map -6, 1, 0: inside: Light or dark: Auto
+ok     map -6: the words end above the keys
+ok     map -5, 1, 0: inside: Nordlys
+ok     map -5, 1, 0: inside: Settings
+ok     map -5, 1, 0: inside: Connect your iPhone.
+ok     map -5, 1, 0: inside: The driver display function stopped, because your iPhone did not send a picture. Turn it on again.
+ok     map -5, 1, 0: inside: Waiting for iPhone
+ok     map -5, 1, 0: inside: Driver map: off
+ok     map -5, 1, 0: inside: Size button: off
+ok     map -5, 1, 0: inside: Song line: off
+ok     map -5, 1, 0: inside: Light or dark: Auto
+ok     map -5: the words end above the keys
+ok     map -4, 1, 0: inside: Nordlys
+ok     map -4, 1, 0: inside: Settings
+ok     map -4, 1, 0: inside: Connect your iPhone.
+ok     map -4, 1, 0: inside: The app cannot change CarPlay now. Restart your head unit.
+ok     map -4, 1, 0: inside: Waiting for iPhone
+ok     map -4, 1, 0: inside: Driver map: off
+ok     map -4, 1, 0: inside: Size button: off
+ok     map -4, 1, 0: inside: Song line: off
+ok     map -4, 1, 0: inside: Light or dark: Auto
+ok     map -4: the words end above the keys
+ok     map -3, 1, 0: inside: Nordlys
+ok     map -3, 1, 0: inside: Settings
+ok     map -3, 1, 0: inside: Connect your iPhone.
+ok     map -3, 1, 0: inside: The driver display function did not start. The app made no changes. To try again, restart your head unit.
+ok     map -3, 1, 0: inside: Waiting for iPhone
+ok     map -3, 1, 0: inside: Driver map: off
+ok     map -3, 1, 0: inside: Size button: off
+ok     map -3, 1, 0: inside: Song line: off
+ok     map -3, 1, 0: inside: Light or dark: Auto
+ok     map -3: the words end above the keys
+ok     map -2, 1, 0: inside: Nordlys
+ok     map -2, 1, 0: inside: Settings
+ok     map -2, 1, 0: inside: Connect your iPhone.
+ok     map -2, 1, 0: inside: A different app changed CarPlay in your car. Restart your head unit.
+ok     map -2, 1, 0: inside: Waiting for iPhone
+ok     map -2, 1, 0: inside: Driver map: off
+ok     map -2, 1, 0: inside: Size button: off
+ok     map -2, 1, 0: inside: Song line: off
+ok     map -2, 1, 0: inside: Light or dark: Auto
+ok     map -2: the words end above the keys
+ok     map -1, 1, 0: inside: Nordlys
+ok     map -1, 1, 0: inside: Settings
+ok     map -1, 1, 0: inside: Connect your iPhone.
+ok     map -1, 1, 0: inside: The driver display function cannot operate in your car. The app made no changes.
+ok     map -1, 1, 0: inside: Waiting for iPhone
+ok     map -1, 1, 0: inside: Driver map: off
+ok     map -1, 1, 0: inside: Size button: off
+ok     map -1, 1, 0: inside: Song line: off
+ok     map -1, 1, 0: inside: Light or dark: Auto
+ok     map -1: the words end above the keys
+ok     map 1, 1, 0: inside: Nordlys
+ok     map 1, 1, 0: inside: Settings
+ok     map 1, 1, 0: inside: Your iPhone is not connected.
+ok     map 1, 1, 0: inside: Connect your iPhone now. CarPlay opens automatically. Then look at the driver display. To change it, tap the Nordlys icon in CarPlay. If there is no icon, push the home button.
+ok     map 1, 1, 0: inside: Driver map: on
+ok     map 1, 1, 0: inside: Size button: off
+ok     map 1, 1, 0: inside: Song line: off
+ok     map 1, 1, 0: inside: Light or dark: Auto
+ok     map 1: the words end above the keys
+ok     map 2, 1, 0: inside: Nordlys
+ok     map 2, 1, 0: inside: Settings
+ok     map 2, 1, 0: inside: Your iPhone is not connected.
+ok     map 2, 1, 0: inside: The driver display waits for your iPhone.
+ok     map 2, 1, 0: inside: Waiting for iPhone
+ok     map 2, 1, 0: inside: Driver map: on
+ok     map 2, 1, 0: inside: Size button: off
+ok     map 2, 1, 0: inside: Song line: off
+ok     map 2, 1, 0: inside: Light or dark: Auto
+ok     map 2: the words end above the keys
+ok     map 3, 1, 0: inside: Nordlys
+ok     map 3, 1, 0: inside: Settings
+ok     map 3, 1, 0: inside: Your iPhone is not connected.
+ok     map 3, 1, 0: inside: Your iPhone sent 12 pictures. The app prepares the driver display.
+ok     map 3, 1, 0: inside: Waiting for iPhone
+ok     map 3, 1, 0: inside: Driver map: on
+ok     map 3, 1, 0: inside: Size button: off
+ok     map 3, 1, 0: inside: Song line: off
+ok     map 3, 1, 0: inside: Light or dark: Auto
+ok     map 3: the words end above the keys
+ok     map 4, 1, 0: inside: Nordlys
+ok     map 4, 1, 0: inside: Settings
+ok     map 4, 1, 0: inside: Your iPhone is not connected.
+ok     map 4, 1, 0: inside: Your iPhone is on the driver display.
+ok     map 4, 1, 0: inside: Waiting for iPhone
+ok     map 4, 1, 0: inside: Driver map: on
+ok     map 4, 1, 0: inside: Size button: off
+ok     map 4, 1, 0: inside: Song line: off
+ok     map 4, 1, 0: inside: Light or dark: Auto
+ok     map 4, 1, 0: inside: Zoom in
+ok     map 4, 1, 0: inside: Zoom out
+ok     map 4: the words end above the keys
+ok     map 5, 1, 0: inside: Nordlys
+ok     map 5, 1, 0: inside: Settings
+ok     map 5, 1, 0: inside: Connect your iPhone.
+ok     map 5, 1, 0: inside: The map of your car is on the driver display again.
+ok     map 5, 1, 0: inside: Waiting for iPhone
+ok     map 5, 1, 0: inside: Driver map: off
+ok     map 5, 1, 0: inside: Size button: off
+ok     map 5, 1, 0: inside: Song line: off
+ok     map 5, 1, 0: inside: Light or dark: Auto
+ok     map 5: the words end above the keys
+ok     map 6, 1, 0: inside: Nordlys
+ok     map 6, 1, 0: inside: Settings
+ok     map 6, 1, 0: inside: Connect your iPhone.
+ok     map 6, 1, 0: inside: Your iPhone did not send a picture for the driver display. Open Maps in CarPlay. Then turn on Driver map again.
+ok     map 6, 1, 0: inside: Waiting for iPhone
+ok     map 6, 1, 0: inside: Driver map: off
+ok     map 6, 1, 0: inside: Size button: off
+ok     map 6, 1, 0: inside: Song line: off
+ok     map 6, 1, 0: inside: Light or dark: Auto
+ok     map 6: the words end above the keys
+ok     map -13, 2, 0: inside: Nordlys
+ok     map -13, 2, 0: inside: Settings
+ok     map -13, 2, 0: inside: Your iPhone is connected.
+ok     map -13, 2, 0: inside: The picture from your iPhone stopped after a change of the size. The app opened CarPlay again. Turn on the size button again.
+ok     map -13, 2, 0: inside: Back to CarPlay
+ok     map -13, 2, 0: inside: Driver map: off
+ok     map -13, 2, 0: inside: Size button: off
+ok     map -13, 2, 0: inside: Song line: off
+ok     map -13, 2, 0: inside: Light or dark: Auto
+ok     map -13: the words end above the keys
+ok     map -12, 2, 0: inside: Nordlys
+ok     map -12, 2, 0: inside: Settings
+ok     map -12, 2, 0: inside: Your iPhone is connected.
+ok     map -12, 2, 0: inside: The app cannot show the map of your car again. Restart your head unit.
+ok     map -12, 2, 0: inside: Back to CarPlay
+ok     map -12, 2, 0: inside: Driver map: off
+ok     map -12, 2, 0: inside: Size button: off
+ok     map -12, 2, 0: inside: Song line: off
+ok     map -12, 2, 0: inside: Light or dark: Auto
+ok     map -12: the words end above the keys
+ok     map -11, 2, 0: inside: Nordlys
+ok     map -11, 2, 0: inside: Settings
+ok     map -11, 2, 0: inside: Your iPhone is connected.
+ok     map -11, 2, 0: inside: The app cannot use the driver display now. The map of your car is there again. Turn on the function again. If you see this text again, restart your head unit.
+ok     map -11, 2, 0: inside: Back to CarPlay
+ok     map -11, 2, 0: inside: Driver map: off
+ok     map -11, 2, 0: inside: Size button: off
+ok     map -11, 2, 0: inside: Song line: off
+ok     map -11, 2, 0: inside: Light or dark: Auto
+ok     map -11: the words end above the keys
+ok     map -10, 2, 0: inside: Nordlys
+ok     map -10, 2, 0: inside: Settings
+ok     map -10, 2, 0: inside: Your iPhone is connected.
+ok     map -10, 2, 0: inside: The app did not find the map of your car on the driver display. Make it visible. Then try again.
+ok     map -10, 2, 0: inside: Back to CarPlay
+ok     map -10, 2, 0: inside: Driver map: off
+ok     map -10, 2, 0: inside: Size button: off
+ok     map -10, 2, 0: inside: Song line: off
+ok     map -10, 2, 0: inside: Light or dark: Auto
+ok     map -10: the words end above the keys
+ok     map -9, 2, 0: inside: Nordlys
+ok     map -9, 2, 0: inside: Settings
+ok     map -9, 2, 0: inside: Your iPhone is connected.
+ok     map -9, 2, 0: inside: The app could not show your iPhone on the driver display. The map of your car is there again. Turn on the function again.
+ok     map -9, 2, 0: inside: Back to CarPlay
+ok     map -9, 2, 0: inside: Driver map: off
+ok     map -9, 2, 0: inside: Size button: off
+ok     map -9, 2, 0: inside: Song line: off
+ok     map -9, 2, 0: inside: Light or dark: Auto
+ok     map -9: the words end above the keys
+ok     map -8, 2, 0: inside: Nordlys
+ok     map -8, 2, 0: inside: Settings
+ok     map -8, 2, 0: inside: Your iPhone is connected.
+ok     map -8, 2, 0: inside: Back to CarPlay
+ok     map -8, 2, 0: inside: Driver map: off
+ok     map -8, 2, 0: inside: Size button: off
+ok     map -8, 2, 0: inside: Song line: off
+ok     map -8, 2, 0: inside: Light or dark: Auto
+ok     map -8: the words end above the keys
+ok     map -7, 2, 0: inside: Nordlys
+ok     map -7, 2, 0: inside: Settings
+ok     map -7, 2, 0: inside: Your iPhone is connected.
+ok     map -7, 2, 0: inside: CarPlay in your car stopped. Restart your head unit.
+ok     map -7, 2, 0: inside: Back to CarPlay
+ok     map -7, 2, 0: inside: Driver map: off
+ok     map -7, 2, 0: inside: Size button: off
+ok     map -7, 2, 0: inside: Song line: off
+ok     map -7, 2, 0: inside: Light or dark: Auto
+ok     map -7: the words end above the keys
+ok     map -6, 2, 0: inside: Nordlys
+ok     map -6, 2, 0: inside: Settings
+ok     map -6, 2, 0: inside: Your iPhone is connected.
+ok     map -6, 2, 0: inside: An older version of the app is in the memory. Restart your head unit.
+ok     map -6, 2, 0: inside: Back to CarPlay
+ok     map -6, 2, 0: inside: Driver map: off
+ok     map -6, 2, 0: inside: Size button: off
+ok     map -6, 2, 0: inside: Song line: off
+ok     map -6, 2, 0: inside: Light or dark: Auto
+ok     map -6: the words end above the keys
+ok     map -5, 2, 0: inside: Nordlys
+ok     map -5, 2, 0: inside: Settings
+ok     map -5, 2, 0: inside: Your iPhone is connected.
+ok     map -5, 2, 0: inside: The driver display function stopped, because your iPhone did not send a picture. Turn it on again.
+ok     map -5, 2, 0: inside: Back to CarPlay
+ok     map -5, 2, 0: inside: Driver map: off
+ok     map -5, 2, 0: inside: Size button: off
+ok     map -5, 2, 0: inside: Song line: off
+ok     map -5, 2, 0: inside: Light or dark: Auto
+ok     map -5: the words end above the keys
+ok     map -4, 2, 0: inside: Nordlys
+ok     map -4, 2, 0: inside: Settings
+ok     map -4, 2, 0: inside: Your iPhone is connected.
+ok     map -4, 2, 0: inside: The app cannot change CarPlay now. Restart your head unit.
+ok     map -4, 2, 0: inside: Back to CarPlay
+ok     map -4, 2, 0: inside: Driver map: off
+ok     map -4, 2, 0: inside: Size button: off
+ok     map -4, 2, 0: inside: Song line: off
+ok     map -4, 2, 0: inside: Light or dark: Auto
+ok     map -4: the words end above the keys
+ok     map -3, 2, 0: inside: Nordlys
+ok     map -3, 2, 0: inside: Settings
+ok     map -3, 2, 0: inside: Your iPhone is connected.
+ok     map -3, 2, 0: inside: The driver display function did not start. The app made no changes. To try again, restart your head unit.
+ok     map -3, 2, 0: inside: Back to CarPlay
+ok     map -3, 2, 0: inside: Driver map: off
+ok     map -3, 2, 0: inside: Size button: off
+ok     map -3, 2, 0: inside: Song line: off
+ok     map -3, 2, 0: inside: Light or dark: Auto
+ok     map -3: the words end above the keys
+ok     map -2, 2, 0: inside: Nordlys
+ok     map -2, 2, 0: inside: Settings
+ok     map -2, 2, 0: inside: Your iPhone is connected.
+ok     map -2, 2, 0: inside: A different app changed CarPlay in your car. Restart your head unit.
+ok     map -2, 2, 0: inside: Back to CarPlay
+ok     map -2, 2, 0: inside: Driver map: off
+ok     map -2, 2, 0: inside: Size button: off
+ok     map -2, 2, 0: inside: Song line: off
+ok     map -2, 2, 0: inside: Light or dark: Auto
+ok     map -2: the words end above the keys
+ok     map -1, 2, 0: inside: Nordlys
+ok     map -1, 2, 0: inside: Settings
+ok     map -1, 2, 0: inside: Your iPhone is connected.
+ok     map -1, 2, 0: inside: The driver display function cannot operate in your car. The app made no changes.
+ok     map -1, 2, 0: inside: Back to CarPlay
+ok     map -1, 2, 0: inside: Driver map: off
+ok     map -1, 2, 0: inside: Size button: off
+ok     map -1, 2, 0: inside: Song line: off
+ok     map -1, 2, 0: inside: Light or dark: Auto
+ok     map -1: the words end above the keys
+ok     map 1, 2, 0: inside: Nordlys
+ok     map 1, 2, 0: inside: Settings
+ok     map 1, 2, 0: inside: Your iPhone is connected.
+ok     map 1, 2, 0: inside: Disconnect your iPhone. Then connect it again. CarPlay opens automatically. Then look at the driver display. To change it, tap the Nordlys icon in CarPlay. If there is no icon, push the home button.
+ok     map 1, 2, 0: inside: Driver map: on
+ok     map 1, 2, 0: inside: Size button: off
+ok     map 1, 2, 0: inside: Song line: off
+ok     map 1, 2, 0: inside: Light or dark: Auto
+ok     map 1: the words end above the keys
+ok     map 2, 2, 0: inside: Nordlys
+ok     map 2, 2, 0: inside: Settings
+ok     map 2, 2, 0: inside: Your iPhone is connected.
+ok     map 2, 2, 0: inside: The driver display waits for your iPhone.
+ok     map 2, 2, 0: inside: Back to CarPlay
+ok     map 2, 2, 0: inside: Driver map: on
+ok     map 2, 2, 0: inside: Size button: off
+ok     map 2, 2, 0: inside: Song line: off
+ok     map 2, 2, 0: inside: Light or dark: Auto
+ok     map 2: the words end above the keys
+ok     map 3, 2, 0: inside: Nordlys
+ok     map 3, 2, 0: inside: Settings
+ok     map 3, 2, 0: inside: Your iPhone is connected.
+ok     map 3, 2, 0: inside: Your iPhone sent 12 pictures. The app prepares the driver display.
+ok     map 3, 2, 0: inside: Back to CarPlay
+ok     map 3, 2, 0: inside: Driver map: on
+ok     map 3, 2, 0: inside: Size button: off
+ok     map 3, 2, 0: inside: Song line: off
+ok     map 3, 2, 0: inside: Light or dark: Auto
+ok     map 3: the words end above the keys
+ok     map 4, 2, 0: inside: Nordlys
+ok     map 4, 2, 0: inside: Settings
+ok     map 4, 2, 0: inside: Your iPhone is connected.
+ok     map 4, 2, 0: inside: Your iPhone is on the driver display.
+ok     map 4, 2, 0: inside: Back to CarPlay
+ok     map 4, 2, 0: inside: Driver map: on
+ok     map 4, 2, 0: inside: Size button: off
+ok     map 4, 2, 0: inside: Song line: off
+ok     map 4, 2, 0: inside: Light or dark: Auto
+ok     map 4, 2, 0: inside: Zoom in
+ok     map 4, 2, 0: inside: Zoom out
+ok     map 4: the words end above the keys
+ok     map 5, 2, 0: inside: Nordlys
+ok     map 5, 2, 0: inside: Settings
+ok     map 5, 2, 0: inside: Your iPhone is connected.
+ok     map 5, 2, 0: inside: The map of your car is on the driver display again.
+ok     map 5, 2, 0: inside: Back to CarPlay
+ok     map 5, 2, 0: inside: Driver map: off
+ok     map 5, 2, 0: inside: Size button: off
+ok     map 5, 2, 0: inside: Song line: off
+ok     map 5, 2, 0: inside: Light or dark: Auto
+ok     map 5: the words end above the keys
+ok     map 6, 2, 0: inside: Nordlys
+ok     map 6, 2, 0: inside: Settings
+ok     map 6, 2, 0: inside: Your iPhone is connected.
+ok     map 6, 2, 0: inside: Your iPhone did not send a picture for the driver display. Open Maps in CarPlay. Then turn on Driver map again.
+ok     map 6, 2, 0: inside: Back to CarPlay
+ok     map 6, 2, 0: inside: Driver map: off
+ok     map 6, 2, 0: inside: Size button: off
+ok     map 6, 2, 0: inside: Song line: off
+ok     map 6, 2, 0: inside: Light or dark: Auto
+ok     map 6: the words end above the keys
+ok     map -13, 1, 1: inside: Nordlys
+ok     map -13, 1, 1: inside: Settings
+ok     map -13, 1, 1: inside: Connect your iPhone.
+ok     map -13, 1, 1: inside: The picture from your iPhone stopped after a change of the size. The app opened CarPlay again. Turn on the size button again.
+ok     map -13, 1, 1: inside: Waiting for iPhone
+ok     map -13, 1, 1: inside: Driver map: off
+ok     map -13, 1, 1: inside: Size button: off
+ok     map -13, 1, 1: inside: Song line: off
+ok     map -13, 1, 1: inside: Light or dark: Auto
+ok     map -13: the words end above the keys
+ok     map -12, 1, 1: inside: Nordlys
+ok     map -12, 1, 1: inside: Settings
+ok     map -12, 1, 1: inside: Connect your iPhone.
+ok     map -12, 1, 1: inside: The app cannot show the map of your car again. Restart your head unit.
+ok     map -12, 1, 1: inside: Waiting for iPhone
+ok     map -12, 1, 1: inside: Driver map: off
+ok     map -12, 1, 1: inside: Size button: off
+ok     map -12, 1, 1: inside: Song line: off
+ok     map -12, 1, 1: inside: Light or dark: Auto
+ok     map -12: the words end above the keys
+ok     map -11, 1, 1: inside: Nordlys
+ok     map -11, 1, 1: inside: Settings
+ok     map -11, 1, 1: inside: Connect your iPhone.
+ok     map -11, 1, 1: inside: The app cannot use the driver display now. The map of your car is there again. Turn on the function again. If you see this text again, restart your head unit.
+ok     map -11, 1, 1: inside: Waiting for iPhone
+ok     map -11, 1, 1: inside: Driver map: off
+ok     map -11, 1, 1: inside: Size button: off
+ok     map -11, 1, 1: inside: Song line: off
+ok     map -11, 1, 1: inside: Light or dark: Auto
+ok     map -11: the words end above the keys
+ok     map -10, 1, 1: inside: Nordlys
+ok     map -10, 1, 1: inside: Settings
+ok     map -10, 1, 1: inside: Connect your iPhone.
+ok     map -10, 1, 1: inside: The app did not find the map of your car on the driver display. Make it visible. Then try again.
+ok     map -10, 1, 1: inside: Waiting for iPhone
+ok     map -10, 1, 1: inside: Driver map: off
+ok     map -10, 1, 1: inside: Size button: off
+ok     map -10, 1, 1: inside: Song line: off
+ok     map -10, 1, 1: inside: Light or dark: Auto
+ok     map -10: the words end above the keys
+ok     map -9, 1, 1: inside: Nordlys
+ok     map -9, 1, 1: inside: Settings
+ok     map -9, 1, 1: inside: Connect your iPhone.
+ok     map -9, 1, 1: inside: The app could not show your iPhone on the driver display. The map of your car is there again. Turn on the function again.
+ok     map -9, 1, 1: inside: Waiting for iPhone
+ok     map -9, 1, 1: inside: Driver map: off
+ok     map -9, 1, 1: inside: Size button: off
+ok     map -9, 1, 1: inside: Song line: off
+ok     map -9, 1, 1: inside: Light or dark: Auto
+ok     map -9: the words end above the keys
+ok     map -8, 1, 1: inside: Nordlys
+ok     map -8, 1, 1: inside: Settings
+ok     map -8, 1, 1: inside: Connect your iPhone.
+ok     map -8, 1, 1: inside: Waiting for iPhone
+ok     map -8, 1, 1: inside: Driver map: off
+ok     map -8, 1, 1: inside: Size button: off
+ok     map -8, 1, 1: inside: Song line: off
+ok     map -8, 1, 1: inside: Light or dark: Auto
+ok     map -8: the words end above the keys
+ok     map -7, 1, 1: inside: Nordlys
+ok     map -7, 1, 1: inside: Settings
+ok     map -7, 1, 1: inside: Connect your iPhone.
+ok     map -7, 1, 1: inside: CarPlay in your car stopped. Restart your head unit.
+ok     map -7, 1, 1: inside: Waiting for iPhone
+ok     map -7, 1, 1: inside: Driver map: off
+ok     map -7, 1, 1: inside: Size button: off
+ok     map -7, 1, 1: inside: Song line: off
+ok     map -7, 1, 1: inside: Light or dark: Auto
+ok     map -7: the words end above the keys
+ok     map -6, 1, 1: inside: Nordlys
+ok     map -6, 1, 1: inside: Settings
+ok     map -6, 1, 1: inside: Connect your iPhone.
+ok     map -6, 1, 1: inside: An older version of the app is in the memory. Restart your head unit.
+ok     map -6, 1, 1: inside: Waiting for iPhone
+ok     map -6, 1, 1: inside: Driver map: off
+ok     map -6, 1, 1: inside: Size button: off
+ok     map -6, 1, 1: inside: Song line: off
+ok     map -6, 1, 1: inside: Light or dark: Auto
+ok     map -6: the words end above the keys
+ok     map -5, 1, 1: inside: Nordlys
+ok     map -5, 1, 1: inside: Settings
+ok     map -5, 1, 1: inside: Connect your iPhone.
+ok     map -5, 1, 1: inside: The driver display function stopped, because your iPhone did not send a picture. Turn it on again.
+ok     map -5, 1, 1: inside: Waiting for iPhone
+ok     map -5, 1, 1: inside: Driver map: off
+ok     map -5, 1, 1: inside: Size button: off
+ok     map -5, 1, 1: inside: Song line: off
+ok     map -5, 1, 1: inside: Light or dark: Auto
+ok     map -5: the words end above the keys
+ok     map -4, 1, 1: inside: Nordlys
+ok     map -4, 1, 1: inside: Settings
+ok     map -4, 1, 1: inside: Connect your iPhone.
+ok     map -4, 1, 1: inside: The app cannot change CarPlay now. Restart your head unit.
+ok     map -4, 1, 1: inside: Waiting for iPhone
+ok     map -4, 1, 1: inside: Driver map: off
+ok     map -4, 1, 1: inside: Size button: off
+ok     map -4, 1, 1: inside: Song line: off
+ok     map -4, 1, 1: inside: Light or dark: Auto
+ok     map -4: the words end above the keys
+ok     map -3, 1, 1: inside: Nordlys
+ok     map -3, 1, 1: inside: Settings
+ok     map -3, 1, 1: inside: Connect your iPhone.
+ok     map -3, 1, 1: inside: The driver display function did not start. The app made no changes. To try again, restart your head unit.
+ok     map -3, 1, 1: inside: Waiting for iPhone
+ok     map -3, 1, 1: inside: Driver map: off
+ok     map -3, 1, 1: inside: Size button: off
+ok     map -3, 1, 1: inside: Song line: off
+ok     map -3, 1, 1: inside: Light or dark: Auto
+ok     map -3: the words end above the keys
+ok     map -2, 1, 1: inside: Nordlys
+ok     map -2, 1, 1: inside: Settings
+ok     map -2, 1, 1: inside: Connect your iPhone.
+ok     map -2, 1, 1: inside: A different app changed CarPlay in your car. Restart your head unit.
+ok     map -2, 1, 1: inside: Waiting for iPhone
+ok     map -2, 1, 1: inside: Driver map: off
+ok     map -2, 1, 1: inside: Size button: off
+ok     map -2, 1, 1: inside: Song line: off
+ok     map -2, 1, 1: inside: Light or dark: Auto
+ok     map -2: the words end above the keys
+ok     map -1, 1, 1: inside: Nordlys
+ok     map -1, 1, 1: inside: Settings
+ok     map -1, 1, 1: inside: Connect your iPhone.
+ok     map -1, 1, 1: inside: The driver display function cannot operate in your car. The app made no changes.
+ok     map -1, 1, 1: inside: Waiting for iPhone
+ok     map -1, 1, 1: inside: Driver map: off
+ok     map -1, 1, 1: inside: Size button: off
+ok     map -1, 1, 1: inside: Song line: off
+ok     map -1, 1, 1: inside: Light or dark: Auto
+ok     map -1: the words end above the keys
+ok     map 1, 1, 1: inside: Nordlys
+ok     map 1, 1, 1: inside: Settings
+ok     map 1, 1, 1: inside: Your iPhone is not connected.
+ok     map 1, 1, 1: inside: Connect your iPhone now. CarPlay opens automatically. Then look at the driver display. To change it, tap the Nordlys icon in CarPlay. If there is no icon, push the home button.
+ok     map 1, 1, 1: inside: Driver map: on
+ok     map 1, 1, 1: inside: Size button: off
+ok     map 1, 1, 1: inside: Song line: off
+ok     map 1, 1, 1: inside: Light or dark: Auto
+ok     map 1: the words end above the keys
+ok     map 2, 1, 1: inside: Nordlys
+ok     map 2, 1, 1: inside: Settings
+ok     map 2, 1, 1: inside: Your iPhone is not connected.
+ok     map 2, 1, 1: inside: The driver display waits for your iPhone.
+ok     map 2, 1, 1: inside: Waiting for iPhone
+ok     map 2, 1, 1: inside: Driver map: on
+ok     map 2, 1, 1: inside: Size button: off
+ok     map 2, 1, 1: inside: Song line: off
+ok     map 2, 1, 1: inside: Light or dark: Auto
+ok     map 2: the words end above the keys
+ok     map 3, 1, 1: inside: Nordlys
+ok     map 3, 1, 1: inside: Settings
+ok     map 3, 1, 1: inside: Your iPhone is not connected.
+ok     map 3, 1, 1: inside: Your iPhone sent 12 pictures. The app prepares the driver display.
+ok     map 3, 1, 1: inside: Waiting for iPhone
+ok     map 3, 1, 1: inside: Driver map: on
+ok     map 3, 1, 1: inside: Size button: off
+ok     map 3, 1, 1: inside: Song line: off
+ok     map 3, 1, 1: inside: Light or dark: Auto
+ok     map 3: the words end above the keys
+ok     map 4, 1, 1: inside: Nordlys
+ok     map 4, 1, 1: inside: Settings
+ok     map 4, 1, 1: inside: Your iPhone is not connected.
+ok     map 4, 1, 1: inside: Your iPhone is on the driver display.
+ok     map 4, 1, 1: inside: Waiting for iPhone
+ok     map 4, 1, 1: inside: Driver map: on
+ok     map 4, 1, 1: inside: Size button: off
+ok     map 4, 1, 1: inside: Song line: off
+ok     map 4, 1, 1: inside: Light or dark: Auto
+ok     map 4, 1, 1: inside: Zoom in
+ok     map 4, 1, 1: inside: Zoom out
+ok     map 4: the words end above the keys
+ok     map 5, 1, 1: inside: Nordlys
+ok     map 5, 1, 1: inside: Settings
+ok     map 5, 1, 1: inside: Connect your iPhone.
+ok     map 5, 1, 1: inside: The map of your car is on the driver display again.
+ok     map 5, 1, 1: inside: Waiting for iPhone
+ok     map 5, 1, 1: inside: Driver map: off
+ok     map 5, 1, 1: inside: Size button: off
+ok     map 5, 1, 1: inside: Song line: off
+ok     map 5, 1, 1: inside: Light or dark: Auto
+ok     map 5: the words end above the keys
+ok     map 6, 1, 1: inside: Nordlys
+ok     map 6, 1, 1: inside: Settings
+ok     map 6, 1, 1: inside: Connect your iPhone.
+ok     map 6, 1, 1: inside: Your iPhone did not send a picture for the driver display. Open Maps in CarPlay. Then turn on Driver map again.
+ok     map 6, 1, 1: inside: Waiting for iPhone
+ok     map 6, 1, 1: inside: Driver map: off
+ok     map 6, 1, 1: inside: Size button: off
+ok     map 6, 1, 1: inside: Song line: off
+ok     map 6, 1, 1: inside: Light or dark: Auto
+ok     map 6: the words end above the keys
+ok     map -13, 2, 1: inside: Nordlys
+ok     map -13, 2, 1: inside: Settings
+ok     map -13, 2, 1: inside: Your iPhone is connected.
+ok     map -13, 2, 1: inside: The picture from your iPhone stopped after a change of the size. The app opened CarPlay again. Turn on the size button again.
+ok     map -13, 2, 1: inside: Back to CarPlay
+ok     map -13, 2, 1: inside: Driver map: off
+ok     map -13, 2, 1: inside: Size button: off
+ok     map -13, 2, 1: inside: Song line: off
+ok     map -13, 2, 1: inside: Light or dark: Auto
+ok     map -13: the words end above the keys
+ok     map -12, 2, 1: inside: Nordlys
+ok     map -12, 2, 1: inside: Settings
+ok     map -12, 2, 1: inside: Your iPhone is connected.
+ok     map -12, 2, 1: inside: The app cannot show the map of your car again. Restart your head unit.
+ok     map -12, 2, 1: inside: Back to CarPlay
+ok     map -12, 2, 1: inside: Driver map: off
+ok     map -12, 2, 1: inside: Size button: off
+ok     map -12, 2, 1: inside: Song line: off
+ok     map -12, 2, 1: inside: Light or dark: Auto
+ok     map -12: the words end above the keys
+ok     map -11, 2, 1: inside: Nordlys
+ok     map -11, 2, 1: inside: Settings
+ok     map -11, 2, 1: inside: Your iPhone is connected.
+ok     map -11, 2, 1: inside: The app cannot use the driver display now. The map of your car is there again. Turn on the function again. If you see this text again, restart your head unit.
+ok     map -11, 2, 1: inside: Back to CarPlay
+ok     map -11, 2, 1: inside: Driver map: off
+ok     map -11, 2, 1: inside: Size button: off
+ok     map -11, 2, 1: inside: Song line: off
+ok     map -11, 2, 1: inside: Light or dark: Auto
+ok     map -11: the words end above the keys
+ok     map -10, 2, 1: inside: Nordlys
+ok     map -10, 2, 1: inside: Settings
+ok     map -10, 2, 1: inside: Your iPhone is connected.
+ok     map -10, 2, 1: inside: The app did not find the map of your car on the driver display. Make it visible. Then try again.
+ok     map -10, 2, 1: inside: Back to CarPlay
+ok     map -10, 2, 1: inside: Driver map: off
+ok     map -10, 2, 1: inside: Size button: off
+ok     map -10, 2, 1: inside: Song line: off
+ok     map -10, 2, 1: inside: Light or dark: Auto
+ok     map -10: the words end above the keys
+ok     map -9, 2, 1: inside: Nordlys
+ok     map -9, 2, 1: inside: Settings
+ok     map -9, 2, 1: inside: Your iPhone is connected.
+ok     map -9, 2, 1: inside: The app could not show your iPhone on the driver display. The map of your car is there again. Turn on the function again.
+ok     map -9, 2, 1: inside: Back to CarPlay
+ok     map -9, 2, 1: inside: Driver map: off
+ok     map -9, 2, 1: inside: Size button: off
+ok     map -9, 2, 1: inside: Song line: off
+ok     map -9, 2, 1: inside: Light or dark: Auto
+ok     map -9: the words end above the keys
+ok     map -8, 2, 1: inside: Nordlys
+ok     map -8, 2, 1: inside: Settings
+ok     map -8, 2, 1: inside: Your iPhone is connected.
+ok     map -8, 2, 1: inside: Back to CarPlay
+ok     map -8, 2, 1: inside: Driver map: off
+ok     map -8, 2, 1: inside: Size button: off
+ok     map -8, 2, 1: inside: Song line: off
+ok     map -8, 2, 1: inside: Light or dark: Auto
+ok     map -8: the words end above the keys
+ok     map -7, 2, 1: inside: Nordlys
+ok     map -7, 2, 1: inside: Settings
+ok     map -7, 2, 1: inside: Your iPhone is connected.
+ok     map -7, 2, 1: inside: CarPlay in your car stopped. Restart your head unit.
+ok     map -7, 2, 1: inside: Back to CarPlay
+ok     map -7, 2, 1: inside: Driver map: off
+ok     map -7, 2, 1: inside: Size button: off
+ok     map -7, 2, 1: inside: Song line: off
+ok     map -7, 2, 1: inside: Light or dark: Auto
+ok     map -7: the words end above the keys
+ok     map -6, 2, 1: inside: Nordlys
+ok     map -6, 2, 1: inside: Settings
+ok     map -6, 2, 1: inside: Your iPhone is connected.
+ok     map -6, 2, 1: inside: An older version of the app is in the memory. Restart your head unit.
+ok     map -6, 2, 1: inside: Back to CarPlay
+ok     map -6, 2, 1: inside: Driver map: off
+ok     map -6, 2, 1: inside: Size button: off
+ok     map -6, 2, 1: inside: Song line: off
+ok     map -6, 2, 1: inside: Light or dark: Auto
+ok     map -6: the words end above the keys
+ok     map -5, 2, 1: inside: Nordlys
+ok     map -5, 2, 1: inside: Settings
+ok     map -5, 2, 1: inside: Your iPhone is connected.
+ok     map -5, 2, 1: inside: The driver display function stopped, because your iPhone did not send a picture. Turn it on again.
+ok     map -5, 2, 1: inside: Back to CarPlay
+ok     map -5, 2, 1: inside: Driver map: off
+ok     map -5, 2, 1: inside: Size button: off
+ok     map -5, 2, 1: inside: Song line: off
+ok     map -5, 2, 1: inside: Light or dark: Auto
+ok     map -5: the words end above the keys
+ok     map -4, 2, 1: inside: Nordlys
+ok     map -4, 2, 1: inside: Settings
+ok     map -4, 2, 1: inside: Your iPhone is connected.
+ok     map -4, 2, 1: inside: The app cannot change CarPlay now. Restart your head unit.
+ok     map -4, 2, 1: inside: Back to CarPlay
+ok     map -4, 2, 1: inside: Driver map: off
+ok     map -4, 2, 1: inside: Size button: off
+ok     map -4, 2, 1: inside: Song line: off
+ok     map -4, 2, 1: inside: Light or dark: Auto
+ok     map -4: the words end above the keys
+ok     map -3, 2, 1: inside: Nordlys
+ok     map -3, 2, 1: inside: Settings
+ok     map -3, 2, 1: inside: Your iPhone is connected.
+ok     map -3, 2, 1: inside: The driver display function did not start. The app made no changes. To try again, restart your head unit.
+ok     map -3, 2, 1: inside: Back to CarPlay
+ok     map -3, 2, 1: inside: Driver map: off
+ok     map -3, 2, 1: inside: Size button: off
+ok     map -3, 2, 1: inside: Song line: off
+ok     map -3, 2, 1: inside: Light or dark: Auto
+ok     map -3: the words end above the keys
+ok     map -2, 2, 1: inside: Nordlys
+ok     map -2, 2, 1: inside: Settings
+ok     map -2, 2, 1: inside: Your iPhone is connected.
+ok     map -2, 2, 1: inside: A different app changed CarPlay in your car. Restart your head unit.
+ok     map -2, 2, 1: inside: Back to CarPlay
+ok     map -2, 2, 1: inside: Driver map: off
+ok     map -2, 2, 1: inside: Size button: off
+ok     map -2, 2, 1: inside: Song line: off
+ok     map -2, 2, 1: inside: Light or dark: Auto
+ok     map -2: the words end above the keys
+ok     map -1, 2, 1: inside: Nordlys
+ok     map -1, 2, 1: inside: Settings
+ok     map -1, 2, 1: inside: Your iPhone is connected.
+ok     map -1, 2, 1: inside: The driver display function cannot operate in your car. The app made no changes.
+ok     map -1, 2, 1: inside: Back to CarPlay
+ok     map -1, 2, 1: inside: Driver map: off
+ok     map -1, 2, 1: inside: Size button: off
+ok     map -1, 2, 1: inside: Song line: off
+ok     map -1, 2, 1: inside: Light or dark: Auto
+ok     map -1: the words end above the keys
+ok     map 1, 2, 1: inside: Nordlys
+ok     map 1, 2, 1: inside: Settings
+ok     map 1, 2, 1: inside: Your iPhone is connected.
+ok     map 1, 2, 1: inside: Disconnect your iPhone. Then connect it again. CarPlay opens automatically. Then look at the driver display. To change it, tap the Nordlys icon in CarPlay. If there is no icon, push the home button.
+ok     map 1, 2, 1: inside: Back to CarPlay
+ok     map 1, 2, 1: inside: Driver map: on
+ok     map 1, 2, 1: inside: Size button: off
+ok     map 1, 2, 1: inside: Song line: off
+ok     map 1, 2, 1: inside: Light or dark: Auto
+ok     map 1: the words end above the keys
+ok     map 2, 2, 1: inside: Nordlys
+ok     map 2, 2, 1: inside: Settings
+ok     map 2, 2, 1: inside: Your iPhone is connected.
+ok     map 2, 2, 1: inside: The driver display waits for your iPhone.
+ok     map 2, 2, 1: inside: Back to CarPlay
+ok     map 2, 2, 1: inside: Driver map: on
+ok     map 2, 2, 1: inside: Size button: off
+ok     map 2, 2, 1: inside: Song line: off
+ok     map 2, 2, 1: inside: Light or dark: Auto
+ok     map 2: the words end above the keys
+ok     map 3, 2, 1: inside: Nordlys
+ok     map 3, 2, 1: inside: Settings
+ok     map 3, 2, 1: inside: Your iPhone is connected.
+ok     map 3, 2, 1: inside: Your iPhone sent 12 pictures. The app prepares the driver display.
+ok     map 3, 2, 1: inside: Back to CarPlay
+ok     map 3, 2, 1: inside: Driver map: on
+ok     map 3, 2, 1: inside: Size button: off
+ok     map 3, 2, 1: inside: Song line: off
+ok     map 3, 2, 1: inside: Light or dark: Auto
+ok     map 3: the words end above the keys
+ok     map 4, 2, 1: inside: Nordlys
+ok     map 4, 2, 1: inside: Settings
+ok     map 4, 2, 1: inside: Your iPhone is connected.
+ok     map 4, 2, 1: inside: Your iPhone is on the driver display.
+ok     map 4, 2, 1: inside: Back to CarPlay
+ok     map 4, 2, 1: inside: Driver map: on
+ok     map 4, 2, 1: inside: Size button: off
+ok     map 4, 2, 1: inside: Song line: off
+ok     map 4, 2, 1: inside: Light or dark: Auto
+ok     map 4, 2, 1: inside: Zoom in
+ok     map 4, 2, 1: inside: Zoom out
+ok     map 4: the words end above the keys
+ok     map 5, 2, 1: inside: Nordlys
+ok     map 5, 2, 1: inside: Settings
+ok     map 5, 2, 1: inside: Your iPhone is connected.
+ok     map 5, 2, 1: inside: The map of your car is on the driver display again.
+ok     map 5, 2, 1: inside: Back to CarPlay
+ok     map 5, 2, 1: inside: Driver map: off
+ok     map 5, 2, 1: inside: Size button: off
+ok     map 5, 2, 1: inside: Song line: off
+ok     map 5, 2, 1: inside: Light or dark: Auto
+ok     map 5: the words end above the keys
+ok     map 6, 2, 1: inside: Nordlys
+ok     map 6, 2, 1: inside: Settings
+ok     map 6, 2, 1: inside: Your iPhone is connected.
+ok     map 6, 2, 1: inside: Your iPhone did not send a picture for the driver display. Open Maps in CarPlay. Then turn on Driver map again.
+ok     map 6, 2, 1: inside: Back to CarPlay
+ok     map 6, 2, 1: inside: Driver map: off
+ok     map 6, 2, 1: inside: Size button: off
+ok     map 6, 2, 1: inside: Song line: off
+ok     map 6, 2, 1: inside: Light or dark: Auto
+ok     map 6: the words end above the keys
+ok     size 1: inside: Nordlys
+ok     size 1: inside: Settings
+ok     size 1: inside: Your iPhone is connected.
+ok     size 1: inside: Disconnect your iPhone. Then connect it again. CarPlay opens automatically. Then tap the button with two arrows in CarPlay. It makes CarPlay smaller or larger.
+ok     size 1: inside: Space below: on
+ok     size 1: inside: Size button: on
+ok     size 1: inside: Song line: off
+ok     size 1: inside: Light or dark: Auto
+ok     size 1: the words end above the keys
+ok     size 5: inside: Nordlys
+ok     size 5: inside: Settings
+ok     size 5: inside: Your iPhone is connected.
+ok     size 5: inside: Your iPhone did not accept the other size.
+ok     size 5: inside: Back to CarPlay
+ok     size 5: inside: Space below: on
+ok     size 5: inside: Size button: on
+ok     size 5: inside: Song line: off
+ok     size 5: inside: Light or dark: Auto
+ok     size 5: the words end above the keys
+ok     size 6: inside: Nordlys
+ok     size 6: inside: Settings
+ok     size 6: inside: Your iPhone is connected.
+ok     size 6: inside: Your iPhone did not answer. Disconnect your iPhone. Then connect it again.
+ok     size 6: inside: Back to CarPlay
+ok     size 6: inside: Space below: on
+ok     size 6: inside: Size button: on
+ok     size 6: inside: Song line: off
+ok     size 6: inside: Light or dark: Auto
+ok     size 6: the words end above the keys
+ok     size 7: inside: Nordlys
+ok     size 7: inside: Settings
+ok     size 7: inside: Your iPhone is connected.
+ok     size 7: inside: The size button is off.
+ok     size 7: inside: Back to CarPlay
+ok     size 7: inside: Driver map: off
+ok     size 7: inside: Size button: off
+ok     size 7: inside: Song line: off
+ok     size 7: inside: Light or dark: Auto
+ok     size 7: the words end above the keys
+ok     size -5: inside: Nordlys
+ok     size -5: inside: Settings
+ok     size -5: inside: Your iPhone is connected.
+ok     size -5: inside: The size button function stopped, because your iPhone did not send a picture. Turn it on again.
+ok     size -5: inside: Back to CarPlay
+ok     size -5: inside: Driver map: off
+ok     size -5: inside: Size button: off
+ok     size -5: inside: Song line: off
+ok     size -5: inside: Light or dark: Auto
+ok     size -5: the words end above the keys
+ok     size -13: inside: Nordlys
+ok     size -13: inside: Settings
+ok     size -13: inside: Your iPhone is connected.
+ok     size -13: inside: The picture from your iPhone stopped after a change of the size. The app opened CarPlay again. Turn on the size button again.
+ok     size -13: inside: Back to CarPlay
+ok     size -13: inside: Driver map: off
+ok     size -13: inside: Size button: off
+ok     size -13: inside: Song line: off
+ok     size -13: inside: Light or dark: Auto
+ok     size -13: the words end above the keys
+ok     call, call first, 3: nothing while it goes on
+ok     call, call first, 3: after it full view is asked for
+ok     call, call first, 3: and CarPlay opens again
+ok     call: once
+ok     call, call first, 2: nothing while it goes on
+ok     call, call first, 2: after it full view is asked for
+ok     call, call first, 2: and CarPlay opens again
+ok     call: once
+ok     call, place first, 3: nothing while it goes on
+ok     call, place first, 3: after it full view is asked for
+ok     call, place first, 3: and CarPlay opens again
+ok     call: once
+ok     call, place first, 2: nothing while it goes on
+ok     call, place first, 2: after it full view is asked for
+ok     call, place first, 2: and CarPlay opens again
+ok     call: once
+ok     call: the camera still has the screen: not over it
+ok     call: then it comes
+ok     call: the unit does not want it: ten times, and then no more
+ok     call: really
+ok     call: full view was never left: nothing
+ok     no call: after the home button the page stays away
+ok     call, given up before: nothing while it goes on
+ok     call, given up before: CarPlay is opened again
+ok     call, given up before: three times at most
+ok     call, given up before: it is there, and all is quiet
+ok     call, given up during: nothing while it goes on
+ok     call, given up during: CarPlay is opened again
+ok     call, given up during: three times at most
+ok     call, given up during: it is there, and all is quiet
+ok     call: the page was gone before it was known: full view is asked for
+ok     call: and CarPlay
+ok     call: the iPhone went with it: CarPlay comes with its next connection
+ok     call: CarPlay had been closed long before: nothing
+ok     call: CarPlay was not in use: the page stays away
+ok     without the font: in the font of the unit
+ok     tab look, whole: inside: Back
+ok     tab look, whole: inside: Settings
+ok     tab look, whole: inside: Save settings
+ok     tab look, whole: inside: Map
+ok     tab look, whole: inside: CarPlay
+ok     tab look, whole: inside: Sound
+ok     tab look, whole: inside: Look
+ok     tab look, whole: inside: Car
+ok     tab look, whole: inside: Map and CarPlay: Auto
+ok     tab look, whole: inside: This menu: Dark
+ok     tab look, whole: inside: Theme: Aurora
+ok     tab look, whole: inside: Driver display
+ok     display page: it is there, alone
+ok     display page: nothing lies over anything else
+ok     display page, extras: nothing lies over anything else
+ok     display page, extras: inside: Back
+ok     display page, extras: inside: Driver display
+ok     display page, extras: inside: Song
+ok     display page, extras: inside: Car
+ok     display page, extras: inside: Extras
+ok     display page, extras: inside: 8:15 PM
+ok     display page, extras: inside: 500 ft   Main St
+ok     display page, extras: inside: Song – Artist
+ok     display page, extras: inside: 60    1:24
+ok     display page, extras: inside: New song pop-up: on
+ok     display page, extras: inside: Who is calling: on
+ok     display page, extras: inside: Map speed gauge: on
+ok     display page, extras: inside: Break reminder: on
+ok     display page, extras: inside: Greeting: off
+ok     display page, extras: inside: Player above the map: off
+ok     display page, extras: inside: Darker at night: off
+ok     display page, extras: inside: Color by song: off
+ok     display page, extras: inside: Forget the songs it has learned
+ok     display page, car: nothing lies over anything else
+ok     display page, car: inside: Back
+ok     display page, car: inside: Driver display
+ok     display page, car: inside: Song
+ok     display page, car: inside: Car
+ok     display page, car: inside: Extras
+ok     display page, car: inside: 8:15 PM
+ok     display page, car: inside: 500 ft   Main St
+ok     display page, car: inside: Song – Artist
+ok     display page, car: inside: 60    1:24
+ok     display page, car: inside: Range and fuel use: on
+ok     display page, car: inside: This trip: off
+ok     display page, car: inside: Road: off
+ok     display page, car: inside: G-force: off
+ok     display page, car: inside: Tire pressure: off
+ok     display page, car: inside: Also while music plays: on
+ok     display page, car: inside: Warnings: off
+ok     display page, car: inside: Speed alert: Off
+ok     display page: each is at least 50 high
+ok     display page: the words end before the state
+ok     display page: Who is calling is on
+ok     display page: Who is calling: off
+ok     display page: Who is calling: on
+ok     display page: Map speed gauge is on
+ok     display page: Map speed gauge: off
+ok     display page: Map speed gauge: on
+ok     display page: Break reminder is on
+ok     display page: Break reminder: off
+ok     display page: Break reminder: on
+ok     display page: Range and fuel use is on
+ok     display page: Range and fuel use: off
+ok     display page: Range and fuel use: on
+ok     display page: New song pop-up is on
+ok     display page: New song pop-up: off
+ok     display page: New song pop-up: on
+ok     display page: Progress bar is on
+ok     display page: Progress bar: off
+ok     display page: Progress bar: on
+ok     display page: Up next is on
+ok     display page: Up next: off
+ok     display page: Up next: on
+ok     display page: Album art is on
+ok     display page: Album art: off
+ok     display page: Album art: on
+ok     display page: This trip is off at first
+ok     display page: This trip: on
+ok     display page: This trip: off
+ok     display page: Road is off at first
+ok     display page: Road: on
+ok     display page: Road: off
+ok     display page: G-force is off at first
+ok     display page: G-force: on
+ok     display page: G-force: off
+ok     display page: Tire pressure is off at first
+ok     display page: Tire pressure: on
+ok     display page: Tire pressure: off
+ok     display page: Warnings is off at first
+ok     display page: Warnings: on
+ok     display page: Warnings: off
+ok     display page: Also while music plays is off at first
+ok     display page: Also while music plays: on
+ok     display page: Also while music plays: off
+ok     display page: Player above the map is off at first
+ok     display page: Player above the map: on
+ok     display page: Player above the map: off
+ok     display page: Darker at night is off at first
+ok     display page: Darker at night: on
+ok     display page: Darker at night: off
+ok     display page: Color by song is off at first
+ok     display page: Color by song: on
+ok     display page: Color by song: off
+ok     display page: Greeting is off at first
+ok     display page: Greeting: on
+ok     display page: Greeting: off
+ok     display page: a speed of the owner's own: 1
+ok     display page: and it says so: 1
+ok     display page: a speed of the owner's own: 2
+ok     display page: and it says so: 2
+ok     display page: a speed of the owner's own: 3
+ok     display page: and it says so: 3
+ok     display page: a speed of the owner's own: 4
+ok     display page: and it says so: 4
+ok     display page: a speed of the owner's own: 5
+ok     display page: and it says so: 5
+ok     display page: a speed of the owner's own: 6
+ok     display page: and it says so: 6
+ok     display page: a speed of the owner's own: 7
+ok     display page: and it says so: 7
+ok     display page: a speed of the owner's own: 8
+ok     display page: and it says so: 8
+ok     display page: a speed of the owner's own: 0
+ok     display page: and it says so: 0
+ok     display page: only when it changes
+ok     display page: the song's line
+ok     display page: design 1
+ok     display page, design 1: inside: Back
+ok     display page, design 1: inside: Driver display
+ok     display page, design 1: inside: Song
+ok     display page, design 1: inside: Car
+ok     display page, design 1: inside: Extras
+ok     display page, design 1: inside: 8:15 PM
+ok     display page, design 1: inside: 500 ft   Main St
+ok     display page, design 1: inside: Song
+ok     display page, design 1: inside: 60    1:24
+ok     display page, design 1: inside: Apple Maps
+ok     display page, design 1: inside: CarPlay top
+ok     display page, design 1: inside: Middle
+ok     display page, design 1: inside: Bottom
+ok     display page, design 1: inside: Line
+ok     display page, design 1: inside: Pill
+ok     display page, design 1: inside: Card
+ok     display page, design 1: inside: Dark
+ok     display page, design 1: inside: Light
+ok     display page, design 1: inside: Color
+ok     display page, design 1: inside: Song line: on
+ok     display page, design 1: inside: Only when it changes: off
+ok     display page, design 1: inside: Progress bar: on
+ok     display page, design 1: inside: Up next: on
+ok     display page, design 1: inside: Album art: on
+ok     display page: the small display shows it
+ok     display page: design 2
+ok     display page, design 2: inside: Back
+ok     display page, design 2: inside: Driver display
+ok     display page, design 2: inside: Song
+ok     display page, design 2: inside: Car
+ok     display page, design 2: inside: Extras
+ok     display page, design 2: inside: 8:15 PM
+ok     display page, design 2: inside: 500 ft   Main St
+ok     display page, design 2: inside: S
+ok     display page, design 2: inside: Song
+ok     display page, design 2: inside: Artist
+ok     display page, design 2: inside: 60    1:24
+ok     display page, design 2: inside: Apple Maps
+ok     display page, design 2: inside: CarPlay top
+ok     display page, design 2: inside: Middle
+ok     display page, design 2: inside: Bottom
+ok     display page, design 2: inside: Line
+ok     display page, design 2: inside: Pill
+ok     display page, design 2: inside: Card
+ok     display page, design 2: inside: Dark
+ok     display page, design 2: inside: Light
+ok     display page, design 2: inside: Color
+ok     display page, design 2: inside: Song line: on
+ok     display page, design 2: inside: Only when it changes: off
+ok     display page, design 2: inside: Progress bar: on
+ok     display page, design 2: inside: Up next: on
+ok     display page, design 2: inside: Album art: on
+ok     display page: the small display shows it
+ok     display page: design 0
+ok     display page, design 0: inside: Back
+ok     display page, design 0: inside: Driver display
+ok     display page, design 0: inside: Song
+ok     display page, design 0: inside: Car
+ok     display page, design 0: inside: Extras
+ok     display page, design 0: inside: 8:15 PM
+ok     display page, design 0: inside: 500 ft   Main St
+ok     display page, design 0: inside: Song – Artist
+ok     display page, design 0: inside: 60    1:24
+ok     display page, design 0: inside: Apple Maps
+ok     display page, design 0: inside: CarPlay top
+ok     display page, design 0: inside: Middle
+ok     display page, design 0: inside: Bottom
+ok     display page, design 0: inside: Line
+ok     display page, design 0: inside: Pill
+ok     display page, design 0: inside: Card
+ok     display page, design 0: inside: Dark
+ok     display page, design 0: inside: Light
+ok     display page, design 0: inside: Color
+ok     display page, design 0: inside: Song line: on
+ok     display page, design 0: inside: Only when it changes: off
+ok     display page, design 0: inside: Progress bar: on
+ok     display page, design 0: inside: Up next: on
+ok     display page, design 0: inside: Album art: on
+ok     display page: the small display shows it
+ok     display page: what the car says is seen with music, too
+ok     display page: a design turns the song line on
+ok     display page: and not off again
+ok     display page: style 1
+ok     display page, style 1: inside: Back
+ok     display page, style 1: inside: Driver display
+ok     display page, style 1: inside: Song
+ok     display page, style 1: inside: Car
+ok     display page, style 1: inside: Extras
+ok     display page, style 1: inside: 8:15 PM
+ok     display page, style 1: inside: 500 ft   Main St
+ok     display page, style 1: inside: Song – Artist
+ok     display page, style 1: inside: 60    1:24
+ok     display page, style 1: inside: Apple Maps
+ok     display page, style 1: inside: CarPlay top
+ok     display page, style 1: inside: Middle
+ok     display page, style 1: inside: Bottom
+ok     display page, style 1: inside: Line
+ok     display page, style 1: inside: Pill
+ok     display page, style 1: inside: Card
+ok     display page, style 1: inside: Dark
+ok     display page, style 1: inside: Light
+ok     display page, style 1: inside: Color
+ok     display page, style 1: inside: Song line: on
+ok     display page, style 1: inside: Only when it changes: off
+ok     display page, style 1: inside: Progress bar: on
+ok     display page, style 1: inside: Up next: on
+ok     display page, style 1: inside: Album art: on
+ok     display page: style 2
+ok     display page, style 2: inside: Back
+ok     display page, style 2: inside: Driver display
+ok     display page, style 2: inside: Song
+ok     display page, style 2: inside: Car
+ok     display page, style 2: inside: Extras
+ok     display page, style 2: inside: 8:15 PM
+ok     display page, style 2: inside: 500 ft   Main St
+ok     display page, style 2: inside: Song – Artist
+ok     display page, style 2: inside: 60    1:24
+ok     display page, style 2: inside: Apple Maps
+ok     display page, style 2: inside: CarPlay top
+ok     display page, style 2: inside: Middle
+ok     display page, style 2: inside: Bottom
+ok     display page, style 2: inside: Line
+ok     display page, style 2: inside: Pill
+ok     display page, style 2: inside: Card
+ok     display page, style 2: inside: Dark
+ok     display page, style 2: inside: Light
+ok     display page, style 2: inside: Color
+ok     display page, style 2: inside: Song line: on
+ok     display page, style 2: inside: Only when it changes: off
+ok     display page, style 2: inside: Progress bar: on
+ok     display page, style 2: inside: Up next: on
+ok     display page, style 2: inside: Album art: on
+ok     display page: style 0
+ok     display page, style 0: inside: Back
+ok     display page, style 0: inside: Driver display
+ok     display page, style 0: inside: Song
+ok     display page, style 0: inside: Car
+ok     display page, style 0: inside: Extras
+ok     display page, style 0: inside: 8:15 PM
+ok     display page, style 0: inside: 500 ft   Main St
+ok     display page, style 0: inside: Song – Artist
+ok     display page, style 0: inside: 60    1:24
+ok     display page, style 0: inside: Apple Maps
+ok     display page, style 0: inside: CarPlay top
+ok     display page, style 0: inside: Middle
+ok     display page, style 0: inside: Bottom
+ok     display page, style 0: inside: Line
+ok     display page, style 0: inside: Pill
+ok     display page, style 0: inside: Card
+ok     display page, style 0: inside: Dark
+ok     display page, style 0: inside: Light
+ok     display page, style 0: inside: Color
+ok     display page, style 0: inside: Song line: on
+ok     display page, style 0: inside: Only when it changes: off
+ok     display page, style 0: inside: Progress bar: on
+ok     display page, style 0: inside: Up next: on
+ok     display page, style 0: inside: Album art: on
+ok     display page: mirror 1
+ok     display page, mirror 1: inside: Back
+ok     display page, mirror 1: inside: Driver display
+ok     display page, mirror 1: inside: Song
+ok     display page, mirror 1: inside: Car
+ok     display page, mirror 1: inside: Extras
+ok     display page, mirror 1: inside: 8:15 PM
+ok     display page, mirror 1: inside: 500 ft   Main St
+ok     display page, mirror 1: inside: Song – Artist
+ok     display page, mirror 1: inside: 60    1:24
+ok     display page, mirror 1: inside: Apple Maps
+ok     display page, mirror 1: inside: CarPlay top
+ok     display page, mirror 1: inside: Middle
+ok     display page, mirror 1: inside: Bottom
+ok     display page, mirror 1: inside: Line
+ok     display page, mirror 1: inside: Pill
+ok     display page, mirror 1: inside: Card
+ok     display page, mirror 1: inside: Dark
+ok     display page, mirror 1: inside: Light
+ok     display page, mirror 1: inside: Color
+ok     display page, mirror 1: inside: Song line: on
+ok     display page, mirror 1: inside: Only when it changes: off
+ok     display page, mirror 1: inside: Progress bar: on
+ok     display page, mirror 1: inside: Up next: on
+ok     display page, mirror 1: inside: Album art: on
+ok     display page: mirror 2
+ok     display page, mirror 2: inside: Back
+ok     display page, mirror 2: inside: Driver display
+ok     display page, mirror 2: inside: Song
+ok     display page, mirror 2: inside: Car
+ok     display page, mirror 2: inside: Extras
+ok     display page, mirror 2: inside: 8:15 PM
+ok     display page, mirror 2: inside: 500 ft   Main St
+ok     display page, mirror 2: inside: Song – Artist
+ok     display page, mirror 2: inside: 60    1:24
+ok     display page, mirror 2: inside: Apple Maps
+ok     display page, mirror 2: inside: CarPlay top
+ok     display page, mirror 2: inside: Middle
+ok     display page, mirror 2: inside: Bottom
+ok     display page, mirror 2: inside: Line
+ok     display page, mirror 2: inside: Pill
+ok     display page, mirror 2: inside: Card
+ok     display page, mirror 2: inside: Dark
+ok     display page, mirror 2: inside: Light
+ok     display page, mirror 2: inside: Color
+ok     display page, mirror 2: inside: Song line: on
+ok     display page, mirror 2: inside: Only when it changes: off
+ok     display page, mirror 2: inside: Progress bar: on
+ok     display page, mirror 2: inside: Up next: on
+ok     display page, mirror 2: inside: Album art: on
+ok     display page: mirror 3
+ok     display page, mirror 3: inside: Back
+ok     display page, mirror 3: inside: Driver display
+ok     display page, mirror 3: inside: Song
+ok     display page, mirror 3: inside: Car
+ok     display page, mirror 3: inside: Extras
+ok     display page, mirror 3: inside: 8:15 PM
+ok     display page, mirror 3: inside: 500 ft   Main St
+ok     display page, mirror 3: inside: Song – Artist
+ok     display page, mirror 3: inside: 60    1:24
+ok     display page, mirror 3: inside: Apple Maps
+ok     display page, mirror 3: inside: CarPlay top
+ok     display page, mirror 3: inside: Middle
+ok     display page, mirror 3: inside: Bottom
+ok     display page, mirror 3: inside: Line
+ok     display page, mirror 3: inside: Pill
+ok     display page, mirror 3: inside: Card
+ok     display page, mirror 3: inside: Dark
+ok     display page, mirror 3: inside: Light
+ok     display page, mirror 3: inside: Color
+ok     display page, mirror 3: inside: Song line: on
+ok     display page, mirror 3: inside: Only when it changes: off
+ok     display page, mirror 3: inside: Progress bar: on
+ok     display page, mirror 3: inside: Up next: on
+ok     display page, mirror 3: inside: Album art: on
+ok     display page: mirror 0
+ok     display page, mirror 0: inside: Back
+ok     display page, mirror 0: inside: Driver display
+ok     display page, mirror 0: inside: Song
+ok     display page, mirror 0: inside: Car
+ok     display page, mirror 0: inside: Extras
+ok     display page, mirror 0: inside: 8:15 PM
+ok     display page, mirror 0: inside: 500 ft   Main St
+ok     display page, mirror 0: inside: Song – Artist
+ok     display page, mirror 0: inside: 60    1:24
+ok     display page, mirror 0: inside: Apple Maps
+ok     display page, mirror 0: inside: CarPlay top
+ok     display page, mirror 0: inside: Middle
+ok     display page, mirror 0: inside: Bottom
+ok     display page, mirror 0: inside: Line
+ok     display page, mirror 0: inside: Pill
+ok     display page, mirror 0: inside: Card
+ok     display page, mirror 0: inside: Dark
+ok     display page, mirror 0: inside: Light
+ok     display page, mirror 0: inside: Color
+ok     display page, mirror 0: inside: Song line: on
+ok     display page, mirror 0: inside: Only when it changes: off
+ok     display page, mirror 0: inside: Progress bar: on
+ok     display page, mirror 0: inside: Up next: on
+ok     display page, mirror 0: inside: Album art: on
+ok     display page: songs are forgotten
+ok     display page: and it says so
+ok     display page: back
+ok     the display's test, without an iPhone: it is only asked for
+ok     the display's test: -5
+ok     and the report is new
+ok     report, test -5: inside: Back
+ok     report, test -5: inside: Open CarPlay to begin
+ok     the display's test: -1
+ok     and the report is new
+ok     report, test -1: inside: Back
+ok     report, test -1: inside: Look at your driver map
+ok     the display's test: 58
+ok     and the report is new
+ok     report, test 58: inside: Back
+ok     report, test 58: inside: Your display: 58 a second
+ok     the display's test: -2
+ok     and the report is new
+ok     report, test -2: inside: Back
+ok     report, test -2: inside: No map by the video chips. Try again
+ok     the display's test: -3
+ok     and the report is new
+ok     report, test -3: inside: Back
+ok     report, test -3: inside: Choose Smoothest first
+ok     the display's test: -4
+ok     and the report is new
+ok     report, test -4: inside: Back
+ok     report, test -4: inside: It failed. Take a photo
+ok     the display's test: not yet
+ok     save: it is there in tabMap
+ok     save in tabMap: nothing lies over anything else
+ok     back in tabMap: nothing lies over anything else
+ok     save in tabMap: beside the way back
+ok     save: it is there in tabCarPlay
+ok     save in tabCarPlay: nothing lies over anything else
+ok     back in tabCarPlay: nothing lies over anything else
+ok     save in tabCarPlay: beside the way back
+ok     save: it is there in tabSound
+ok     save in tabSound: nothing lies over anything else
+ok     back in tabSound: nothing lies over anything else
+ok     save in tabSound: beside the way back
+ok     save: it is there in tabLook
+ok     save in tabLook: nothing lies over anything else
+ok     back in tabLook: nothing lies over anything else
+ok     save in tabLook: beside the way back
+ok     save: it is there in tabCar
+ok     save in tabCar: nothing lies over anything else
+ok     back in tabCar: nothing lies over anything else
+ok     save in tabCar: beside the way back
+ok     save: a tap
+ok     save: it says so
+ok     settings, saved: inside: Back
+ok     settings, saved: inside: Settings
+ok     settings, saved: inside: Saved
+ok     settings, saved: inside: Map
+ok     settings, saved: inside: CarPlay
+ok     settings, saved: inside: Sound
+ok     settings, saved: inside: Look
+ok     settings, saved: inside: Car
+ok     settings, saved: inside: Open with the car: off
+ok     settings, saved: inside: Reconnect iPhone
+ok     settings, saved: inside: Show report
+ok     settings, saved: inside: Save logs to USB
+ok     settings, saved: inside: Clear old logs
+ok     settings, saved: inside: They take 0.0 MB in your car.
+ok     settings, saved: inside: The logs contain times and technical data, no pictures and no places.
+ok     settings, saved: inside: Wireless check
+ok     settings, saved: inside: Can your iPhone reach the head unit without a cable? Only while parked.
+ok     save: and is ready again
+ok     save: it did not go well
+ok     stable, tabMap: inside: Back
+ok     stable, tabMap: inside: Settings
+ok     stable, tabMap: inside: Save settings
+ok     stable, tabMap: inside: Map
+ok     stable, tabMap: inside: CarPlay
+ok     stable, tabMap: inside: Sound
+ok     stable, tabMap: inside: Look
+ok     stable, tabMap: inside: Car
+ok     stable, tabMap: inside: 8:15 PM
+ok     stable, tabMap: inside: 500 ft   Main St
+ok     stable, tabMap: inside: Keep driver map on: off
+ok     stable, tabMap: inside: Map speed
+ok     stable, tabMap: inside: Up to 30 a second
+ok     stable, tabMap: inside: Smooth
+ok     stable, tabMap: inside: Smoother
+ok     stable, tabMap: inside: Smoothest
+ok     stable, tabMap: inside: Driver map shows: Map and turn
+ok     stable, tabMap: inside: Turn and arrival: Automatic
+ok     stable, tabMap: inside: Arrival time: on
+ok     stable, tabMap: inside: Compass: off
+ok     stable, tabMap: inside: Song line: off
+ok     stable, tabMap: inside: Directions and text: Normal
+ok     stable, tabMap: inside: After a change, connect your iPhone again.
+ok     stable: the tab tabMap
+ok     stable, tabCarPlay: inside: Back
+ok     stable, tabCarPlay: inside: Settings
+ok     stable, tabCarPlay: inside: Save settings
+ok     stable, tabCarPlay: inside: Map
+ok     stable, tabCarPlay: inside: CarPlay
+ok     stable, tabCarPlay: inside: Sound
+ok     stable, tabCarPlay: inside: Look
+ok     stable, tabCarPlay: inside: Car
+ok     stable, tabCarPlay: inside: High resolution: off
+ok     stable, tabCarPlay: inside: Driver map first: off
+ok     stable, tabCarPlay: inside: Smoother CarPlay: on
+ok     stable, tabCarPlay: inside: Pinch to zoom: off
+ok     stable, tabCarPlay: inside: CarPlay on home screen: off
+ok     stable, tabCarPlay: inside: CarPlay icon bar: Auto
+ok     stable, tabCarPlay: inside: After a change, connect your iPhone again.
+ok     stable: the tab tabCarPlay
+ok     stable, tabSound: inside: Back
+ok     stable, tabSound: inside: Settings
+ok     stable, tabSound: inside: Save settings
+ok     stable, tabSound: inside: Map
+ok     stable, tabSound: inside: CarPlay
+ok     stable, tabSound: inside: Sound
+ok     stable, tabSound: inside: Look
+ok     stable, tabSound: inside: Car
+ok     stable, tabSound: inside: Sound profile
+ok     stable, tabSound: inside: Flat
+ok     stable, tabSound: inside: Studio
+ok     stable, tabSound: inside: Signature
+ok     stable, tabSound: inside: Stage
+ok     stable, tabSound: inside: Concert
+ok     stable, tabSound: inside: Deep bass
+ok     stable, tabSound: inside: Bass
+ok     stable, tabSound: inside: Warm
+ok     stable, tabSound: inside: Bright
+ok     stable, tabSound: inside: Voice
+ok     stable, tabSound: inside: Night
+ok     stable, tabSound: inside: My EQ
+ok     stable, tabSound: inside: As your iPhone sends it
+ok     stable, tabSound: inside: Loudness
+ok     stable, tabSound: inside: Normal
+ok     stable, tabSound: inside: Loud
+ok     stable, tabSound: inside: Louder
+ok     stable, tabSound: inside: Width
+ok     stable, tabSound: inside: Off
+ok     stable, tabSound: inside: Wide
+ok     stable, tabSound: inside: Extra wide
+ok     stable, tabSound: inside: Even volume: off
+ok     stable, tabSound: inside: Off. CarPlay's music plays exactly as your iPhone sends it.
+ok     stable: the tab tabSound
+ok     stable, tabLook: inside: Back
+ok     stable, tabLook: inside: Settings
+ok     stable, tabLook: inside: Save settings
+ok     stable, tabLook: inside: Map
+ok     stable, tabLook: inside: CarPlay
+ok     stable, tabLook: inside: Sound
+ok     stable, tabLook: inside: Look
+ok     stable, tabLook: inside: Car
+ok     stable, tabLook: inside: Map and CarPlay: Auto
+ok     stable, tabLook: inside: This menu: Dark
+ok     stable, tabLook: inside: Theme: Aurora
+ok     stable, tabLook: inside: Driver display
+ok     stable: the tab tabLook
+ok     stable, tabCar: inside: Back
+ok     stable, tabCar: inside: Settings
+ok     stable, tabCar: inside: Save settings
+ok     stable, tabCar: inside: Map
+ok     stable, tabCar: inside: CarPlay
+ok     stable, tabCar: inside: Sound
+ok     stable, tabCar: inside: Look
+ok     stable, tabCar: inside: Car
+ok     stable, tabCar: inside: Open with the car: off
+ok     stable, tabCar: inside: Reconnect iPhone
+ok     stable, tabCar: inside: Show report
+ok     stable, tabCar: inside: Save logs to USB
+ok     stable, tabCar: inside: Clear old logs
+ok     stable, tabCar: inside: They take 0.0 MB in your car.
+ok     stable, tabCar: inside: The logs contain times and technical data, no pictures and no places.
+ok     stable, tabCar: inside: Wireless check
+ok     stable, tabCar: inside: Can your iPhone reach the head unit without a cable? Only while parked.
+ok     stable: the tab tabCar
+ok     stable: it says that direct drawing rests
+ok     report: a tap
+ok     report: inside: Back
+ok     report: inside: Test 60 pictures a second
+ok     report: inside: Nordlys 0.12.0 | High 1, middle 1, apart 0 | CarPlay size 2, best 31
+900 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+899 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+898 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+897 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+896 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+895 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+894 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+893 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+892 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+891 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+890 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+889 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+888 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+887 [map] the iPhone is to send 880 x 1008, 30 a second, and to draw in 112,304 640x384 of it; and more words that a line may have, up to its end
+ok     report: it lies over the settings
+ok     report: and back
+ok     no warnings from the page
