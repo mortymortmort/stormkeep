@@ -130,6 +130,8 @@ void car_tick(u32 now);
 void songs_forget(void);                               /* song.c: all that was learned about songs, also the file */
 void call_look(u32 now, u32 from, u32 to);             /* song.c: the calls that DiPO.exe knows of */
 u32 carplay_manager(void);                             /* where it has what leads to the song, see song.c; 0: not known on this unit */
+int second_report(char *to, int room);                 /* second.c: the same about the chips: whether they draw the map, and if not, why */
+int song_report(char *to, int room);                   /* a line for the report: why there is a player on the display, or none */
 void song_look(u32 now, int phone);                    /* song.c: on that thread, often */
 void carplay_resize(void);                             /* the full size, for the next iPhone that connects; carplay_start does it too */
 void carplay_show(int on);                             /* SHOW_: it is shown whenever the app is in full view, until SHOW_NOT or until it fails */

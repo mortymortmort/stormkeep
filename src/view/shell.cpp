@@ -112,6 +112,8 @@ public:
     int n = fmt(t, sizeof t, "Nordlys %s | WITH CARPLAY ON THE SCREEN: best %d, last %d, extra %d, bytes %d (2 is good), %d ms | High %d, middle %d, apart %d | CarPlay size %d, best %d | map: asked %d, told %d, now %d, best %d, ours %d (%d), extra on %d, test %d, solid %d ms (%d), chips %d, state %d | keep %d, again %d\n", APP_VERSION, chips_best, chips_last, chips_made, chips_solid, chips_ms, carplay_high, fine_middle, fine_apart,
       carplay_size, carplay_best, map_rate, map_told, map_now, map_best, map_made, second_own(), dim_quick, second_tested(), dim_solid_ms(), dim_passes(), map_chips, resize_state, map_keeps, carplay_again);
     if (box_last[0]) n += fmt(t + n, (int)sizeof t - n, "LAST RUN ENDED BADLY: %s\n", box_last);
+    n += second_report(t + n, (int)sizeof t - n);
+    n += song_report(t + n, (int)sizeof t - n);
     n += log_report(t + n, (int)sizeof t - n);
     int i = 0;
     for (; i < n; i++) w[i] = (unsigned char)t[i];

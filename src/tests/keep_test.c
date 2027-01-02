@@ -56,6 +56,7 @@ void carplay_resize(void) { carplay_size = 2; }
 int same30(const outside *o, u32 lib, u32 at) { (void)o; (void)lib; (void)at; return 1; }
 static int player_is, line_top, design_is; int look_is(int what) { return what == LOOK_LARGE ? large : what == LOOK_SMOOTH ? smooth : what == LOOK_NIGHT ? night_is : what == LOOK_PLAYER ? player_is : what == LOOK_TOP ? line_top : what == LOOK_DESIGN ? design_is : 0; }
 int second_may(void) { return smooth && !chips_refused; }
+static int chips_gone; int second_gone(void) { return chips_gone; }
 int second_state(void) { return 0; }
 static int no_map_said, rejoined;
 void carplay_rejoin(void) { rejoined++; }
@@ -173,6 +174,7 @@ int main(void)
   check("with High resolution the map is as large as CarPlay's picture, and 30 are asked for, not 60", hw->map_width == HIGH_W && hw->map_height == HIGH_H && map_told == RATE_CHIPS && map_wide());
   check("the iPhone draws in the middle of it, on whole blocks", hw->map_area[2] == MAP_W && hw->map_area[3] == MAP_H && !(hw->map_area[0] % 16) && !(hw->map_area[1] % 16) && hw->map_area[0] + MAP_W <= HIGH_W && hw->map_area[1] + MAP_H <= HIGH_H);
   carplay_high = HIGH_FAILED; run(20000); check("the finer picture is given up: the map begins anew in the usual size", phase == ON && hw->map_width == FULL_W && hw->map_height == FULL_H && map_told == RATE_FULL);
+  { int had = map_rate; map_rate = RATE_FULL; rate_look slow = { .came = 160, .shown = 62, .passed = 100, .late = 0, .ms = RATE_LOOK_MS }; chips_gone = 1; for (int i = 0; i < 40; i++) map_load(&slow); check("the chips were turned down, and the processor is slow with the large picture: the chosen 60 stays", map_rate == RATE_FULL); chips_gone = 0; map_rate = had; }
   carplay_high = HIGH_OFF; run(400); plug(); run(2000); check("(the map is on in the usual size)", phase == ON && placed);
   carplay_high = HIGH_ON; check("High resolution is turned on while the map is on: the iPhone is not made to connect again before the map is ready for it", !resize_placed()); int early = 0; for (int i = 0; i < 100 && !resize_placed(); i++) { run(40); early |= resize_placed() && hw->map_width != HIGH_W; }
   check("and then both are of one size", !early && resize_placed() && phase == ON && hw->map_width == HIGH_W && hw->map_height == HIGH_H && map_told == RATE_CHIPS); int same = begins; run(20000); check("once, and not again and again", begins <= same + 1 && hw->map_width == HIGH_W);
