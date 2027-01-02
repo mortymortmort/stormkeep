@@ -210,7 +210,7 @@ static int fast_of(int cm_s, int miles) { return miles ? (cm_s * 2237 + 50000) /
 static void trip_text(char *to, int room, u32 now, int miles)
 {
   to[0] = 0;
-  if (!trip.begun) return;
+  if (!trip.begun) { if (moves.speaks) fmt(to, room, "Trip starts when you drive"); return; }
   u32 s = (now - trip.begun) / 1000, m = trip.cm / 100, tenths = miles ? trip.cm / 16093 : trip.cm / 10000;
   int mean = s && m < 1900000 ? (int)(miles ? m * 2237 / 1000 / s : m * 36 / 10 / s) : 0;
   fmt(to, room, "Trip %u:%02u    %u.%u %s    %d %s", s / 3600, s / 60 % 60, tenths / 10, tenths % 10, miles ? "mi" : "km", mean, miles ? "mph" : "km/h");
@@ -258,6 +258,15 @@ static void warn_text(char *to, int room, const values *v, int door, u32 s, int 
   if (door >= 0 && s - door_from >= DOOR_SURE && s - door_from < DOOR_SURE + TELLS_S) fmt(to, room, "!%s", DOOR[door]);
   else if (tire_told && s - tire_told < TELLS_S) { int p = v->tire[low], b = (p + 2) / 4; if (miles) fmt(to, room, "!Tire low: %s %d psi", TIRE[low], psi(p)); else fmt(to, room, "!Tire low: %s %d.%d bar", TIRE[low], b / 10, b % 10); }
   else if (fuel_step && fuel_from && s - fuel_from < TELLS_S) fmt(to, room, "!Low fuel: %d %s left", way, miles ? "mi" : "km");
+}
+int car_report(char *to, int room)                     /* for the page's report: what is wanted, and what this car says. Not where it is */
+{
+  static const char *const NAME[] = { [SAY_RANGE] = "range", [SAY_TRIP] = "trip", [SAY_ROAD] = "road", [SAY_FORCE] = "g-force", [SAY_TIRES] = "tires" };
+  static const u8 WANTS[] = { [SAY_RANGE] = LOOK_TRIP, [SAY_TRIP] = LOOK_TRIPS, [SAY_ROAD] = LOOK_ROAD, [SAY_FORCE] = LOOK_FORCE, [SAY_TIRES] = LOOK_TIRES };
+  int n = fmt(to, room, "CAR: %s; GPS %s, %u words, %s; with music %d;", state > 0 ? "it answers" : state < 0 ? "IT DOES NOT ANSWER" : "not asked", gps.found < 0 ? "NOT THERE" : gps.on ? "on" : "off", fix.count, moves.speaks ? "a good signal" : "no signal yet", look_is(LOOK_MIX));
+  for (u32 i = 0; i < sizeof WANTS; i++) n += fmt(to + n, room - n, " %s %s%s", NAME[i], !look_is(WANTS[i]) ? "off" : car_lines[i][0] ? "ok" : "ON, NO VALUE", i + 1 < sizeof WANTS ? "," : "");
+  if (state > 0) { values v; memset(&v, 0, sizeof v); get(self, &v); n += fmt(to + n, room - n, " | units %d %d, average %d, to empty %d, tires %u %u %u %u", v.fuel_unit, v.way_unit, v.fuel, v.way, v.tire[0], v.tire[1], v.tire[2], v.tire[3]); }
+  return n + fmt(to + n, room - n, "\n");
 }
 void car_end(void) { gps_ends(); }                     /* the app is closing: the unit is not to call us any more */
 void car_tick(u32 now)                                 /* the page's thread, often */

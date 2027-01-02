@@ -114,6 +114,7 @@ public:
     if (box_last[0]) n += fmt(t + n, (int)sizeof t - n, "LAST RUN ENDED BADLY: %s\n", box_last);
     n += second_report(t + n, (int)sizeof t - n);
     n += song_report(t + n, (int)sizeof t - n);
+    n += car_report(t + n, (int)sizeof t - n);
     n += log_report(t + n, (int)sizeof t - n);
     int i = 0;
     for (; i < n; i++) w[i] = (unsigned char)t[i];
@@ -197,6 +198,7 @@ public:
     else if (what == 55) set("saved", choices_save() ? 1 : -1);
     else if (what >= 37 && what <= 39) { sound_choose(LOOK_TONE + what - 37, v); choices_save(); }
     else if (what >= 68 && what <= 73) { sound_choose(LOOK_EQ + what - 68, v); choices_save(); }
+    else if (what == 74) { look_choose(LOOK_COVER, v); choices_save(); }
     else if (what == 36) { look_choose(LOOK_PLACE, v); choices_save(); }
     else if (what == 33) { look_choose(LOOK_PLAYER, v); choices_save(); }
     else if (what == 42 || what == 43) { look_choose(what == 42 ? LOOK_CALLS : LOOK_POPS, v); choices_save(); }
@@ -217,7 +219,7 @@ public:
   /* what choices.c has read: the page's keys begin with it */
   void kept_choices()
   {
-    static const struct { const char *name; int what; } ONES[] = { { "view", LOOK_VIEW }, { "arrival", LOOK_ARRIVAL }, { "compass", LOOK_COMPASS }, { "largeMap", LOOK_LARGE }, { "dock", LOOK_DOCK }, { "night", LOOK_NIGHT }, { "menu", LOOK_MENU }, { "accent", LOOK_ACCENT }, { "player", LOOK_PLAYER }, { "cardAt", LOOK_PLACE }, { "tone", LOOK_TONE }, { "wide", LOOK_WIDE }, { "even", LOOK_EVEN }, { "calls", LOOK_CALLS }, { "pops", LOOK_POPS }, { "bar", LOOK_BAR }, { "upNext", LOOK_NEXT }, { "gauge", LOOK_RATE }, { "breaks", LOOK_BREAK }, { "lineStyle", LOOK_LINE }, { "brief", LOOK_BRIEF }, { "mirror", LOOK_MIRROR }, { "mapFirst", LOOK_FIRST }, { "trip", LOOK_TRIP }, { "trips", LOOK_TRIPS }, { "road", LOOK_ROAD }, { "force", LOOK_FORCE }, { "tires", LOOK_TIRES }, { "warns", LOOK_WARN }, { "fastAt", LOOK_FAST }, { "mix", LOOK_MIX }, { "lineTop", LOOK_TOP }, { "lineDims", LOOK_DIMS }, { "songColor", LOOK_SONGS }, { "hello", LOOK_HELLO }, { "design", LOOK_DESIGN }, { "eq0", LOOK_EQ }, { "eq1", LOOK_EQ + 1 }, { "eq2", LOOK_EQ + 2 }, { "eq3", LOOK_EQ + 3 }, { "eq4", LOOK_EQ + 4 }, { "loud", LOOK_LOUD } };
+    static const struct { const char *name; int what; } ONES[] = { { "view", LOOK_VIEW }, { "arrival", LOOK_ARRIVAL }, { "compass", LOOK_COMPASS }, { "largeMap", LOOK_LARGE }, { "dock", LOOK_DOCK }, { "night", LOOK_NIGHT }, { "menu", LOOK_MENU }, { "accent", LOOK_ACCENT }, { "player", LOOK_PLAYER }, { "cardAt", LOOK_PLACE }, { "tone", LOOK_TONE }, { "wide", LOOK_WIDE }, { "even", LOOK_EVEN }, { "calls", LOOK_CALLS }, { "pops", LOOK_POPS }, { "bar", LOOK_BAR }, { "upNext", LOOK_NEXT }, { "gauge", LOOK_RATE }, { "breaks", LOOK_BREAK }, { "lineStyle", LOOK_LINE }, { "brief", LOOK_BRIEF }, { "mirror", LOOK_MIRROR }, { "mapFirst", LOOK_FIRST }, { "trip", LOOK_TRIP }, { "trips", LOOK_TRIPS }, { "road", LOOK_ROAD }, { "force", LOOK_FORCE }, { "tires", LOOK_TIRES }, { "warns", LOOK_WARN }, { "fastAt", LOOK_FAST }, { "mix", LOOK_MIX }, { "lineTop", LOOK_TOP }, { "lineDims", LOOK_DIMS }, { "songColor", LOOK_SONGS }, { "hello", LOOK_HELLO }, { "design", LOOK_DESIGN }, { "eq0", LOOK_EQ }, { "eq1", LOOK_EQ + 1 }, { "eq2", LOOK_EQ + 2 }, { "eq3", LOOK_EQ + 3 }, { "eq4", LOOK_EQ + 4 }, { "loud", LOOK_LOUD }, { "covers", LOOK_COVER } };
     for (unsigned i = 0; i < sizeof ONES / sizeof *ONES; i++) set(ONES[i].name, look_is(ONES[i].what));
   }
 

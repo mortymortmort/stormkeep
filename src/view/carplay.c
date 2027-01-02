@@ -479,6 +479,7 @@ int carplay_read(u32 at, void *to, u32 n) { return peek(at, to, n); }      /* on
 u32 carplay_manager(void) { return unit && unit->rejoin ? unit->rejoin->info : 0; }      /* what has the song, and what the iPhone's calls are looked up by */
 static struct { u32 pictures, bytes, keys, most, freed; } count;      /* of the stream's pictures, since its beginning */
 static void look_for_call(int phone);
+volatile int carplay_sound;                            /* who has the sound, as the phone says: 1 it, 2 the car, 0 not known */
 static int look(void)                                  /* 0: DiPO.exe is not there any more */
 {
   static u32 told[4] = { 99, 99, 99, 99 };
@@ -502,6 +503,7 @@ static int look(void)                                  /* 0: DiPO.exe is not the
   if (has_now != has) { has = has_now; if (has) LOG("[car] the phone says that %s has the screen", has == 1 ? "it" : has == 2 ? "the car" : "somebody else"); }
   static u32 sounds;                                   /* the same about the sound. A driver said that voice control stops his music (29 December 2026): nothing here touches the sound, but the log can show who had it, and when */
   u32 sounds_now = unit->rejoin && phone ? word(unit->rejoin->sound) : 0;
+  carplay_sound = (int)sounds_now;
   if (sounds_now != sounds) { sounds = sounds_now; if (sounds) LOG("[car] the phone says that %s has the sound", sounds == 1 ? "it" : sounds == 2 ? "the car" : "somebody else"); }
   static int refused;                                  /* then the page says that it is out of reach */
   int size = refused ? 0 : sizes();
@@ -1723,6 +1725,7 @@ static DWORD worker(void *unused)
       }
     }
     if (!ready) continue;
+    if (carplay_link == LINK_PHONE) song_glance(now);
     if (direct_asked) direct_choose();
     resize_glance(count.pictures, count.keys);
     if (high_asked) high_choose();
