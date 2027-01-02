@@ -13,6 +13,7 @@ typedef struct { const letter *letters; const u8 *ink; int n, high; } face_of;
 static face_of faces[FACES]; static const face_of *face = faces;      /* what is written with now. Only on the thread that draws */
 static int lines_at = 26;                              /* and the row that it stands on */
 static void with(int which, int row) { face = &faces[faces[which].letters ? which : BIG]; lines_at = row; }
+int player_faces(void) { int n = 0; for (int i = 0; i < FACES; i++) n += faces[i].letters != 0; return n; }
 int player_letters(const void *file, u32 bytes) { return player_letters_of(BIG, file, bytes); }
 int player_letters_of(int which, const void *file, u32 bytes)
 {

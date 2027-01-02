@@ -544,7 +544,7 @@ Item {
                         objectName: "designs"; visible: lineParts.at === 0
                         width: parent.width; height: 60; size: 24
                         words: ["Line", "Pill", "Card"]; names: ["design0", "design1", "design2"]; at: plane.design
-                        onChosen: { plane.design = which; plane.command(67, which) }
+                        onChosen: { plane.design = which; plane.command(67, which); if (!plane.player) plane.sing() }      // who chooses how it looks wants to see it
                     }
                     Item { width: 1; height: 10; visible: lineParts.at === 0 }
                     Choice {
@@ -554,7 +554,7 @@ Item {
                         onChosen: { plane.lineStyle = which; plane.command(49, which) }
                     }
                     Item { width: 1; height: 6 }
-                    Option { objectName: "songLine"; visible: lineParts.at === 0; width: parent.width; height: 74; title: "Song line"; on: plane.player; onTapped: plane.sing() }
+                    Option { objectName: "songLine"; visible: lineParts.at === 0; width: parent.width; height: 74; title: "Song line"; sub: "It needs the driver map, and CarPlay"; on: plane.player; onTapped: plane.sing() }
                     Option { objectName: "brief"; visible: lineParts.at === 0; width: parent.width; height: 78; title: "Only when it changes"; sub: "The song goes after 10 seconds"; on: plane.brief; enabled: plane.player; onTapped: { plane.brief = !plane.brief; plane.command(50, plane.brief ? 1 : 0) } }
                     Option { objectName: "bar"; visible: lineParts.at === 0; width: parent.width; height: 78; title: "Progress bar"; sub: "For songs you have played before"; on: plane.bar; enabled: plane.player; onTapped: { plane.bar = !plane.bar; plane.command(45, plane.bar ? 1 : 0) } }
                     Option { objectName: "upNext"; visible: lineParts.at === 0; width: parent.width; height: 78; title: "Up next"; sub: "In the last 10 seconds"; on: plane.upNext; enabled: plane.player; onTapped: { plane.upNext = !plane.upNext; plane.command(46, plane.upNext ? 1 : 0) } }

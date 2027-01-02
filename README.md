@@ -46,7 +46,14 @@ Only one of these apps can run at a time: Nordlys, Stormbreaker, Mjolnir or Nemo
 
 ## What was changed
 
-**0.22.1, the beta** (on the branches `beta` and `more-fps`. No car has run it)
+**0.22.2, the beta** (on the branches `beta` and `more-fps`. No car has run it)
+- **Line, Pill or Card turns the song line on**, if it was off. Until now a design could be chosen and nothing was seen of it (2 January 2027).
+- **Smoothest stays chosen.** If the video chips turned the map down, the processor drew the large picture that was meant for them, at 12 to 19 a second, and the app took the choice from 60 back to 30 for good. In the car where this was seen (2 January 2027) the map came in 720 x 432, so Directions and text was on Small. Whether the chips do not take that size is not known yet. With Normal the chance is best.
+- **Test 60** ends at once if the chips are off, and says what to do, instead of "it did not work" after 90 seconds.
+- **Show report** has a line "CHIPS" now: whether they draw the map, and if not, why. It is kept over a restart.
+- **Show report** has a line "PLAYER": whether the song line is on, which design is in use, whether the iPhone plays and the car has a song, and whether the player is drawn. It does not say what is played.
+
+**0.22.1**
 - **The sound is as loud as the original now.** A driver heard that his music was better with a tone, but not as loud (2 January 2027). Until now all of the music was turned down to make room for what a tone raises: by 1 to 4 dB, and by 7 dB with Even volume. Each profile is matched to the music as it came, by the measure that broadcasters use (ITU-R BS.1770). Songs that are mastered as loud as can be may still come out 1 to 3 dB softer with much bass, as the limiter keeps them clean.
 - **Loudness:** Normal, Loud (3 dB more) and Louder (5 dB more). It works with every profile, also with Flat.
 - Bass and Deep bass raise a little less than before, so that the limiter has less to do.

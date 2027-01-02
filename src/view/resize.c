@@ -1033,6 +1033,8 @@ void map_load(const rate_look *l)                      /* on gauge.c's thread */
     carplay_mark(rate_now == RATE_MOST ? APART_20 : APART_15, 1);
     return;
   }
+  if (quick_may && !l->chips && second_gone()) return;      /* the iPhone sends the large picture for the chips, and they do not draw: then the processor is slow until the next connection, whatever the speed is. That says nothing
+                                                        * about the owner's choice. Until 0.22.1 it went down from 60 to 30 for good (seen in a car, 2 January 2027) */
   if (rate_now == RATE_USUAL || map_rate != rate_now || !rate_too_many(&strikes, rate_now, l)) return;
   if (rate_now == RATE_FULL && l->chips && !quick_off) {      /* the iPhone sends no more with 60 than with 30. So only what is made here stops, and only for a while: until 0.14.0 the choice itself was changed, for good */
     quick_off = (GetTickCount() - 1) | 1; dim_quick = 0;

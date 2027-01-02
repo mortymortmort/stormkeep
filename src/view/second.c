@@ -44,6 +44,33 @@ static struct {
 static struct { u32 drawn, ms, most, not_now, replaced, given, made, look, looks; } sum;
 
 static int is_there(const wchar_t *name) { wchar_t path[300]; wsprintfW(path, L"%s%s", g_data, name); return GetFileAttributesW(path) != INVALID_FILE_ATTRIBUTES; }
+/* Why the chips do not draw, for the page's report. On the disk, too, as that may have been found in an earlier start. Until 0.22.1 it was in the log only, and a driver's photo of the report did not show it (2 January 2027) */
+#define WHY L"two-why.txt"
+static char why_is[120], looked_like[120];
+static void keep_why(const char *why)
+{
+  wchar_t path[300]; DWORD put;
+  fmt(why_is, sizeof why_is, "%s: %s, %u x %u%s", APP_VERSION, why, cut[2], cut[3], fine ? ", High" : "");
+  wsprintfW(path, L"%s%s", g_data, WHY);
+  HANDLE h = CreateFileW(path, GENERIC_WRITE, 0, 0, CREATE_ALWAYS, FILE_ATTRIBUTE_NORMAL, 0);
+  if (h == INVALID_HANDLE_VALUE) return;
+  WriteFile(h, why_is, (DWORD)strlen(why_is), &put, 0); CloseHandle(h);
+}
+static void read_why(void)
+{
+  wchar_t path[300]; DWORD got = 0;
+  wsprintfW(path, L"%s%s", g_data, WHY);
+  HANDLE h = CreateFileW(path, GENERIC_READ, FILE_SHARE_READ, 0, OPEN_EXISTING, 0, 0);
+  if (h == INVALID_HANDLE_VALUE) return;
+  if (!ReadFile(h, why_is, sizeof why_is - 1, &got, 0)) got = 0;
+  why_is[got] = 0; CloseHandle(h);
+}
+int second_report(char *to, int room)
+{
+  return fmt(to, room, "CHIPS: %s%s | the map %u x %u | compared: %u right, %u wrong; %u did not come | last time off: %s%s%s\n", is.state == SECOND_RUNS ? "DRAW THE MAP" : is.state == SECOND_TRIES ? "being tried" : refused ? "OFF, refused" : wanted ? "off, wanted" : "off",
+    is.proven ? ", it has gone well before" : "", cut[2], cut[3], is.right, is.wrong, is.missing, why_is[0] ? why_is : "never", looked_like[0] ? " | " : "", looked_like);
+}
+int second_gone(void) { return refused; }
 static void forget_trial(void)
 {
   if (!trial) return;
@@ -53,6 +80,7 @@ static void forget_trial(void)
 static void refuse_for(int good, const char *why)
 {
   LOGE("[second] the unit's chips do not draw the driver display: %s. The processor does it%s", why, good ? ", also after the next start of this version" : " until the app is opened anew");
+  keep_why(why);
   refused = 1; graph30_two = 0; is.state = SECOND_OFF; is.feeding = 0;
   if (good) carplay_mark(REFUSED, 1);
   forget_trial();
@@ -70,6 +98,7 @@ static void look(void)                                 /* once: what earlier sta
   if (looked && (is_fine == fine || wanted)) return;
   if (looked && is_fine != fine) refused = 0;
   blamed = looked && graph30_second_never() != 0;
+  if (!looked) read_why();
   looked = 1; fine = is_fine;
   if (is_there(REFUSED)) { refused = 1; LOG("[second] this version has found that the unit's chips do not draw the driver display"); }
   else if (is_there(TRIED_AGAIN)) { trial = 1; refuse("two starts have ended while it was new"); }
@@ -170,11 +199,12 @@ const char *second_test_note(u32 now)
 {
   static char t[64];
   int says = second_tested();
+  if (says == TEST_WAITS && refused) { test_over = now; test_says = says = TEST_NO_CHIPS; }      /* there is nothing to wait for */
   if (says == TEST_WAITS) return "Test 60: getting ready";
   if (says == TEST_RUNS) return "Test 60: running";
   if (!says || now - test_over > TEST_TELLS_MS) return 0;
   if (says > 0) fmt(t, sizeof t, "Test: your display shows %d a second", says);
-  else fmt(t, sizeof t, "%s", says == TEST_NOT_QUICK ? "Test: choose Smoothest first" : "Test: it did not work");
+  else fmt(t, sizeof t, "%s", says == TEST_NOT_QUICK ? "Test: choose Smoothest first" : says == TEST_NO_CHIPS && second_no_size ? "Test: replug your iPhone first" : says == TEST_NO_CHIPS ? "Test: no. See Show report" : "Test: it did not work");
   return t;
 }
 static void test_ends(int says)
@@ -341,6 +371,7 @@ static void judge(const dim_check *c)
   if (wrong || !dull || !(is.dull++ % DULL_SAID))
     LOG("[second] a picture by the chips beside ours: %s; of %d squares %d differ; %d are lively, %d of them differ; %d are coloured, %d of them differ; brighter by %d, %d, %d in blue, green, red; %d dots can be seen through, %d were not drawn; %u ms, bytes %x", wrong ? "WRONG" : dull ? "too little in it" : "right",
         c->squares, c->wrong, c->lively, c->lively_wrong, c->coloured, c->coloured_wrong, c->off[0], c->off[1], c->off[2], c->clear, c->untouched, sum.most, ORDERS[is.order]);
+  fmt(looked_like, sizeof looked_like, "last look: %s, %d/%d/%d of %d/%d/%d, %d %d %d, clear %d, missing %d, bytes %x", wrong ? "WRONG" : dull ? "dull" : "right", c->wrong, c->lively_wrong, c->coloured_wrong, c->squares, c->lively, c->coloured, c->off[0], c->off[1], c->off[2], c->clear, c->untouched, ORDERS[is.order]);
   if (wrong) {
     is.right = 0;
     if (++is.wrong < WRONG_MOST) return;

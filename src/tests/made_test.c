@@ -28,6 +28,16 @@ static int marks_there;
 #include <stdarg.h>
 volatile int map_rate = 60; int fmt(char *to, int room, const char *f, ...) { va_list a; va_start(a, f); int n = vsnprintf(to, (size_t)room, f, a); va_end(a); return n; }
 volatile int player_y = 346, player_design;
+#ifndef GENERIC_READ
+#define GENERIC_READ 1
+#define FILE_SHARE_READ 1
+#define OPEN_EXISTING 3
+#endif
+static char note_file[200]; static unsigned note_bytes; static int note_there;      /* the one file that second.c has: why the chips were turned down */
+HANDLE fake_create(const wchar_t *name, DWORD a, DWORD b, void *c, DWORD how, DWORD e, HANDLE f) { (void)name; (void)a; (void)b; (void)c; (void)e; (void)f; if (how == OPEN_EXISTING) return note_there ? (HANDLE)1 : INVALID_HANDLE_VALUE; note_there = 1; note_bytes = 0; return (HANDLE)1; }
+BOOL fake_write(HANDLE h, const void *p, DWORD n, DWORD *put, void *o) { (void)h; (void)o; memcpy(note_file, p, n); *put = note_bytes = n; return 1; }
+BOOL fake_close(HANDLE h) { (void)h; return 1; }
+static int ReadFile(HANDLE h, void *to, DWORD n, DWORD *got, void *x) { (void)h; (void)x; *got = note_bytes < n ? note_bytes : n; memcpy(to, note_file, *got); return 1; }
 #include "../view/second.c"
 
 static int checks, fails;
@@ -169,6 +179,13 @@ int main(void)
     printf("      the display's own test, parked: %d a second\n", second_tested()); check("test: 55 and more a second in a parked car, and the map is back in its place", second_tested() >= 55 && between_none(own.at)); (void)at0; (void)from;
     unsigned drawn = sum.drawn; for (stop = now_ms + 2000; now_ms < stop;) { second_test_tick(); if (second_new() || second_moved()) second_draw(&came); else now_ms++; } check("test: then it is quiet", sum.drawn == drawn);
     check("test: its result is on the driver display", second_test_note(now_ms) != 0); now_ms += 31000; check("test: and goes", !second_test_note(now_ms)); map_rate = 30; second_test(); check("test: at 30 it says so at once", second_tested() == TEST_NOT_QUICK); map_rate = 60; dim_quick = 0; second_test(); second_test_tick(); second_test_tick(); check("test: without Smoothest it says so", second_tested() == TEST_NOT_QUICK); dim_quick = 1; is.state = SECOND_OFF; second_test(); second_test_tick(); now_ms += 91000; check("test: and without the chips, after a while", second_tested() == TEST_NO_CHIPS); }
+  { /* the chips were turned down: the report says why, and the test does not wait for them (a driver's photo, 2 January 2027) */
+    char t[400]; u32 part[4] = { 8, 216, 720, 432 }; memset(&is, 0, sizeof is); refused = 0; second_no_size = 0; test_says = 0; map_rate = 60; dim_quick = 1; second_begin(part); second_opens(); is.state = SECOND_TRIES; second_test(); check("test: while they are tried it waits", second_test_note(now_ms) && second_tested() == TEST_WAITS);
+    second_report(t, sizeof t); check("report: they are being tried", strstr(t, "being tried") && strstr(t, "720 x 432"));
+    refuse("their pictures are not like ours"); const char *note = second_test_note(now_ms); check("test: they are turned down: it ends at once, and says what to do", second_tested() == TEST_NO_CHIPS && note && strstr(note, "replug"));
+    second_report(t, sizeof t); printf("      %s", t); check("report: and why", strstr(t, "OFF, refused") && strstr(t, "their pictures are not like ours, 720 x 432") && second_gone());
+    why_is[0] = 0; looked = 0; looked_like[0] = 0; look(); second_report(t, sizeof t); check("report: also after a restart", strstr(t, "their pictures are not like ours, 720 x 432"));
+    second_no_size = 0; refused = 0; u32 usual[4] = { 48, 240, BET_W, BET_H }; second_begin(usual); refuse("the scaler does not take our orders"); now_ms += 40000; second_test(); note = second_test_note(now_ms); check("test: with the usual size it leads to the report", note && strstr(note, "report")); refused = 0; test_says = 0; why_is[0] = looked_like[0] = 0; }
   { /* the mirror: CarPlay's own picture between the gauges, 60 a second, while the iPhone's map goes on coming behind it */
     u32 came; tilted = 0; dim_quick = 1; memset(&own, 0, sizeof own); memset(&is, 0, sizeof is); is.proven = 1; memset(film_no, 0, sizeof film_no); newest = 0; u32 part[4] = { 48, 240, BET_W, BET_H }; second_begin(part); is.state = SECOND_RUNS; first_place = FILMS - 2; first_n = 0; mirror_on = 2;
     static u32 car[2][8]; unsigned number = 0, next = now_ms, next_car = now_ms, begun = flips, drew = 0, wrong = 0; int stalled = 0; unsigned t0 = now_ms;

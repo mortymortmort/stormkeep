@@ -269,6 +269,12 @@ static const char *car_note(u32 now, int phone, const char *line)      /* what t
   if (look_is(LOOK_MIX) && line[0] && now - mix_at >= MIX_EACH_MS) return kept_text(line);
   return 0;
 }
+static volatile int has_phone, has_song, iphone_plays;
+int song_report(char *to, int room)                    /* for the page's report: why there is a player on the display, or none. Not what is played */
+{
+  return fmt(to, room, "PLAYER: song line %s, design %d, in use %d, at row %d, only at a change %d, letters %d of 3 | iPhone %s, it %s, the car %s a song | %s\n", look_is(LOOK_PLAYER) ? "on" : "OFF", look_is(LOOK_DESIGN), player_design, player_y, look_is(LOOK_BRIEF),
+    player_faces(), has_phone ? "here" : "not here", iphone_plays ? "plays" : "does not play", has_song ? "has" : "has not", player_strip() ? "DRAWN" : "not drawn");
+}
 void song_look(u32 now, int phone)                     /* on the thread of carplay.c, which alone reads in DiPO.exe's memory */
 {
   static u32 looked;
@@ -293,9 +299,11 @@ void song_look(u32 now, int phone)                     /* on the thread of carpl
   static song before; static u32 gone_at, silent_since, stands_since; static int has_before, silent, stands;      /* stands: one stands in for the song that the car has not */
   if (!phone && kept) { before = last; gone_at = now; has_before = 1; }
   if (!phone && has_before && now - gone_at >= BACK_MS) has_before = 0;
+  has_phone = phone != 0; if (!phone) has_song = iphone_plays = 0;
   if (!look_is(LOOK_PLAYER) || !phone) { player_song(0, now); was = kept = silent = stands = 0; return; }
   player_pops(look_is(LOOK_POPS));
   int is = read_song(&s, &plays);
+  has_song = is; iphone_plays = plays;
   if (is && !settled(&s, kept ? &last : 0, now)) { if (!kept) return; s = last; s.plays = plays; held = 0; }      /* what was there stays until then */
   else if (is) { last = s; kept = 1; held = 0; }
   else if (kept) {
