@@ -8,6 +8,7 @@
 #include "player.h"
 #include "known.h"
 #include "second.h"
+#include "cover.h"
 
 enum { STORE = 0, WHICH = 0xC, PLAYS = 0x20, FROM_PHONE = 0x2F, ENTRIES = 44, EACH = 48, ENTRIES_MOST = 5 };      /* FROM_PHONE: a byte, the car's sound is CarPlay's */
 enum { KIND = 4, TITLE = 8, ARTIST = 16, TEXT_AT = 4, IS_MUSIC = 1 };
@@ -55,6 +56,29 @@ static int name_at(u32 at, u16 *to)
   return n;
 }
 /* What the iPhone does: 0 stopped, 1 plays, 2 paused, 3 and 4 it is wound. READ at 2E094 (requestStartAudioSource), where 1, 3 and 4 are one case */
+/* A driver skipped songs, and the line went on with the one before (2 January 2027). When a cover does not come over, and it does not if its song is skipped, DiPO.exe empties the place of the song that is the current one by then, 2C074, without
+ * looking whose cover it was: so the name of the new one is there for some ms, and song_look() may never see it. So on each round of carplay.c it is looked whether another place counts, which is one short read, and only then
+ * names are read, until the same is there twice. A name is never kept from before once another place counts */
+enum { GLANCE_MS = 15, CATCH_MS = 5000, UNKNOWN_MS = 1500 };
+static u32 manager_now, which_now;
+static struct { song is, seen; u32 of; int has; } caught;
+void song_glance(u32 now)                              /* on the thread of carplay.c, as often as it comes round */
+{
+  static u32 at, changed;
+  u32 m[4], entry[6];
+  if (now - at < GLANCE_MS || sure < SURE || !manager_now) return;
+  at = now;
+  if (!carplay_read(manager_now, m, sizeof m) || !m[STORE] || m[WHICH / 4] >= ENTRIES_MOST) return;
+  if (m[WHICH / 4] != caught.of) { memset(&caught, 0, sizeof caught); caught.of = m[WHICH / 4]; changed = now; }
+  if (now - changed >= CATCH_MS) return;
+  song s;
+  memset(&s, 0, sizeof s);
+  int there = carplay_read(m[STORE] + ENTRIES + EACH * caught.of, entry, sizeof entry) && entry[KIND / 4] == IS_MUSIC;
+  if (there) { name_at(entry[(TITLE + TEXT_AT) / 4], s.title); name_at(entry[(ARTIST + TEXT_AT) / 4], s.artist); }
+  if (!s.title[0]) { if (!caught.has && player_readable(caught.seen.title)) { caught.is = caught.seen; caught.has = 1; } return; }      /* it is emptied already: then what was seen once has to do */
+  if (!memcmp(&s, &caught.seen, sizeof s)) { caught.is = s; caught.has = 1; }
+  caught.seen = s;
+}
 static int goes_on(u32 state) { return state == 1 || state == 3 || state == 4; }
 static int read_song(song *s, int *plays)              /* 0: there is none now, or it cannot be read; plays: the iPhone plays something, whatever is known of it */
 {
@@ -63,7 +87,8 @@ static int read_song(song *s, int *plays)              /* 0: there is none now, 
   *plays = 0;
   if (!at || !carplay_read(at, &manager, 4) || !manager || !carplay_read(manager, m, sizeof m)) return 0;
   u32 store = m[STORE], which = m[WHICH / 4];
-  *plays = goes_on(m[PLAYS / 4]);
+  manager_now = manager; which_now = which;
+  *plays = goes_on(m[PLAYS / 4]) || (!m[PLAYS / 4] && carplay_sound == 1);      /* 0 is also what stands there from each new connection on until the iPhone tells of a change: see STAYS_MS */
   if (!store || which >= ENTRIES_MOST || (!((const u8 *)m)[FROM_PHONE] && !*plays)) return 0;
   if (!carplay_read(store + ENTRIES + EACH * which, entry, sizeof entry) || entry[KIND / 4] != IS_MUSIC) return 0;
   u32 title = entry[(TITLE + TEXT_AT) / 4], artist = entry[(ARTIST + TEXT_AT) / 4];
@@ -143,13 +168,17 @@ static int same_names(const song *a, const song *b) { return !memcmp(a->title, b
 static int settled(const song *s, const song *shown, u32 now)
 {
   static song seen; static u32 since;
-  if (shown && same_names(s, shown)) { seen = *s; since = now; return 1; }
+  if ((shown && same_names(s, shown)) || (caught.has && caught.of == which_now && same_names(s, &caught.is))) { seen = *s; since = now; return 1; }
   if (!same_names(s, &seen)) { seen = *s; since = now; return 0; }
   return s->title[0] || now - since >= NO_TITLE_MS;
 }
 /* DiPO.exe empties a song's place in the middle of it: when its picture does not come over whole (NotifyFileTransferGetSize, 2C074, and GetData, 2C450), or a state cannot be read (2AFF0). And its note that the sound is CarPlay's goes
  * with each change of the source (2DF58). In a car the line was gone after some minutes, 29 December 2026. So the last song stays while the iPhone plays, until another one is there, and a little longer if it does not */
 enum { KEPT_MS = 8000 };
+/* A driver's player was gone after some songs, and after he had connected again (2 January 2027). Whether the iPhone plays was known from one place only, and that says 0 from each new connection on (29E6C) until the iPhone tells of a
+ * change; and what is told while "InformationManager stop" holds is lost (2AF34). So who has the sound counts as well, and a song that was there stays, with the sign for a pause, until there is a reason to take it away */
+enum { PHONES = 1, CARS = 2, STAYS_MS = 600000, RADIO_MS = 30000 };      /* whose the sound is; so long it stays if nothing is known to play; and so long if the sound is the car's: that is the radio, or nothing */
+static u32 stays(void) { return carplay_sound == CARS ? RADIO_MS : STAYS_MS; }
 /* After each new connection DiPO.exe passes over the first song that it is told ("notifyTrackInfo skip", 2B2A8: a byte at 28 that initialize() sets, 29C7C), and when the last iPhone went it emptied the place (29DF4). An iPhone that is connected in the
  * middle of a song may tell it once only, and then nothing was there until the next one: the line was gone, now and then. That the iPhone plays is told in any case. So then the song from before stays, if it is not long ago, without a time, as nobody
  * knows where it is; or only the word that there is music */
@@ -212,7 +241,7 @@ static const char *way_note(u32 now, int phone)
   return said && (int)(until - now) > 0 && look_is(LOOK_BREAK) ? text : 0;
 }
 /* What the car says, car.c: one line after the other, each for a while. While music plays only for a moment, now and then */
-enum { EACH_LINE_MS = 8000, MIX_EACH_MS = 40000, MIX_MS = 7000, HELLO_AFTER_MS = 4000, HELLO_MS = 8000, HELLO_AGAIN_MS = 3600000, HOUR_LOOK_MS = 30000 };
+enum { EACH_LINE_MS = 8000, MIX_EACH_MS = 20000, MIX_MS = 7000, HELLO_AFTER_MS = 4000, HELLO_MS = 8000, HELLO_AGAIN_MS = 3600000, HOUR_LOOK_MS = 30000 };
 static int hour_now(u32 now)
 {
   static u32 at; static int is = -1;
@@ -265,21 +294,95 @@ static const char *car_note(u32 now, int phone, const char *line)      /* what t
     }
     hello = 0;
   }
+  static int mixed; int mix = look_is(LOOK_MIX) && line[0];
+  if (mix && !mixed) mix_at = now - MIX_EACH_MS;      /* just turned on, or the first word of the car: it is seen at once */
+  mixed = mix;
   if (now - mix_at >= MIX_EACH_MS + MIX_MS) mix_at = now;
   if (look_is(LOOK_MIX) && line[0] && now - mix_at >= MIX_EACH_MS) return kept_text(line);
   return 0;
 }
+/* ---- the song's cover ----
+ * READ in the same DiPO.exe: each time the iPhone names a picture, a number at COVER_NUMBER goes one further and COVER_STATE is 1 (startMediaInformation, 2E214); when all of it is there DiPO.exe writes it into a memory that it shares with
+ * the car's own pages (writeSharedMem, 26EA0), and the state is 2 (2C3D0). What holds that memory begins COVER_HOLDS behind the store, and is of another library, UICommonLib.dll, which is not at hand. So where its address is in there is
+ * found out in the car: it is the one behind which a JPEG begins. All of it is only read, and nothing of it is kept or written into the log. A song without one has its first letter, or the sign, as before */
+enum { COVER_NUMBER = 0x10, COVER_STATE = 0x18, COVER_HOLDS = 300, COVER_MOST = 0x63C00, PAGE = 4096, COVER_LATE_MS = 3000, HOLDS_WORDS = 24, INNER_WORDS = 8, BEGIN_BYTES = 128 };
+enum { NO_COVER, COVER_COMES, COVER_THERE, COVER_FAILED };      /* DiPO.exe's states */
+enum { JOB_NONE, JOB_RUNS, JOB_GOOD, JOB_BAD };
+static struct { u8 *bytes; short *room; u32 n, dots[COVER * COVER]; volatile int state; } job;
+static const char *cover_says = "nothing tried yet";
+static int begins_at(u32 at)                           /* a JPEG begins there, or a little behind it: so many bytes; -1: no. A PNG is not read, but the report says so */
+{
+  u8 t[BEGIN_BYTES];
+  if (at < 0x10000 || (at & 3) || !carplay_read(at, t, sizeof t)) return -1;
+  for (int i = 0; i + 3 < BEGIN_BYTES; i++) { if (t[i] == 0xFF && t[i + 1] == 0xD8 && t[i + 2] == 0xFF) return i; if (t[i] == 0x89 && t[i + 1] == 'P' && t[i + 2] == 'N' && t[i + 3] == 'G') cover_says = "a PNG, which cannot be read yet"; }
+  return -1;
+}
+static u32 cover_place(u32 store)                      /* 0: it is not found */
+{
+  static int outer = -1, inner = -1;                   /* as it was the last time */
+  u32 w[HOLDS_WORDS], v[INNER_WORDS];
+  int words = HOLDS_WORDS, k;
+  while (words && !carplay_read(store + COVER_HOLDS, w, 4u * (u32)words)) words -= 8;
+  for (int pass = outer >= 0 ? 0 : 1; pass < 2; pass++) for (int i = pass ? 0 : outer; i < (pass ? words : outer + 1) && i < words; i++) {
+    if ((!pass && inner >= 0) || (k = begins_at(w[i])) < 0) {
+      if (w[i] < 0x10000 || (w[i] & 3) || (!pass && inner < 0) || !carplay_read(w[i], v, sizeof v)) continue;
+      for (int j = pass ? 0 : inner; j < (pass ? INNER_WORDS : inner + 1); j++) if ((k = begins_at(v[j])) >= 0) { outer = i; inner = j; return v[j] + (u32)k; }
+    } else { outer = i; inner = -1; return w[i] + (u32)k; }
+  }
+  return 0;
+}
+static DWORD cover_thread(void *unused)
+{
+  (void)unused;
+  int is = cover_decode(job.bytes, job.n, job.room, job.dots);
+  __sync_synchronize();
+  job.state = is ? JOB_GOOD : JOB_BAD;
+  return 0;
+}
+static void cover_look(u32 now, u32 key)               /* of the song that is on show. On the thread of carplay.c */
+{
+  static u32 number = ~0u, numbered, of, since, asked_of; static int done, fresh;
+  u32 m[8];
+  if (!look_is(LOOK_COVER)) { if (of) { of = 0; player_cover(0); } cover_says = "turned off"; return; }
+  if (!manager_now || !carplay_read(manager_now, m, sizeof m)) return;
+  u32 state = m[COVER_STATE / 4];
+  if (m[COVER_NUMBER / 4] != number) { if (number != ~0u) { numbered = now; fresh = 1; } number = m[COVER_NUMBER / 4]; done = 0; }
+  if (key != of) { of = key; since = now; done = 0; fresh = fresh && now - numbered < COVER_LATE_MS; }      /* the number may go on a moment before the name */
+  if (job.state == JOB_GOOD || job.state == JOB_BAD) {
+    int good = job.state == JOB_GOOD;
+    job.state = JOB_NONE;
+    if (asked_of == key && !done && state == COVER_THERE) { done = 1; cover_says = good ? "shown" : "cannot be read"; if (good) player_cover(job.dots); return; }
+  }
+  if (done || job.state) return;
+  if (state != COVER_THERE) { cover_says = state == COVER_COMES ? "on its way" : state == COVER_FAILED ? "did not come over" : "the iPhone names none"; return; }
+  if (!fresh && now - since < COVER_LATE_MS) return;   /* that is still the one of the song before. If no other one comes it is for both: songs of one album */
+  if (!job.bytes) { job.bytes = ihu_alloc(COVER_MOST); job.room = ihu_alloc(COVER_ROOM * sizeof *job.room); }
+  if (!job.bytes || !job.room) { done = 1; cover_says = "no memory for it"; return; }
+  cover_says = "not found";
+  u32 at = cover_place(m[STORE]), n = 0;
+  if (!at) { done = 1; return; }
+  while (n < COVER_MOST) {                             /* page by page: nobody knows here how long it is */
+    u32 part = PAGE - ((at + n) & (PAGE - 1));
+    if (part > COVER_MOST - n) part = COVER_MOST - n;
+    if (!carplay_read(at + n, job.bytes + n, part)) break;
+    n += part;
+  }
+  if (!carplay_read(manager_now, m, sizeof m) || m[COVER_NUMBER / 4] != number || m[COVER_STATE / 4] != COVER_THERE) return;      /* another one came meanwhile */
+  job.n = n; job.state = JOB_RUNS; asked_of = key; fresh = 1;
+  HANDLE th = thread_start("cover", cover_thread, 0, 0, 252);
+  if (th) CloseHandle(th); else { job.state = JOB_NONE; done = 1; }
+}
 static volatile int has_phone, has_song, iphone_plays;
 int song_report(char *to, int room)                    /* for the page's report: why there is a player on the display, or none. Not what is played */
 {
-  return fmt(to, room, "PLAYER: song line %s, design %d, in use %d, at row %d, only at a change %d, letters %d of 3 | iPhone %s, it %s, the car %s a song | %s\n", look_is(LOOK_PLAYER) ? "on" : "OFF", look_is(LOOK_DESIGN), player_design, player_y, look_is(LOOK_BRIEF),
-    player_faces(), has_phone ? "here" : "not here", iphone_plays ? "plays" : "does not play", has_song ? "has" : "has not", player_strip() ? "DRAWN" : "not drawn");
+  return fmt(to, room, "PLAYER: sound %d, song line %s, design %d, in use %d, at row %d, only at a change %d, letters %d of 3 | iPhone %s, it %s, the car %s a song | %s | cover: %s\n", carplay_sound, look_is(LOOK_PLAYER) ? "on" : "OFF", look_is(LOOK_DESIGN), player_design, player_y, look_is(LOOK_BRIEF),
+    player_faces(), has_phone ? "here" : "not here", iphone_plays ? "plays" : "does not play", has_song ? "has" : "has not", player_strip() ? "DRAWN" : "not drawn", cover_says);
 }
 void song_look(u32 now, int phone)                     /* on the thread of carplay.c, which alone reads in DiPO.exe's memory */
 {
   static u32 looked;
   static int was, kept, held;
-  static u32 lost_at;
+  static u32 lost_at, kept_of, other_since;            /* kept_of: the place that the song on show is from */
   static song last;
   song s;
   int plays;
@@ -297,25 +400,30 @@ void song_look(u32 now, int phone)                     /* on the thread of carpl
   player_looks(look_is(LOOK_SONGS) && kept ? (int)(known_key(last.title, last.artist) % 8) : look_is(LOOK_ACCENT), look_is(LOOK_DIMS) && is_night(hour_now(now)) ? LINE_NIGHT : look_is(LOOK_LINE)); player_brief(look_is(LOOK_BRIEF));
   player_shows(look_is(LOOK_BAR), look_is(LOOK_NEXT), phone && look_is(LOOK_RATE) ? map_now : -1); player_note(note);
   static song before; static u32 gone_at, silent_since, stands_since; static int has_before, silent, stands;      /* stands: one stands in for the song that the car has not */
-  if (!phone && kept) { before = last; gone_at = now; has_before = 1; }
+  if (!phone && kept) { before = last; gone_at = now; has_before = 1; } else if (!phone && stands && has_before) gone_at = now;
   if (!phone && has_before && now - gone_at >= BACK_MS) has_before = 0;
   has_phone = phone != 0; if (!phone) has_song = iphone_plays = 0;
   if (!look_is(LOOK_PLAYER) || !phone) { player_song(0, now); was = kept = silent = stands = 0; return; }
   player_pops(look_is(LOOK_POPS));
   int is = read_song(&s, &plays);
+  if (!is && plays && caught.has && caught.of == which_now && !(kept && same_names(&caught.is, &last))) { s = caught.is; s.plays = 1; s.wound = 0; is = 1; }      /* its place was emptied before it was seen here */
+  if (is || !kept || !plays || which_now == kept_of) other_since = now;
+  else if (now - other_since >= UNKNOWN_MS) { kept = has_before = 0; LOG("[song] another song, and its name was gone before it could be read"); }
   has_song = is; iphone_plays = plays;
   if (is && !settled(&s, kept ? &last : 0, now)) { if (!kept) return; s = last; s.plays = plays; held = 0; }      /* what was there stays until then */
-  else if (is) { last = s; kept = 1; held = 0; }
+  else if (is) { last = s; kept = 1; held = 0; kept_of = which_now; }
   else if (kept) {
     if (!held || plays) lost_at = now;
     if (!held) { held = 1; LOG("[song] its place is empty, and the iPhone %s: the last one stays", plays ? "plays" : "does not play"); }
-    if (now - lost_at < KEPT_MS) { s = last; s.plays = plays; is = 1; } else kept = 0;
+    if (now - lost_at < stays()) { s = last; s.plays = plays; is = 1; } else kept = 0;
   }
   if (is) {
     if (stands && now - stands_since < LATE_MS) player_song(0, now);      /* no new song, but the name of this one: so nobody knows when it began */
     stands = silent = has_before = 0;
   } else if (!plays) {
-    if (stands && now - lost_at < KEPT_MS) return;
+    if (!stands && has_before && carplay_sound != CARS) { stands = 1; stands_since = lost_at = now; LOG("[song] the iPhone is back, and nothing is known of a song: the one from before stands in"); }
+    if (stands && now - lost_at < stays()) { if (has_before) { s = before; s.plays = 0; s.wound = 0; player_song(&s, now); } return; }
+    if (stands && carplay_sound != CARS) has_before = 0;      /* it stood in for long enough */
     silent = stands = 0;
   } else {
     static const u16 MUSIC[] = { 'M', 'u', 's', 'i', 'c', 0 };
@@ -332,4 +440,5 @@ void song_look(u32 now, int phone)                     /* on the thread of carpl
   if (is != was) LOG("[song] %s", is ? "there is one" : "there is none now");
   was = is;
   player_song(is ? &s : 0, now);
+  if (is) cover_look(now, known_key(s.title, s.artist));
 }

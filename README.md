@@ -46,7 +46,14 @@ Only one of these apps can run at a time: Nordlys, Stormbreaker, Mjolnir or Nemo
 
 ## What was changed
 
-**0.22.2, the beta** (on the branches `beta` and `more-fps`. No car has run it)
+**0.23.0, the beta** (on the branches `beta` and `more-fps`. No car has run it)
+- **Skipped songs.** A driver skipped songs, and the player went on with the one before (2 January 2027). If a song is skipped while its cover is still on the way, the car's CarPlay program empties the place of the *new* song. The app looked four times a second and could miss its name. Now it looks about 60 times a second while a song changes. If a name is gone all the same, the player says "Music" and not the song before.
+- **Album art.** The player shows the song's cover, in Line, Pill and Card. The car already gets it from the iPhone for its own media page; the app only reads it there, and nothing of it is kept or written into the log. JPEG only. Until it comes, and for a song without one, all is as before. It is in Settings, Display, Song line, and on at first. **Whether this iPhone sends covers to the car is not known yet**: the line "PLAYER" in Show report says what became of it.
+- **The player stays.** It could go after some songs, or after the iPhone was connected again, as the car does not know then whether something plays. Now it stays for 10 minutes, unless the sound is the car's.
+- **What the car says** (range, trip, road, G-force, tires) was seen only while no music played. Now it also comes for 7 seconds every 20 seconds during music, if one of them is on. "Also while music plays" turns that off. Show report has a line "CAR".
+- New song pop-up is under Extras now.
+
+**0.22.2**
 - **Line, Pill or Card turns the song line on**, if it was off. Until now a design could be chosen and nothing was seen of it (2 January 2027).
 - **Smoothest stays chosen.** If the video chips turned the map down, the processor drew the large picture that was meant for them, at 12 to 19 a second, and the app took the choice from 60 back to 30 for good. In the car where this was seen (2 January 2027) the map came in 720 x 432, so Directions and text was on Small. Whether the chips do not take that size is not known yet. With Normal the chance is best.
 - **Test 60** ends at once if the chips are off, and says what to do, instead of "it did not work" after 90 seconds.

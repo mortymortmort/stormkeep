@@ -38,6 +38,7 @@ int player_letters(const void *file, u32 bytes);       int player_faces(void);  
 /* view/letters.bin; 1: it is one. It stays where it is */
 int player_letters_of(int which, const void *file, u32 bytes);      /* 0: that one; 1 and 2: smaller ones, for CARD */
 void player_song(const song *s, u32 now);              /* what the car knows now; 0: there is none. On one thread, about twice a second */
+void player_cover(const u32 *dots);                    /* of the song that is there: COVER x COVER dots, cover.h; 0: none. Another song begins without one. They are copied. On the same thread */
 void player_call(const call_is *c, u32 now);           /* a call takes the song's place for as long as it is there; 0: there is none. On the same thread */
 void player_tick(u32 now);                             /* as often as can be, on the same thread: what is on its way fades over. Without it all comes at once */
 void player_shows(int bar, int next, int rate);        /* how far the song is, what comes next, and how many pictures a second the map has, below 0: that is not wanted */

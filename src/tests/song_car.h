@@ -7,6 +7,7 @@
 static u8 mem[65536]; enum { BASE = 0x300000, GLOBAL = 0, MANAGER = 0x100, STORE_AT = 0x400, TEXTS = 0x1000 };
 int carplay_read(u32 at, void *to, u32 n) { if (at < BASE || at + n > BASE + sizeof mem) return 0; memmove(to, mem + at - BASE, n); return 1; }
 u32 carplay_manager(void) { return BASE + GLOBAL; }
+volatile int carplay_sound = 2;
 static int player_on = 1, extra[LOOK_CHOICES]; int look_is(int what) { return what >= LOOK_BAR || what == LOOK_ACCENT ? extra[what] : player_on; }
 volatile int map_now; volatile char car_lines[SAYS_ALL][64]; static int hour_is = 12; void GetLocalTime(void *t) { ((WORD *)t)[4] = (WORD)hour_is; } volatile int log_private;
 static u8 disk[2][40000]; static u32 disk_n[2]; static int disk_there[2], disk_bad, saves;      /* 0: the file, 1: the new one */
@@ -45,6 +46,7 @@ void *ihu_alloc(size_t n) { return calloc(1, n); }
 void log_line(int level, const char *f, ...) { char t[600]; va_list a; va_start(a, f); vsnprintf(t, sizeof t, f, a); va_end(a); told_name += strstr(t, "555") || strstr(t, "Anna") || strstr(t, "Weeknd"); (void)is_logged; }
 const char *second_test_note(u32 now) { (void)now; return 0; }
 #include "../view/song.c"
+#include "cover_jpg.h"
 static void w32(u32 at, u32 v) { memmove(mem + at, &v, 4); }
 static void text_at(u32 field, u32 room, int how, const char *t)      /* a text of eight bytes at `field`, whose letters are at `room` */
 {
@@ -77,11 +79,54 @@ static void connected_again(void)
   car_song(2, 2, "Lanterns", "Kite", 1); on(&t, 3); check("again: the next song, with its time", says("Lanterns", "Kite") && now_on.begun);
   in_again(&t, 3000); w32(MANAGER + PLAYS, 1); on(&t, 14); car_song(3, 2, "Other One", "Kite", 1); on(&t, 3); check("again: another name soon after: that one, and no wrong time", says("Other One", "Kite") && !now_on.begun);
   in_again(&t, 700000); w32(MANAGER + PLAYS, 1); on(&t, 14); check("again: after a long time: only that there is music", says("Music", "")); on(&t, 80); car_song(4, 2, "Morning", "Kite", 1); on(&t, 3); check("again: and then the next song", says("Morning", "Kite") && now_on.begun);
-  in_again(&t, 3000); on(&t, 40); check("again: it does not play: no line", !player_strip()); w32(MANAGER + PLAYS, 1); on(&t, 12); check("again: it plays later", says("Morning", "Kite")); w32(MANAGER + PLAYS, 2); on(&t, 60); check("again: it stops for long: no line", !player_strip());
+  in_again(&t, 3000); on(&t, 40); check("again: the car has the sound: no line", !player_strip()); carplay_sound = 0; on(&t, 8); check("again: nobody knows who has it: the one from before, paused", says("Morning", "Kite") && !now_on.is.plays); carplay_sound = 1; on(&t, 14); check("again: the iPhone has it, and the car was told nothing: it plays", says("Morning", "Kite") && now_on.is.plays); carplay_sound = 2; on(&t, 160); check("again: then the radio", !player_strip()); w32(MANAGER + PLAYS, 1); on(&t, 12); check("again: it plays later", says("Morning", "Kite")); w32(MANAGER + PLAYS, 2); on(&t, 40); check("again: a pause: it stays for a while", player_strip() != 0); on(&t, 200); check("again: for long, and the sound is the car's: no line", !player_strip()); carplay_sound = 1; w32(MANAGER + PLAYS, 1); on(&t, 12); w32(MANAGER + PLAYS, 2); on(&t, 1200); check("again: a pause of five minutes, and the sound is the iPhone's: it is there", player_strip() != 0); on(&t, 1600); check("again: and after more than ten it is not", !player_strip()); carplay_sound = 2;
   in_again(&t, 3000);
+}
+/* Skipped, and DiPO.exe empties the place of the new song some ms later, as the old one's cover did not come over */
+static void skipped(void)
+{
+  static const char *const T[] = { "Harbor", "Lanterns", "Morning", "Other One", "Halo", "One", "Stay" };
+  u32 t = 70000000; int wrong = 0, late = 0, slow = 0, missed = 0, old = 0;
+  for (int how = 0; how < WAYS_ALL; how++) {
+    way = NOT_YET; sure = 0; memset(mem, 0, sizeof mem); manager_now = 0; car_song(0, how, T[6], "Kite", 1); for (int i = 0; i < 300; i++) { t += 5; song_glance(t); song_look(t, 1); } wrong += !says(T[6], "Kite");
+    for (int n = 0; n < 70; n++) {
+      int which = (n + 1) % 5, gone_after = n % 7 == 6 ? 0 : 20 + n % 60; u32 e = STORE_AT + ENTRIES + EACH * which, from = t, seen = 0;
+      car_song(which, how, T[n % 7], "Kite", 1); if (!gone_after) { w32(e + KIND, 0); text_at(e + TITLE, TEXTS + 0x400 * which, how, ""); text_at(e + ARTIST, TEXTS + 0x400 * which + 0x200, how, ""); }
+      for (; t - from < 9000;) {
+        t += 4 + t % 3; if (gone_after && (int)(t - from) > gone_after) { w32(e + KIND, 0); text_at(e + TITLE, TEXTS + 0x400 * which, how, ""); text_at(e + ARTIST, TEXTS + 0x400 * which + 0x200, how, ""); }
+        song_glance(t); song_look(t, 1); if (gone_after && says(T[n % 7], "Kite")) { if (!seen) seen = t; } else if (seen) late++;
+      }
+      if (gone_after) { missed += !seen; slow += seen && seen - from > 600; } else old += !says("Music", "");
+    }
+  }
+  printf("      skipped %d times: %d missed, %d shown late, %d went back\n", 70 * WAYS_ALL, missed, slow, late);
+  check("skipped: the new name is there within 0.6 s, also if the car empties its place 20 ms later", !missed && !slow && !late && !wrong); check("skipped: a name that nobody could read: it says Music, and not the song before", !old);
+}
+static int covered(void) { u32 c = cover.dots[16 * COVER + 16], k = cover.dots[0]; return cover.is && (c >> 16 & 255) > 180 && (c & 255) < 110 && (k >> 16 & 255) < 70; }      /* the red disc of cover_jpg.h */
+static void covers(void)
+{
+  enum { JPG = 0x8000, HOLDER = 0x7000 };
+  u32 t = 90000000; const u32 hold = STORE_AT + COVER_HOLDS, n = sizeof COVER_JPG;
+  for (int k = 0; k < 4; k++) {                        /* its address is in the holder, or in what that leads to; and the JPEG may have something before it */
+    u32 ahead = k & 1 ? 16 : 0;
+    way = NOT_YET; sure = 0; memset(mem, 0, sizeof mem); manager_now = 0; extra[LOOK_COVER] = 1; song_look(t += 500, 0);
+    memmove(mem + JPG + ahead, COVER_JPG, n); for (int i = 0; i < 20; i++) w32(hold + 4 * i, i * 77); if (k < 2) w32(hold + 20, BASE + JPG); else { w32(hold + 12, BASE + HOLDER); w32(HOLDER + 8, BASE + JPG); }
+    car_song(0, 1, "Harbor", "The Pier", 1); w32(MANAGER + COVER_NUMBER, 1); w32(MANAGER + COVER_STATE, 1); on(&t, 30); check("cover: on its way: none yet", !cover.is && says("Harbor", "The Pier"));
+    w32(MANAGER + COVER_STATE, 2); on(&t, 16); check("cover: it is there", covered());
+    w32(MANAGER + COVER_NUMBER, 2); w32(MANAGER + COVER_STATE, 1); mem[JPG + ahead] = 0; car_song(1, 1, "Lanterns", "Kite", 1); on(&t, 8); check("cover: the next song begins without the one before", says("Lanterns", "Kite") && !cover.is);
+    mem[JPG + ahead] = 0xFF; w32(MANAGER + COVER_STATE, 2); on(&t, 4); check("cover: and has its own", covered());
+    car_song(2, 1, "Morning", "Kite", 1); on(&t, 6); check("cover: a song of the same album: not at once", says("Morning", "Kite") && !cover.is); on(&t, 14); check("cover: but then the same one", covered());
+    w32(MANAGER + COVER_NUMBER, 3); w32(MANAGER + COVER_STATE, 3); car_song(3, 1, "Halo", "Kite", 1); on(&t, 40); check("cover: it did not come over: none", !cover.is && says("Halo", "Kite"));
+    memset(mem + JPG, 0x55, n + 16); w32(MANAGER + COVER_NUMBER, 4); w32(MANAGER + COVER_STATE, 2); car_song(4, 1, "Stay", "Kite", 1); on(&t, 40); check("cover: what is there is no picture: none, and the song goes on", !cover.is && says("Stay", "Kite"));
+    memmove(mem + JPG + ahead, COVER_JPG, n); memset(mem + JPG + ahead + 400, 0xFF, n - 400); w32(MANAGER + COVER_NUMBER, 0); car_song(0, 1, "One", "Kite", 1); on(&t, 40); check("cover: a broken one: none", !cover.is && says("One", "Kite"));
+    memmove(mem + JPG + ahead, COVER_JPG, n); w32(MANAGER + COVER_NUMBER, 1); car_song(1, 1, "Hello", "Kite", 1); on(&t, 8); check("cover: and a good one again", covered()); extra[LOOK_COVER] = 0; on(&t, 2); check("cover: turned off: none", !cover.is); extra[LOOK_COVER] = 1; on(&t, 16); check("cover: and on again", covered());
+    for (player_design = 0; player_design < DESIGNS; player_design++) { on(&t, 8); w32(MANAGER + PLAYS, 2); on(&t, 8); w32(MANAGER + PLAYS, 1); on(&t, 8); } player_design = 0; on(&t, 4);
+  }
+  extra[LOOK_COVER] = 0;
 }
 static void in_the_car(void)
 {
+  skipped(); covers();
   connected_again();
   u32 t = 50000000; int well = 0, goes = 0;
   for (int how = 0; how < WAYS_ALL; how++) {
@@ -90,12 +135,12 @@ static void in_the_car(void)
     well += says("Blinding Lights", "The Weeknd"); car_song(1, how, "As It Was", "Harry Styles", 1); song_look(t += 500, 1); song_look(t += 500, 1); goes += says("As It Was", "Harry Styles") && now_on.begun;
   }
   check("in the car: each way in which a name may begin is found out", well == WAYS_ALL); check("and the next song is read by it", goes == WAYS_ALL);
-  w32(MANAGER + PLAYS, 2); song_look(t += 500, 1); check("paused", !now_on.is.plays && player_strip()); mem[MANAGER + FROM_PHONE] = 0; song_look(t += 500, 1); for (int i = 0; i < 20; i++) song_look(t += 500, 1); check("the radio plays: no line", !player_strip()); mem[MANAGER + FROM_PHONE] = 1; song_look(t += 500, 1); check("and back", player_strip() != 0);
+  w32(MANAGER + PLAYS, 2); song_look(t += 500, 1); check("paused", !now_on.is.plays && player_strip()); mem[MANAGER + FROM_PHONE] = 0; song_look(t += 500, 1); for (int i = 0; i < 80; i++) song_look(t += 500, 1); check("the radio plays: no line", !player_strip()); mem[MANAGER + FROM_PHONE] = 1; song_look(t += 500, 1); check("and back", player_strip() != 0);
   { u32 e = STORE_AT + ENTRIES + EACH * 1, ms; w32(MANAGER + PLAYS, 1); song_look(t += 500, 1); ms = played(t); w32(e + KIND, 0); mem[MANAGER + FROM_PHONE] = 0; memset(mem + TEXTS + 0x400, 0, 0x400);
     int there = 1; for (int i = 0; i < 400; i++) { song_look(t += 500, 1); there &= says("As It Was", "Harry Styles"); } check("the car empties the song's place while it plays: the line stays, and its time goes on", there && played(t) == ms + 200000);
     w32(MANAGER + PLAYS, 4); song_look(t += 500, 1); check("it is wound: still there, and no pause", player_strip() && now_on.is.plays);
     car_song(2, way, "Next One", "Somebody", 1); song_look(t += 500, 1); song_look(t += 500, 1); check("the next song takes its place", says("Next One", "Somebody") && now_on.begun);
-    w32(STORE_AT + ENTRIES + EACH * 2 + KIND, 0); w32(MANAGER + PLAYS, 0); song_look(t += 500, 1); check("it is stopped: a little longer", player_strip() != 0); for (int i = 0; i < 20; i++) song_look(t += 500, 1); check("and then no line", !player_strip());
+    w32(STORE_AT + ENTRIES + EACH * 2 + KIND, 0); w32(MANAGER + PLAYS, 0); song_look(t += 500, 1); check("it is stopped: a little longer", player_strip() != 0); for (int i = 0; i < 80; i++) song_look(t += 500, 1); check("and then no line", !player_strip());
     car_song(3, way, "As It Was", "Harry Styles", 1); song_look(t += 500, 1); song_look(t += 500, 1); check("until there is one again", says("As It Was", "Harry Styles")); }
   { /* forty hours of songs: the five places again and again, names that are caught half written, places that are emptied, and texts that lie another way when they are written over */
     static const char *const T[] = { "Halo", "Blinding Lights", "As It Was", "One", "Hello", "Good 4 U", "Somebody That I Used To Know", "Levitating", "Stay", "Heat Waves", "Creepin'" }, *const A[] = { "Beyonce", "The Weeknd", "Harry Styles", "U2", "Adele", "Olivia Rodrigo", "Gotye", "Dua Lipa", "The Kid LAROI", "Glass Animals", "Metro Boomin" };

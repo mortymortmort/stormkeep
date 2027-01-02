@@ -3,8 +3,8 @@
 #include "unit.h"
 
 #define CHOICES L"choices"
-enum { FORM = '1', ONES = 42, BYTES = 1 + ONES, PATH_ROOM = 300 };      /* FORM, and one sign for each of KEPT, from '0' on. Another version of it gets another first byte */
-static const int KEPT[ONES] = { LOOK_VIEW, LOOK_ARRIVAL, LOOK_COMPASS, LOOK_DOCK, LOOK_NIGHT, LOOK_MENU, LOOK_ACCENT, LOOK_PLAYER, LOOK_PLACE, LOOK_TONE, LOOK_WIDE, LOOK_EVEN, LOOK_CALLS, LOOK_POPS, LOOK_BAR, LOOK_NEXT, LOOK_RATE, LOOK_BREAK, LOOK_LINE, LOOK_BRIEF, LOOK_MIRROR, LOOK_FIRST, LOOK_TRIP, LOOK_TRIPS, LOOK_ROAD, LOOK_FORCE, LOOK_TIRES, LOOK_WARN, LOOK_FAST, LOOK_MIX, LOOK_TOP, LOOK_DIMS, LOOK_SONGS, LOOK_HELLO, LOOK_LARGE, LOOK_DESIGN, LOOK_EQ, LOOK_EQ + 1, LOOK_EQ + 2, LOOK_EQ + 3, LOOK_EQ + 4, LOOK_LOUD };
+enum { FORM = '1', ONES = 44, BYTES = 1 + ONES, PATH_ROOM = 300 };      /* FORM, and one sign for each of KEPT, from '0' on. Another version of it gets another first byte */
+static const int KEPT[ONES] = { LOOK_VIEW, LOOK_ARRIVAL, LOOK_COMPASS, LOOK_DOCK, LOOK_NIGHT, LOOK_MENU, LOOK_ACCENT, LOOK_PLAYER, LOOK_PLACE, LOOK_TONE, LOOK_WIDE, LOOK_EVEN, LOOK_CALLS, LOOK_POPS, LOOK_BAR, LOOK_NEXT, LOOK_RATE, LOOK_BREAK, LOOK_LINE, LOOK_BRIEF, LOOK_MIRROR, LOOK_FIRST, LOOK_TRIP, LOOK_TRIPS, LOOK_ROAD, LOOK_FORCE, LOOK_TIRES, LOOK_WARN, LOOK_FAST, LOOK_MIX, LOOK_TOP, LOOK_DIMS, LOOK_SONGS, LOOK_HELLO, LOOK_LARGE, LOOK_DESIGN, LOOK_EQ, LOOK_EQ + 1, LOOK_EQ + 2, LOOK_EQ + 3, LOOK_EQ + 4, LOOK_LOUD, LOOK_MIXED, LOOK_COVER };
 
 static wchar_t *path(wchar_t *to, const wchar_t *more) { wsprintfW(to, L"%s%s%s", g_data, CHOICES, more); return to; }
 static int read_file(const wchar_t *from, char is[BYTES + 1], DWORD *got)      /* 1: there is one, and it reads like ours */
@@ -42,4 +42,7 @@ void choices_load(void)                                /* before anything else r
   if (read == -1) return;                              /* the first start */
   if (!read) { LOGE("[choices] they cannot be read, %u bytes: all is as at the first start", got); return; }
   for (int i = 0; i < ONES && 1 + i < (int)got; i++) if (is[1 + i] != '0' + look_is(KEPT[i])) look_choose(KEPT[i], is[1 + i] - '0');      /* it refuses what is not one of the choices */
+  /* What the car says was seen only while no music played, if "Also while music plays" was off, and nobody was told: a driver turned it on and saw nothing (2 January 2027). Since then it goes on with them. Once for those who had chosen before */
+  if (!look_is(LOOK_MIXED)) { look_choose(LOOK_MIXED, 1); if (look_is(LOOK_TRIP) || look_is(LOOK_TRIPS) || look_is(LOOK_ROAD) || look_is(LOOK_FORCE) || look_is(LOOK_TIRES)) look_choose(LOOK_MIX, 1); }
 }
+

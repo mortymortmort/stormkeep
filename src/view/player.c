@@ -4,6 +4,7 @@
  * a jump within a song is not noticed. How long a song is, and what comes after it, is learned by listening: known.c. */
 #include "player.h"
 #include "known.h"
+#include "cover.h"
 volatile int player_y = PLAYER_Y, player_design;
 
 typedef struct { u16 code; u8 w; signed char left; u8 on, no, no2, no3; u32 at; } letter;
@@ -126,6 +127,22 @@ static void sign_at(u32 *to, int plays, u32 colour, int X, int MID)      /* a tr
     if (in) to[(MID + r) * PLAYER_W + X + c] = colour;
   }
 }
+/* The song's cover, if the car has it: as large as the design has room for. Paused it is darker, and the sign stands on it */
+static struct { u32 dots[COVER * COVER]; int is; } cover;
+static void draw_cover(u32 *to, int X, int Y, int side, int round, u32 under, int dark)
+{
+  enum { PER = 4 };
+  for (int y = 0; y < side; y++) for (int x = 0; x < side; x++) {
+    int part = round_part(side, side, round, x, y);
+    if (!part) continue;
+    u32 sum[3] = { 0, 0, 0 };
+    for (int k = 0; k < PER * PER; k++) { u32 d = cover.dots[(2 * (y * PER + k / PER) + 1) * COVER / (2 * side * PER) * COVER + (2 * (x * PER + k % PER) + 1) * COVER / (2 * side * PER)]; for (int i = 0; i < 3; i++) sum[i] += d >> 8 * i & 255; }
+    u32 is = 0xFF000000 | sum[2] / (PER * PER) << 16 | sum[1] / (PER * PER) << 8 | sum[0] / (PER * PER);
+    if (dark) is = mix_dots(is, DARK, 140);
+    u32 *at = &to[(Y + y) * PLAYER_W + X + x];
+    *at = mix_dots(under, is, (u32)part * 256 / EDGE_PARTS);
+  }
+}
 static void sign(u32 *to, int plays, u32 colour) { sign_at(to, plays, colour, 14, PLAYER_H / 2); }
 /* Where words are, for each design: from, to, and the row that they stand on */
 typedef struct { int from, to, row; } room_of;
@@ -222,6 +239,7 @@ static void draw_ring(u32 *to, u32 at)                 /* PILL: the same as a ri
     }
     if (d_inside(x, y)) to[(MID_Y + y) * PLAYER_W + MID_X + x] = blend(look.ground, blend(look.track, look.edge, in ? (u32)on * 255 / (u32)in : 0), (u32)in * 255 / (PER * PER));
   }
+  if (cover.is) { draw_cover(to, MID_X - RING_IN, MID_Y - RING_IN, 2 * RING_IN, RING_IN, look.ground, !now_on.is.plays); if (now_on.is.plays) return; }
   for (int r = -HALF; r <= HALF; r++) for (int x = 0; x < 2 * HALF; x++) if (now_on.is.plays ? x <= 2 * (HALF - (r < 0 ? -r : r)) * 7 / 8 : x < 3 || (x >= 6 && x < 9)) to[(MID_Y + r) * PLAYER_W + MID_X - 4 + x] = look.words;
 }
 static void draw_bar(u32 *to, u32 at)
@@ -271,7 +289,7 @@ static void draw_other(u32 now, int softly)            /* no song, or something 
   wants.note_drawn = wants.note; wants.rate_drawn = wants.rate; memcpy(wants.info_drawn, wants.info, sizeof wants.info);
   ready(now, softly);
 }
-/* CARD: a square with the first letter of the song, as the car has no cover of it; then the song, and below it who it is by */
+/* CARD: a square with its cover, or with the first letter of the song while the car has none; then the song, and below it who it is by */
 static void draw_card(u32 now)
 {
   enum { AT_X = 7, AT_Y = 5, SIDE = 32, TEXT = 50, EDGE = 14, ROW = 19, BELOW = 35, MID = 28 };
@@ -283,12 +301,14 @@ static void draw_card(u32 now)
   ground(to, look.ground, look.edge, look.track);
   now_on.bar = bar_at(now);
   draw_bar(to, now_on.bar);
-  for (int y = 0; y < SIDE; y++) for (int x = 0; x < SIDE; x++) to[(AT_Y + y) * PLAYER_W + AT_X + x] = mix_dots(look.ground, look.edge, (u32)round_part(SIDE, SIDE, 8, x, y) * 256 / EDGE_PARTS);
+  if (cover.is) draw_cover(to, AT_X, AT_Y, SIDE, 8, look.ground, !s->plays);
+  else for (int y = 0; y < SIDE; y++) for (int x = 0; x < SIDE; x++) to[(AT_Y + y) * PLAYER_W + AT_X + x] = mix_dots(look.ground, look.edge, (u32)round_part(SIDE, SIDE, 8, x, y) * 256 / EDGE_PARTS);
   u16 first[2] = { title ? title[0] : 0, 0 };
   if (first[0] >= 'a' && first[0] <= 'z') first[0] -= 32;
   with(BIG, AT_Y + SIDE / 2 + 9);
   const letter *l = s->plays && first[0] > ' ' ? find(first[0]) : 0;
-  if (l && l->w) put(to, AT_X + (SIDE - l->w) / 2 - l->left, AT_X + SIDE + 8, first, look.ground); else sign_at(to, s->plays, look.ground, AT_X + 9, AT_Y + SIDE / 2);
+  if (cover.is) { if (!s->plays) sign_at(to, 0, 0xFFFFFFFF, AT_X + 9, AT_Y + SIDE / 2); }
+  else if (l && l->w) put(to, AT_X + (SIDE - l->w) / 2 - l->left, AT_X + SIDE + 8, first, look.ground); else sign_at(to, s->plays, look.ground, AT_X + 9, AT_Y + SIDE / 2);
   with(MEDIUM, MID);
   if (wants.rate >= 0 && !popping) end = put_rate(to, end, wants.rate, look.soft);
   if (now_on.ends) {
@@ -321,7 +341,7 @@ static void draw(u32 now, int softly)
   u32 words = look.words, soft = look.soft;
   now_on.bar = bar_at(now);
   draw_bar(to, now_on.bar);
-  if (player_design == DESIGN_LINE) sign(to, s->plays, look.edge);
+  if (player_design == DESIGN_LINE) { if (cover.is) draw_cover(to, 7, 5, 26, 5, look.ground, !s->plays); if (!cover.is || !s->plays) sign(to, s->plays, cover.is ? 0xFFFFFFFF : look.edge); }
   if (wants.rate >= 0 && !popping && !(now_on.ends && player_design == DESIGN_PILL)) end = put_rate(to, end, wants.rate, soft);      /* there is no room for both in the pill */
   if (now_on.ends) {
     static const u16 NEXT[] = { 'U', 'p', ' ', 'n', 'e', 'x', 't', ' ', ' ', 0 };
@@ -383,7 +403,7 @@ void player_song(const song *s, u32 now)
       now_on.in_order = !(now_on.any && now_on.begun && !now_on.lost && now_on.key && known_ended(now_on.key, played(now) - SONG_LATE_MS, s->title, key)) ? 0 : now_on.in_order + 1;      /* the car hears of both equally late */
       now_on.key = key; now_on.length = known_length(key); now_on.lost = now_on.ends = 0;
     }
-    if (!more) { popping = pops && now_on.any; pop_from = now; now_on.begun = now_on.any; now_on.ms = SONG_LATE_MS; now_on.plays_since = now; now_on.side = 0; now_on.side_at = now; }
+    if (!more) { cover.is = 0; popping = pops && now_on.any; pop_from = now; now_on.begun = now_on.any; now_on.ms = SONG_LATE_MS; now_on.plays_since = now; now_on.side = 0; now_on.side_at = now; }
     int plays = now_on.is.plays;
     now_on.is = *s;
     if (more) { now_on.is.plays = plays; now_on.key = known_key(s->title, s->artist); now_on.length = known_length(now_on.key); }
@@ -408,6 +428,11 @@ void player_song(const song *s, u32 now)
   if (wants.rate != wants.rate_drawn) { draw(now, 0); return; }
   u32 bar = bar_at(now);
   if (bar != now_on.bar) { now_on.bar = bar; if (bar) { draw_bar(sheet, bar); if (!fade.on) publish(256); } else draw(now, 0); }      /* only the line at the top is new */
+}
+void player_cover(const u32 *dots)
+{
+  if (dots) memcpy(cover.dots, dots, sizeof cover.dots); else if (!cover.is) return;
+  cover.is = dots != 0; wants.redraw = 1;
 }
 void player_call(const call_is *c, u32 now)
 {
